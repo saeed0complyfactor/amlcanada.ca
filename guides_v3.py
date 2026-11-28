@@ -1130,6 +1130,7 @@ AG_B_REGISTRY = "https://www.bankofcanada.ca/regulatory-oversight/retail-payment
 
 GUIDES["apostille-canada-guide.html"] = dict(
     checked="21 October 2026",
+    modified="2026-11-28",
     title="How to Get an Apostille in Canada (2026 Guide) | AML Canada",
     desc="How to get an apostille in Canada: which authority issues it in each province, when to notarize first, translations, and official fees and processing times.",
     crumb="Apostille in Canada",
@@ -1157,7 +1158,8 @@ GUIDES["apostille-canada-guide.html"] = dict(
               <tr><th scope="row">British Columbia, Quebec</th><td>The province, for documents issued there; a notarized document qualifies only if the original was issued in the province</td></tr>
             </tbody>
           </table></div>
-          <p>Global Affairs Canada's online <a href="{AG_GAC_PORTAL}" rel="noopener">eligibility tool</a> tells you where to send a given document. Quebec says it doesn't apostille documents issued by a federal authority, a territory or another province. Global Affairs Canada also notes that some countries accept only its authentication, so confirm the destination accepts a provincial apostille.</p>"""),
+          <p>Global Affairs Canada's online <a href="{AG_GAC_PORTAL}" rel="noopener">eligibility tool</a> tells you where to send a given document. Quebec says it doesn't apostille documents issued by a federal authority, a territory or another province. Global Affairs Canada also notes that some countries accept only its authentication, so confirm the destination accepts a provincial apostille.</p>
+          <p>By province, our guides cover <a href="apostille-ontario.html">apostilles in Ontario</a>, <a href="apostille-quebec.html">Quebec</a>, <a href="apostille-alberta.html">Alberta</a> and <a href="apostille-british-columbia.html">British Columbia</a>.</p>"""),
         ("step-3", "Step 3: Notarize the document if needed", f"""          <p>Government-issued originals with an original signature or seal can often be apostilled directly. Private documents, and many business records, must be notarized first. Plain photocopies can't be authenticated, but Global Affairs Canada may accept a copy certified by a notary. It also says commissioners for oaths generally aren't authorized to certify copies.</p>
           <p>When a notary signs a document for authentication, <a href="{AG_GAC_REQ}" rel="noopener">Global Affairs Canada</a> expects the notary to:</p>
           <ul>
@@ -1190,6 +1192,8 @@ GUIDES["apostille-canada-guide.html"] = dict(
           ("How much does an apostille cost in Canada?", "Global Affairs Canada charges no fee. Ontario charges CA$16 per notarized document and CA$32 per Ontario government document, British Columbia CA$20, Alberta CA$25, Saskatchewan CA$50 per certificate, signatory or package, and Quebec CA$66.50 per document."),
           ("How long does an apostille take?", "It depends on the authority. On October 21, 2026, Global Affairs Canada was processing requests received 25 business days earlier, plus mailing time. Ontario processes mail-in requests within 15 business days."),
           ("Can I get an apostille on a photocopy?", "Not on a plain photocopy. Global Affairs Canada may authenticate a copy certified by a notary, depending on the document."),
+          ("Does ServiceOntario do apostilles?", "Some locations do. Official Documents Services takes in-person requests at ServiceOntario Toronto College Park and at ServiceOntario centres in Ottawa, Sault Ste. Marie, Windsor and Thunder Bay. Mail-in requests go only to ODS in Toronto."),
+          ("Can a notary give an apostille in Canada?", "No. A notary performs a notarial act, such as witnessing a signature or certifying a true copy. The apostille is a certificate from a government competent authority, Global Affairs Canada or one of five provinces, confirming the signature and seal already on the document."),
           ("Does an apostille work in every country?", "Only in countries that belong to the Apostille Convention. Other countries may require legalization at their embassy or consulate after the document is authenticated in Canada.")],
     sources=[("Global Affairs Canada, Authentication of documents", AG_GAC), ("Requirements", AG_GAC_REQ), ("Frequently asked questions", AG_GAC_FAQ),
              ("Glossary", AG_GAC_GLOSS), ("Notices and updates", AG_GAC_UPD), ("Document eligibility tool", AG_GAC_PORTAL),
@@ -1198,7 +1202,7 @@ GUIDES["apostille-canada-guide.html"] = dict(
              ("British Columbia, Document authentication fee", AG_BC_FEES), ("Alberta, Documents for other jurisdictions or countries", AG_AB),
              ("Saskatchewan, Authenticating notarized documents", AG_SK), ("Quebec, About apostille", AG_QC_ABOUT),
              ("Quebec, Applying for an apostille", AG_QC_APPLY)],
-    related=["apostille-ontario.html", "apostille-vs-notarization-canada.html", "apostille-corporate-documents-canada.html"],
+    related=["apostille-ontario.html", "apostille-vs-notarization-canada.html", "apostille-corporate-documents-canada.html", "apostille-quebec.html", "apostille-alberta.html", "apostille-british-columbia.html"],
 )
 
 

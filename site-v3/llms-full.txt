@@ -7924,6 +7924,8 @@ Canada has six competent authorities: the federal government and five provinces.
 
 Global Affairs Canada's online [eligibility tool](https://apostille-gac.powerappsportals.com/en/search-document/) tells you where to send a given document. Quebec says it doesn't apostille documents issued by a federal authority, a territory or another province. Global Affairs Canada also notes that some countries accept only its authentication, so confirm the destination accepts a provincial apostille.
 
+By province, our guides cover [apostilles in Ontario](https://amlcanada.ca/apostille-ontario.html), [Quebec](https://amlcanada.ca/apostille-quebec.html), [Alberta](https://amlcanada.ca/apostille-alberta.html) and [British Columbia](https://amlcanada.ca/apostille-british-columbia.html).
+
 ### Step 3: Notarize the document if needed
 
 Government-issued originals with an original signature or seal can often be apostilled directly. Private documents, and many business records, must be notarized first. Plain photocopies can't be authenticated, but Global Affairs Canada may accept a copy certified by a notary. It also says commissioners for oaths generally aren't authorized to certify copies.
@@ -7985,6 +7987,10 @@ If your documents are corporate records for a foreign bank or regulator, our gui
 **How long does an apostille take?** It depends on the authority. On October 21, 2026, Global Affairs Canada was processing requests received 25 business days earlier, plus mailing time. Ontario processes mail-in requests within 15 business days.
 
 **Can I get an apostille on a photocopy?** Not on a plain photocopy. Global Affairs Canada may authenticate a copy certified by a notary, depending on the document.
+
+**Does ServiceOntario do apostilles?** Some locations do. Official Documents Services takes in-person requests at ServiceOntario Toronto College Park and at ServiceOntario centres in Ottawa, Sault Ste. Marie, Windsor and Thunder Bay. Mail-in requests go only to ODS in Toronto.
+
+**Can a notary give an apostille in Canada?** No. A notary performs a notarial act, such as witnessing a signature or certifying a true copy. The apostille is a certificate from a government competent authority, Global Affairs Canada or one of five provinces, confirming the signature and seal already on the document.
 
 **Does an apostille work in every country?** Only in countries that belong to the Apostille Convention. Other countries may require legalization at their embassy or consulate after the document is authenticated in Canada.
 
