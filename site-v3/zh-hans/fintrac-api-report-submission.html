@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>FINTRAC API 报告：API 提交如何运作 | AML Canada</title>
+<meta content="FINTRAC API 报告如何运作：可接收哪些报告、通过 API 门户注册、端点、提交限制、模式和验证响应。" name="description"/>
+<link href="https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html" rel="canonical"/>
+<meta content="FINTRAC API 报告：API 提交如何运作 | AML Canada" property="og:title"/>
+<meta content="FINTRAC API 报告如何运作：可接收哪些报告、通过 API 门户注册、端点、提交限制、模式和验证响应。" property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="2026-11-28" property="article:modified_time"/>
+<meta content="https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html" property="og:url"/>
+<meta content="AML Canada" property="og:site_name"/>
+<meta content="zh_Hans" property="og:locale"/>
+<meta content="https://amlcanada.ca/og-default.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AML Canada: AML compliance for businesses FINTRAC regulates" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="#06080C" name="theme-color"/>
+<link as="font" crossorigin="" href="../fonts/geist-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../fonts/geist-mono-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" sizes="48x48"/>
+<link href="../icon-96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html#article","headline":"FINTRAC API 报告：通过 API 提交报告如何运作","description":"FINTRAC API 报告如何运作：可接收哪些报告、通过 API 门户注册、端点、提交限制、模式和验证响应。","url":"https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html","mainEntityOfPage":"https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html","image":"https://amlcanada.ca/og-default.png","inLanguage":"zh-Hans","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@id":"https://amlcanada.ca/#organization"},"publisher":{"@id":"https://amlcanada.ca/#organization"},"about":{"@id":"https://amlcanada.ca/zh-hans/fintrac-reporting-software.html#service"}},{"@type":"BreadcrumbList","@id":"https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://amlcanada.ca/zh-hans/"},{"@type":"ListItem","position":2,"name":"指南","item":"https://amlcanada.ca/zh-hans/guides.html"},{"@type":"ListItem","position":3,"name":"FINTRAC API 报告","item":"https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html"}]}]}</script>
+  <!--i18n:alt-->
+  <link rel="alternate" hreflang="en-CA" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://amlcanada.ca/fr/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="de" href="https://amlcanada.ca/de/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ar" href="https://amlcanada.ca/ar/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://amlcanada.ca/zh-hant/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="es" href="https://amlcanada.ca/es/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://amlcanada.ca/pt-br/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="it" href="https://amlcanada.ca/it/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pl" href="https://amlcanada.ca/pl/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ru" href="https://amlcanada.ca/ru/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="uk" href="https://amlcanada.ca/uk/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="x-default" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <!--/i18n:alt-->
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<svg aria-hidden="true" class="sprite" focusable="false">
+<symbol id="i-mark" viewbox="0 0 24 24"><path d="M2 8V2h6M16 2h6v6M22 16v6h-6M8 22H2v-6" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="12" cy="12" fill="var(--amber)" r="3.2"></circle></symbol>
+<symbol id="i-arrow" viewbox="0 0 16 16"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-down" viewbox="0 0 16 16"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-check" viewbox="0 0 16 16"><path d="m3 8.5 3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-gap" viewbox="0 0 16 16"><circle cx="8" cy="8" fill="none" r="5.5" stroke="currentColor" stroke-width="1.5"></circle><path d="M8 5v3.6" stroke="currentColor" stroke-width="1.5"></path><circle cx="8" cy="11" fill="currentColor" r=".9"></circle></symbol>
+<symbol id="i-plus" viewbox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 20 20"><path d="M2 7h16M2 13h16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-close" viewbox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-chev" viewbox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-chev-r" viewbox="0 0 16 16"><path d="m6 4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-out" viewbox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+</svg>
+<header class="nav" data-nav="">
+<div class="nav-pill">
+<a aria-label="AML Canada 首页" class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<nav aria-label="主导航" class="mega" data-mega="">
+<ul class="mega-bar">
+<li class="mega-item">
+<button aria-controls="mega-services" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">服务<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-services">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="FINTRAC 和加拿大银行注册、合规计划、外包合规官、审查与培训。" data-title="全部服务" href="services.html">全部服务<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="加拿大反洗钱合规官（MLRO）：客户准入审查、FINTRAC 报告、政策和风险评估。" data-title="外包合规官" href="outsourced-compliance-officer.html">外包合规官<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为货币服务企业、外国 MSB 和虚拟货币交易商办理 FINTRAC 注册。" data-title="MSB 注册" href="msb-registration.html">MSB 注册<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="获得 FINTRAC 注册 MSB 的两种途径：收购现成公司或自行注册。" data-title="收购或注册 MSB" href="buy-or-register-msb-canada.html">收购或注册 MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="根据您的业务编制 14 份 PCMLTFA 合规计划文件。" data-title="合规计划" href="compliance-programs.html">合规计划<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="根据 RPAA 向加拿大银行办理支付服务提供商注册。" data-title="RPAA 注册" href="rpaa-registration.html">RPAA 注册<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为 PSP 提供治理、风险、事件响应、资金保障和业务连续性框架。" data-title="RPAA 合规计划" href="rpaa-compliance-program.html">RPAA 合规计划<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一家已在 FINTRAC 注册为货币服务企业的加拿大公司。" data-title="待售 MSB" href="msb-for-sale.html">待售 MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一家加拿大公司（联邦或安大略省），通常在几小时至 24 小时内注册成立。" data-title="公司注册成立" href="incorporation-canada.html">公司注册成立<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="通过持牌的安大略省公证人合作伙伴，为在境外使用的加拿大公司文件办理公证和海牙认证。" data-title="海牙认证与公证" href="apostille-notarization-canada.html">海牙认证与公证<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一个通过FINTRAC API 报告提交（FINTRAC API report submission）方式检查、批准并提交 STR、LCTR、EFTR 和 LVCTR 的平台。" data-title="FINTRAC 报告软件" href="fintrac-reporting-software.html">FINTRAC 报告软件<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为外国 MSB 和进入加拿大的公司提供加拿大营业地址。" data-title="加拿大地址" href="canadian-address.html">加拿大地址<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="FINTRAC 要求的两年一次审查，以及合规检查准备。" data-title="有效性审查" href="effectiveness-reviews.html">有效性审查<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="面向一线员工、合规团队和管理层的反洗钱培训。" data-title="培训" href="training.html">培训<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">全部服务</p>
+<p class="mega-desc" data-mega-desc="">FINTRAC 和加拿大银行注册、合规计划、外包合规官、审查与培训。</p>
+<a class="mega-more" data-mega-more="" href="services.html" tabindex="-1">阅读更多<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li class="mega-item">
+<button aria-controls="mega-who" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">服务对象<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-who">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="外汇交易商、汇款企业以及其他需要在 FINTRAC 注册、保持合规并按时报告的企业。" data-title="货币服务企业" href="who-we-help.html#msb">货币服务企业<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="加密货币交易所和虚拟货币交易商，它们在 FINTRAC 注册为货币服务企业，并报告大额虚拟货币交易。" data-title="虚拟货币交易商" href="who-we-help.html#vc">虚拟货币交易商<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="支付处理商、钱包及其他根据 RPAA 在加拿大银行注册的 PSP，它们通常也需在 FINTRAC 注册。" data-title="支付服务提供商" href="who-we-help.html#psp">支付服务提供商<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="在加拿大境外、为加拿大客户提供服务的公司，需要加拿大公司、注册、加拿大地址、合规官或一家可收购的已注册公司。" data-title="进入加拿大的外国企业" href="who-we-help.html#foreign">进入加拿大的外国企业<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="需要了解自身义务并在发展过程中履行这些义务的初创企业和成长型公司。" data-title="支付与金融科技公司" href="who-we-help.html#fintech">支付与金融科技公司<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="报告实体中需要额外人手、审查或团队培训的合规官。" data-title="合规官" href="who-we-help.html#officers">合规官<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">货币服务企业</p>
+<p class="mega-desc" data-mega-desc="">外汇交易商、汇款企业以及其他需要在 FINTRAC 注册、保持合规并按时报告的企业。</p>
+<a class="mega-more" data-mega-more="" href="who-we-help.html#msb" tabindex="-1">阅读更多<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li><a class="mega-plain" href="how-we-work.html">工作方式</a></li>
+<li><a class="mega-plain" href="pricing.html">收费标准</a></li>
+<li><a class="mega-plain" href="guides.html">指南</a></li>
+<li><a class="mega-plain" href="about.html">关于我们</a></li>
+</ul>
+</nav>
+<div class="nav-end">
+        <!--i18n:switch--><details class="lang-switch" data-lang-switch><summary aria-label="语言: 简体中文"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 8h12.4M8 1.8c2 2 2 10.4 0 12.4M8 1.8c-2 2-2 10.4 0 12.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>简</span></summary><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk">Українська</a></li></ul></details><!--/i18n:switch-->
+<a class="nbtn nbtn-amber" data-track="nav-book" href="contact.html"><span>预约</span><span>咨询</span></a>
+<a class="nbtn nbtn-white" data-track="nav-gap-check" href="./#checker"><span>差距</span><span>检查</span></a>
+<a class="nbtn nbtn-grey" href="mailto:info@amlcanada.ca"><span>联系</span><span>我们</span></a>
+<button aria-controls="menu" aria-expanded="false" class="nav-menu" data-menu-open="" type="button">
+<svg aria-hidden="true"><use href="#i-menu"></use></svg>
+<span class="sr">菜单</span>
+</button>
+</div>
+</div>
+</header>
+<div aria-label="菜单" aria-modal="true" class="menu" data-menu="" hidden="" id="menu" role="dialog">
+<div class="menu-top">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<button class="nav-menu" data-menu-close="" type="button">
+<svg aria-hidden="true"><use href="#i-close"></use></svg>
+<span class="sr">关闭菜单</span>
+</button>
+</div>
+<nav aria-label="菜单" class="menu-links">
+<a data-menu-link="" href="./">首页</a>
+<a data-menu-link="" href="services.html">服务</a>
+<a data-menu-link="" href="who-we-help.html">服务对象</a>
+<a data-menu-link="" href="how-we-work.html">工作方式</a>
+<a data-menu-link="" href="pricing.html">收费标准</a>
+<a data-menu-link="" href="guides.html">指南</a>
+<a data-menu-link="" href="about.html">关于我们</a>
+<a data-menu-link="" href="contact.html">预约咨询</a>
+</nav>
+<div class="menu-sub">
+<a data-menu-link="" href="outsourced-compliance-officer.html">外包合规官</a><a data-menu-link="" href="msb-registration.html">MSB 注册</a><a data-menu-link="" href="buy-or-register-msb-canada.html">收购或注册 MSB</a><a data-menu-link="" href="compliance-programs.html">合规计划</a><a data-menu-link="" href="rpaa-registration.html">RPAA 注册</a><a data-menu-link="" href="rpaa-compliance-program.html">RPAA 合规计划</a><a data-menu-link="" href="msb-for-sale.html">待售 MSB</a><a data-menu-link="" href="incorporation-canada.html">公司注册成立</a><a data-menu-link="" href="apostille-notarization-canada.html">海牙认证与公证</a><a data-menu-link="" href="fintrac-reporting-software.html">FINTRAC 报告软件</a><a data-menu-link="" href="canadian-address.html">加拿大地址</a><a data-menu-link="" href="effectiveness-reviews.html">有效性审查</a><a data-menu-link="" href="training.html">培训</a>
+</div>
+<!--i18n:switch--><nav class="lang-menu" aria-label="语言"><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk">Українська</a></li></ul></nav><!--/i18n:switch-->
+    <p class="menu-note"><a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a></p>
+</div>
+<main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-theme="dark">
+<canvas aria-hidden="true" class="page-canvas" data-label="指南 · 报告" data-page-canvas=""></canvas>
+<div aria-hidden="true" class="page-boxes" data-page-boxes=""></div>
+<div aria-hidden="true" class="page-shade"></div>
+<div class="wrap page-hero-inner">
+<nav aria-label="面包屑导航" class="crumbs"><a href="./">首页</a><span aria-hidden="true">/</span><a href="guides.html">指南</a><span aria-hidden="true">/</span><span aria-current="page">FINTRAC API 报告</span></nav>
+<h1 id="page-title">FINTRAC API 报告：通过 API 提交报告如何运作</h1>
+<p class="guide-meta">指南 · 发布于 2026 年 11 月 28 日 · 阅读约 4 分钟 · AML Canada</p>
+<p class="page-lede">FINTRAC API 报告是一种安全的系统对系统连接，可将报告数据直接发送给 FINTRAC。它接收可疑交易报告、大额现金交易报告、大额虚拟货币交易报告、电子资金转账报告和赌场支付报告，FINTRAC 将其定位于报告量较大的企业。</p>
+</div>
+</section>
+<section aria-labelledby="tk-title" class="takeaways" data-theme="light" id="start">
+<div class="wrap">
+<div class="tk-card">
+<h2 class="fee-label" id="tk-title">要点</h2>
+<ul class="tk-list">
+<li>FINTRAC 的 API 接收 STR、LCTR、LVCTR、EFTR 和赌场支付报告。</li>
+<li>您至少需要一个应用程序和一个密钥（secret），通过 FINTRAC 的 API 门户设置。</li>
+<li>单份报告最多包含 500 笔交易；批量文件最多包含 5,000 份报告，且不超过 300 MB。</li>
+<li>FINTRAC 的响应会显示每份报告是被接受、附警告接受还是被拒绝。</li>
+</ul>
+</div>
+</div>
+</section>
+<section aria-label="指南" class="guide" data-theme="light">
+<div class="wrap legal-grid">
+<nav aria-label="本页内容" class="legal-toc">
+<p class="legal-toc-h">本页内容</p>
+<ol>
+<li><a href="#what-it-is">什么是 FINTRAC API 报告提交？</a></li>
+<li><a href="#which-reports">哪些报告可以通过 API 发送？</a></li>
+<li><a href="#enrolment">如何注册 FINTRAC API 报告？</a></li>
+<li><a href="#endpoints">API 端点如何运作？</a></li>
+<li><a href="#limits">API 提交有哪些限制？</a></li>
+<li><a href="#schemas">FINTRAC 发布了哪些技术文档？</a></li>
+<li><a href="#acknowledgements">提交后 FINTRAC 会返回什么？</a></li>
+<li><a href="#build-or-use">自建连接还是使用报告软件</a></li>
+</ol>
+</nav>
+<article class="legal-body guide-body">
+<section class="legal-sec guide-sec" id="what-it-is">
+<h2>什么是 FINTRAC API 报告提交？</h2>
+<p>FINTRAC API 报告提交是 FINTRAC 两种电子报告方式之一。根据 <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC 的 API 报告提交页面</a>，它允许“以安全的系统对系统方式传输报告信息”。另一种方式是 FINTRAC 网上报告系统（Web Reporting System），它逐份提交报告，面向报告量较小的企业。</p>
+<p>正如 FINTRAC 的<a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">报告方式页面</a>所述，有互联网连接的企业必须以电子方式提交可疑交易报告、大额现金交易报告、大额虚拟货币交易报告、电子资金转账报告和赌场支付报告。不具备电子报告技术能力的企业必须使用 <a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">FINTRAC 的纸质表格</a>。</p>
+</section>
+<section class="legal-sec guide-sec" id="which-reports">
+<h2>哪些报告可以通过 API 发送？</h2>
+<p>截至 2026 年 11 月 28 日，FINTRAC 的 API 接受五类报告。名单人员或实体财产报告不能通过 API 提交，必须使用纸质表格。</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">报告</th><th scope="col">可否通过 API？</th><th scope="col">报告量较大企业的 API 过渡期</th><th scope="col">API 验证规则最近更新</th></tr></thead>
+<tbody>
+<tr><th scope="row">可疑交易报告</th><td>是</td><td>已于 2024 年 7 月 3 日结束</td><td>2025 年 2 月 14 日</td></tr>
+<tr><th scope="row">大额现金交易报告</th><td>是</td><td>已于 2023 年 11 月 6 日结束</td><td>2025 年 7 月 12 日</td></tr>
+<tr><th scope="row">大额虚拟货币交易报告</th><td>是</td><td>已于 2023 年 11 月 6 日结束</td><td>2025 年 7 月 12 日</td></tr>
+<tr><th scope="row">电子资金转账报告</th><td>是</td><td>已于 2024 年 8 月 22 日结束</td><td>2025 年 7 月 12 日</td></tr>
+<tr><th scope="row">赌场支付报告</th><td>是</td><td>已于 2024 年 8 月 22 日结束</td><td>2026 年 6 月 23 日</td></tr>
+<tr><th scope="row">名单人员或实体财产报告</th><td>否，仅限纸质表格</td><td>不适用</td><td>不适用</td></tr>
+</tbody>
+</table></div>
+<p>过渡期适用于通过 FINTRAC 正在停用的系统提交较大报告量的企业。各类报告的提交期限，请参阅我们的 <a href="fintrac-reporting-requirements.html">FINTRAC 报告要求指南</a>。</p>
+</section>
+<section class="legal-sec guide-sec" id="enrolment">
+<h2>如何注册 FINTRAC API 报告？</h2>
+<p>通过 API 提交需要一个应用程序，FINTRAC 表示至少需要一个应用程序和一个密钥。您的技术管理员登录 <a href="https://www140.fintrac-canafe.canada.ca/home" rel="noopener">FINTRAC API 门户</a>，获取注册说明，并了解如何创建用于验证提交的应用程序和密钥（secret keys）。</p>
+<p>报告量较大但尚无 API 访问权限的企业，可通过 F2R@fintrac-canafe.gc.ca 联系 FINTRAC。该邮箱也处理有关 API 报告提交的技术支持问题。</p>
+</section>
+<section class="legal-sec guide-sec" id="endpoints">
+<h2>API 端点如何运作？</h2>
+<p>FINTRAC 有两组 API 端点：一组用于单份报告，另一组用于一次批量提交多份报告。两组都支持三种操作：创建报告提交、更改报告提交和删除报告提交。FINTRAC 在其 <a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">Swagger 页面</a>上发布端点定义。</p>
+<p>FINTRAC 还单独发布了一个删除模式（delete schema），用于删除您已提交的报告。</p>
+</section>
+<section class="legal-sec guide-sec" id="limits">
+<h2>API 提交有哪些限制？</h2>
+<p>单份端点每份报告最多接收 500 笔交易，文件最大 25 MB。批量文件以 300 MB 为限，视报告所含数据量而定，最多可包含 5,000 份报告，每份报告最多 5,000 笔交易。超出这些限制时，FINTRAC 表示您必须为额外的交易创建新报告。</p>
+<ul>
+<li>如需关联拆分到多份报告中的交易，请在报告参考编号后添加 -01 或 -02 等后缀，并在各份报告之间连续计算交易编号。</li>
+<li>一笔交易最多可包含 50 个起始操作和 50 个完成操作，前提是它们发生在同一日期和时间。</li>
+<li>发生在不同日期和时间的操作，即使不足 50 个，也需要在同一报告中另建一笔交易。</li>
+</ul>
+</section>
+<section class="legal-sec guide-sec" id="schemas">
+<h2>FINTRAC 发布了哪些技术文档？</h2>
+<p>FINTRAC 为每类报告发布 JSON 模式和一套验证规则，另有用于批量提交、验证消息（validation messages）和删除的共用模式。它还为部分报告发布 JSON 示例，例如涵盖发起和最终接收的四个 EFTR 场景，以及 PDF 格式的 EFTR 模拟表格。</p>
+<p>每条规则都列明字段、规则类型和操作。例如，在 FINTRAC 的 <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">LCTR API 验证规则</a>中，缺少活动行业属于“存在性”规则，操作为“Reject”（拒绝），消息为“Field is mandatory. (329)”。其他规则的操作为“Warning”（警告）。这些文档各有更新日期，列于 FINTRAC 的 API 报告提交页面。</p>
+</section>
+<section class="legal-sec guide-sec" id="acknowledgements">
+<h2>提交后 FINTRAC 会返回什么？</h2>
+<p>FINTRAC 会返回一份按您的报告参考编号确认每份报告的响应。在 FINTRAC 的<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">验证消息示例</a>中，批量响应给出总体状态、处理时间，以及无警告接受、附警告接受和被拒绝的报告数量。</p>
+<p>业务规则消息给出字段路径、规则编号、类型（“reject”或“warning”）以及附英文和法文说明的错误代码；模式错误则给出模式路径和一条消息。响应将附警告接受的报告与被拒绝的报告分开计数。</p>
+</section>
+<section class="legal-sec guide-sec" id="build-or-use">
+<h2>自建连接还是使用报告软件</h2>
+<p>企业可以按照 FINTRAC 的模式和规则自建连接，也可以使用具备此功能的软件。无论哪种方式，企业仍须对其报告内容负责。</p>
+<p>我们的 <a href="fintrac-reporting-software.html">FINTRAC 报告软件</a>可准备 STR、LCTR、EFTR、LVCTR 和 CDR，在审批前运行验证，并在您已注册的情况下通过 FINTRAC API 报告提交，同时记录 FINTRAC 的确认、警告和拒绝信息。我们也协助办理 API 注册。验证并不保证 FINTRAC 会接受报告。关于报告本身，请参阅我们关于<a href="fintrac-eft-reporting.html">提交 EFTR</a> 和<a href="large-cash-transaction-report-canada.html">大额现金交易报告</a>的指南。</p>
+</section>
+<p class="sources">资料来源：<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC，FINTRAC API 报告提交</a>；<a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">FINTRAC，向 FINTRAC 报告的方式</a>；<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">FINTRAC，LCTR API 验证规则</a>；<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">FINTRAC，验证消息示例（JSON）</a>；<a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">FINTRAC API 端点（Swagger）</a>；<a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">FINTRAC，纸质报告表格</a>。核查日期：2026 年 11 月 28 日。一般信息，不构成法律意见。</p>
+</article>
+</div>
+</section>
+<section aria-label="相关服务" class="gcta" data-theme="light">
+<div class="wrap">
+<a class="gcta-card" data-theme="dark" data-track="guide-service" href="fintrac-reporting-software.html">
+<span class="fee-label">需要帮助吗？</span>
+<span class="gcta-name">FINTRAC 报告软件</span>
+<span class="gcta-desc">一个通过FINTRAC API 报告提交（FINTRAC API report submission）方式检查、批准并提交 STR、LCTR、EFTR 和 LVCTR 的平台。</span>
+<span class="gcta-price">按需报价</span>
+<span aria-hidden="true" class="gcta-go"><svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="faq faq-inner" data-theme="light">
+<div class="wrap faq-grid">
+<div class="faq-head">
+<h2 id="faq-title">FINTRAC API 报告：常见问题</h2>
+<p>仍不确定？<a href="contact.html">预约咨询</a>或发送邮件至 <a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>。</p>
+</div>
+<div class="faq-panel">
+<details><summary>FINTRAC API 报告是强制性的吗？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC 要求有互联网连接的企业以电子方式报告。其 API 页面指出，通过已停用系统发送较大报告量的企业，须在过渡日期前完成向 API 的迁移。FINTRAC 将其网上报告系统定位于报告量较小的企业。</p></details>
+<details><summary>我可以通过 API 提交名单人员或实体财产报告吗？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>不可以。FINTRAC 表示，名单人员或实体财产报告必须使用纸质表格提交。</p></details>
+<details><summary>一份 API 报告可以包含多少笔交易？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>通过单份端点，每份报告最多 500 笔交易，上限 25 MB。批量文件在 300 MB 以内最多可包含 5,000 份报告，每份报告 5,000 笔交易。</p></details>
+<details><summary>我可以更改或删除通过 API 发送的报告吗？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>可以。单份和批量两组端点都支持创建、更改和删除报告提交。</p></details>
+<details><summary>关于 FINTRAC API 访问权限应联系谁？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC 请企业发送电子邮件至 F2R@fintrac-canafe.gc.ca，申请 API 访问权限并获取 API 报告提交方面的技术支持。</p></details>
+</div>
+</div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"FINTRAC API 报告是强制性的吗？","acceptedAnswer":{"@type":"Answer","text":"FINTRAC 要求有互联网连接的企业以电子方式报告。其 API 页面指出，通过已停用系统发送较大报告量的企业，须在过渡日期前完成向 API 的迁移。FINTRAC 将其网上报告系统定位于报告量较小的企业。"}},{"@type":"Question","name":"我可以通过 API 提交名单人员或实体财产报告吗？","acceptedAnswer":{"@type":"Answer","text":"不可以。FINTRAC 表示，名单人员或实体财产报告必须使用纸质表格提交。"}},{"@type":"Question","name":"一份 API 报告可以包含多少笔交易？","acceptedAnswer":{"@type":"Answer","text":"通过单份端点，每份报告最多 500 笔交易，上限 25 MB。批量文件在 300 MB 以内最多可包含 5,000 份报告，每份报告 5,000 笔交易。"}},{"@type":"Question","name":"我可以更改或删除通过 API 发送的报告吗？","acceptedAnswer":{"@type":"Answer","text":"可以。单份和批量两组端点都支持创建、更改和删除报告提交。"}},{"@type":"Question","name":"关于 FINTRAC API 访问权限应联系谁？","acceptedAnswer":{"@type":"Answer","text":"FINTRAC 请企业发送电子邮件至 F2R@fintrac-canafe.gc.ca，申请 API 访问权限并获取 API 报告提交方面的技术支持。"}}]}</script>
+<section aria-labelledby="gm-title" class="guides-more" data-theme="light">
+<div class="wrap">
+<h2 id="gm-title">更多指南</h2>
+<div class="gcard-grid">
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">大额现金交易</span>
+<h3>加拿大大额现金交易报告：如何提交 LCTR</h3>
+<p>在加拿大，当您在一笔交易中、或在 24 小时规则关联的多笔交易中收到 10,000 加元或以上现金时，须向 FINTRAC 提交大额现金交易报告。您必须在收到现金之日后 15 个日历日内提交，并保留副本至少 5 年。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-eft-reporting.html">
+<span class="gcard-tag">EFT 报告</span>
+<h3>FINTRAC EFT 报告：谁提交 EFTR，何时提交</h3>
+<p>当金融实体、货币服务企业、外国货币服务企业或赌场发起或最终接收 10,000 加元或以上的国际电子资金转账时，适用 FINTRAC EFT 报告要求。电子资金转账报告（EFTR）须在 5 个工作日内提交。加拿大境内的转账无需报告。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
+<span class="gcard-tag">报告</span>
+<h3>如何向 FINTRAC 提交可疑交易报告</h3>
+<p>向 FINTRAC 提交可疑交易报告时，您需完成评估，确认有合理理由怀疑，然后在切实可行的情况下尽快通过 FINTRAC 网上报告系统、FINTRAC API 报告提交，或在无法电子报告时以纸质方式提交报告。表格共六个部分，其中两部分是您自己撰写的叙述。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="close-title" class="close" data-theme="dark">
+<canvas aria-hidden="true" class="close-canvas" data-close-canvas=""></canvas>
+<div class="wrap close-inner">
+<h2 id="close-title">告诉我们您需要哪方面的帮助。</h2>
+<a class="btn btn-amber" data-track="close-book" href="contact.html?need=reporting">预约咨询 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
+</section>
+<p class="i18n-note wrap">本页译自英文。如有出入，以英文版本为准。 <a href="https://amlcanada.ca/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">阅读英文版</a></p></main>
+<footer class="footer" data-theme="dark">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<p>加拿大反洗钱与监管合规服务。私营咨询公司，与 FINTRAC 或加拿大银行没有关联。</p>
+</div>
+<nav aria-label="服务" class="footer-col">
+<p class="footer-h">服务</p>
+<a href="outsourced-compliance-officer.html">外包合规官</a>
+<a href="msb-registration.html">MSB 注册</a>
+<a href="buy-or-register-msb-canada.html">收购或注册 MSB</a>
+<a href="compliance-programs.html">合规计划</a>
+<a href="rpaa-registration.html">RPAA 注册</a>
+<a href="rpaa-compliance-program.html">RPAA 合规计划</a>
+<a href="msb-for-sale.html">待售 MSB</a>
+<a href="incorporation-canada.html">公司注册成立</a>
+<a href="apostille-notarization-canada.html">海牙认证与公证</a>
+<a href="fintrac-reporting-software.html">FINTRAC 报告软件</a>
+<a href="canadian-address.html">加拿大地址</a>
+<a href="effectiveness-reviews.html">有效性审查</a>
+<a href="training.html">培训</a>
+</nav>
+<nav aria-label="公司" class="footer-col">
+<p class="footer-h">公司</p>
+<a href="who-we-help.html">服务对象</a>
+<a href="how-we-work.html">工作方式</a>
+<a href="pricing.html">收费标准</a>
+<a href="guides.html">指南</a>
+<a href="about.html">关于我们</a>
+<a href="../careers.html">招聘</a>
+<a href="contact.html">预约咨询</a>
+</nav>
+<div class="footer-col">
+<p class="footer-h">联系方式</p>
+<a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>
+<a href="tel:+18078060444">+1 807-806-0444</a>
+<a href="https://wa.me/18078060444" rel="noopener">WhatsApp</a>
+<a href="https://t.me/sabbasi_1" rel="noopener">Telegram</a>
+<a href="https://www.linkedin.com/company/amlcanada/" rel="noopener">LinkedIn</a>
+<address>Suite 211, 320 Matheson Blvd West<br/>Mississauga, ON L5R 3R1</address>
+</div>
+</div>
+<div class="wrap footer-base">
+<p>© <span data-year="">2026</span> ComplyFactor Limited。AML Canada 由 <a href="https://complyfactor.com" rel="noopener">ComplyFactor Limited</a> 运营。</p>
+<p class="footer-legal"><a href="../privacy.html">隐私</a><a href="../terms.html">条款</a><button class="footer-cookie" data-consent-open="" hidden="" type="button">Cookie 设置</button></p>
+</div>
+<div class="wrap footer-note"><p>本网站信息仅为一般性信息，不构成法律意见。</p></div>
+</footer>
+<div aria-label="Cookie 设置" class="consent" data-consent="" hidden="" role="region">
+<p>我们希望使用 Google Analytics 和 Microsoft Clarity 的 Cookie 来了解本网站的使用情况。只有在您同意后才会加载。<a href="../privacy.html#cookies">我们如何使用数据</a></p>
+<div class="consent-actions">
+<button class="nbtn nbtn-grey" data-consent-no="" type="button"><span>拒绝</span></button>
+<button class="nbtn nbtn-amber" data-consent-yes="" type="button"><span>接受</span></button>
+</div>
+</div>
+<script defer="" src="../site-config.js"></script>
+<script defer="" src="../analytics.js"></script>
+<script>window.I18N={"Client · ID verified": "客户 · 身份已核实", "4 cash deposits · 24h · $9,600 avg": "4笔现金存款 · 24小时 · 平均9,600加元", "Intl EFT · $14,500 · Reportable": "国际电子资金转账 · 14,500加元 · 须报告", "Name screen · Clear": "姓名筛查 · 无匹配", "FINTRAC registration": "FINTRAC 注册", "MSB registration": "MSB 注册", "A representative for service in Canada": "一名在加拿大的送达代表", "A named compliance officer": "一名指定的合规官", "Compliance programs": "合规计划", "Written policies and procedures": "书面政策和程序", "A documented risk assessment": "一份书面风险评估", "An ongoing training program": "持续的培训计划", "Training": "培训", "An effectiveness review in the last two years": "过去两年内进行过有效性审查", "Effectiveness reviews": "有效性审查", "FINTRAC registration, in progress": "FINTRAC 注册，进行中", "In place": "已到位", "of {total}": "/ {total}", "{have} of {total} in place.": "已具备 {have}/{total} 项。", "Gaps: {list}.": "缺口：{list}。", "No gaps flagged. We'd like a second opinion.": "未发现缺口。我们希望听取第二意见。", "and": "和", "That email address doesn't look complete. Please check it.": "该电子邮件地址似乎不完整。请检查。", "Please add your {list}.": "请填写您的{list}。", "Sending…": "正在发送…", "Thank you. We'll be in touch to find a time.": "谢谢。我们会与您联系约定时间。", "Online requests aren't switched on yet. Please email info@amlcanada.ca and we'll find a time.": "在线申请尚未开通。请发送电子邮件至 info@amlcanada.ca，我们会与您约定时间。", "That didn't go through. Please check your connection and try again.": "提交未成功。请检查您的网络连接后重试。", "Showing {n} of {total}": "显示 {n} / {total}"}</script><script defer="" src="../main.js"></script>
+</body>
+</html>

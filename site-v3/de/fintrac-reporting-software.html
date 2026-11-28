@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>FINTRAC-Meldesoftware für MSBs | AML Canada</title>
+<title>FINTRAC-Meldesoftware und Einreichung per API | AML Canada</title>
 <meta content="FINTRAC-Meldesoftware für STRs, LCTRs, EFTRs, LVCTRs und CDRs: Datenimport, Prüfungen nach der 24-Stunden-Regel, Validierung, Genehmigung nach dem Vier-Augen-Prinzip (maker-checker) und Einreichung per API." name="description"/>
 <link href="https://amlcanada.ca/de/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="FINTRAC-Meldesoftware für MSBs | AML Canada" property="og:title"/>
+<meta content="FINTRAC-Meldesoftware und Einreichung per API | AML Canada" property="og:title"/>
 <meta content="FINTRAC-Meldesoftware für STRs, LCTRs, EFTRs, LVCTRs und CDRs: Datenimport, Prüfungen nach der 24-Stunden-Regel, Validierung, Genehmigung nach dem Vier-Augen-Prinzip (maker-checker) und Einreichung per API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/de/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Web-Meldesystem von FINTRAC (FINTRAC Web Reporting System).</strong> Sie erfassen Meldungen einzeln im Browser und reichen sie ein. Laut FINTRAC ist es auf Unternehmen mit geringerem Meldeaufkommen ausgerichtet.</li>
 <li><strong>API-Meldungsübermittlung von FINTRAC (FINTRAC API report submission).</strong> Eine System-zu-System-Verbindung, die Meldedaten direkt an FINTRAC sendet, ausgerichtet auf Unternehmen mit höherem Aufkommen.</li>
 </ul>
-<p>Die älteren Batch-Systeme werden außer Betrieb genommen. Die Übergangsfristen von FINTRAC für die Umstellung von Meldungen mit höherem Aufkommen auf die API endeten am 6. November 2023 für LCTRs und LVCTRs, am 3. Juli 2024 für STRs und am 22. August 2024 für EFTRs und Meldungen von Kasinoauszahlungen (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, geprüft am 15. November 2026).</p>
+<p>Die älteren Batch-Systeme werden außer Betrieb genommen. Die Übergangsfristen von FINTRAC für die Umstellung von Meldungen mit höherem Volumen auf die API endeten am 6. November 2023 für LCTRs und LVCTRs, am 3. Juli 2024 für STRs und am 22. August 2024 für EFTRs und Meldungen von Kasinoauszahlungen (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, geprüft am 15. November 2026). Unser <a href="fintrac-api-report-submission.html">Leitfaden zur API-Einreichung bei FINTRAC</a> behandelt Anmeldung und Validierung, und der <a href="fintrac-24-hour-rule.html">Leitfaden zur 24-Stunden-Regel</a> die Zusammenfassung.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Drei Wege, Meldungen bei FINTRAC einzureichen</h2>
@@ -323,7 +323,7 @@
 <h2>Worauf Sie bei FINTRAC-Meldesoftware achten sollten</h2>
 <p>Welches Produkt Sie auch in Betracht ziehen, für FINTRAC-Meldungen sind diese Fragen entscheidend:</p>
 <ul>
-<li><strong>Abgedeckte Meldungen.</strong> Deckt es die Meldungen ab, die Sie einreichen: Verdachtsmeldungen (STR), Meldungen großer Bargeldtransaktionen (LCTR), Meldungen elektronischer Überweisungen (EFTR), Meldungen großer Transaktionen in virtueller Währung (LVCTR) und bei Kasinos Meldungen von Kasinoauszahlungen? Meldungen von Vermögen gelisteter Personen oder Einrichtungen erfolgen auf Papier.</li>
+<li><strong>Abgedeckte Meldungen.</strong> Deckt die Software die Meldungen ab, die Sie einreichen: <a href="how-to-file-str-fintrac.html">STRs</a>, <a href="large-cash-transaction-report-canada.html">LCTRs</a>, <a href="fintrac-eft-reporting.html">EFTRs</a>, <a href="large-virtual-currency-transaction-report.html">LVCTRs</a> und, bei Kasinos, Meldungen von Kasinoauszahlungen? Meldungen über Vermögen gelisteter Personen oder Organisationen erfolgen auf Papier.</li>
 <li><strong>24-Stunden-Regel.</strong> Wendet es die Regel für jede Meldungsart an und zeigt es, welche Transaktionen es zusammengefasst hat, damit Ihr Team dies bestätigen kann?</li>
 <li><strong>Validierung.</strong> Prüft es Pflichtfelder und Felder mit Pflichtangabe, falls zutreffend, vor dem Einreichen und trennt es Warnungen von blockierenden Fehlern, wie es die Validierung von FINTRAC tut?</li>
 <li><strong>Freigabepfad.</strong> Können Sie zeigen, wer jede Meldung erstellt, geprüft, freigegeben und eingereicht hat, und wann?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Leitfäden zum Thema</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Meldungen</span>
-<h3>FINTRAC-Meldungen für MSBs: welche Meldung und wann</h3>
-<p>Money Services Businesses melden verdächtige Transaktionen, große Bargeldbeträge, internationale Überweisungen, große Eingänge virtueller Währung und Vermögen gelisteter Personen an FINTRAC. Jede Meldung hat einen eigenen Auslöser und eine eigene Frist.</p>
+<h3>So reichen Sie eine Verdachtsmeldung (STR) bei FINTRAC ein</h3>
+<p>Um eine Verdachtsmeldung bei FINTRAC einzureichen, schließen Sie Ihre Bewertung ab, bestätigen, dass Sie hinreichende Verdachtsgründe haben, und reichen die Meldung dann so bald wie praktisch möglich über das Web-Meldesystem von FINTRAC, über die API-Einreichung von FINTRAC oder, wenn Sie nicht elektronisch melden können, auf Papier ein. Das Formular hat sechs Abschnitte, und zwei davon sind Ihre eigene schriftliche Darstellung.</p>
+<span class="link-ink">Leitfaden lesen <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Meldungen</span>
+<h3>FINTRAC-Meldungen per API: So funktioniert die Einreichung per API</h3>
+<p>FINTRAC-Meldungen per API laufen über eine sichere System-zu-System-Verbindung, die Meldedaten direkt an FINTRAC sendet. Sie nimmt Verdachtsmeldungen, Meldungen großer Bargeldtransaktionen, großer Transaktionen in virtueller Währung, elektronischer Überweisungen und von Kasinoauszahlungen an, und FINTRAC richtet sie an Unternehmen mit höherem Meldeaufkommen.</p>
+<span class="link-ink">Leitfaden lesen <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Große Bargeldtransaktionen</span>
+<h3>Meldung großer Bargeldtransaktionen in Kanada: So reichen Sie eine LCTR ein</h3>
+<p>Eine Meldung großer Bargeldtransaktionen wird in Kanada bei FINTRAC eingereicht, wenn Sie 10.000 $ oder mehr in bar in einer Transaktion erhalten oder in mehreren, die die 24-Stunden-Regel verbindet. Sie müssen sie innerhalb von 15 Kalendertagen nach dem Tag des Bargeldeingangs einreichen und eine Kopie mindestens 5 Jahre aufbewahren.</p>
 <span class="link-ink">Leitfaden lesen <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

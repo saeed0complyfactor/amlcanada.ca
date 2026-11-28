@@ -1242,7 +1242,7 @@ DEEP["fintrac-reporting-software.html"] = dict(
     checked="23 November 2026",
     name="FINTRAC reporting software",
     modified="2026-11-23",
-    title="FINTRAC Reporting Software for MSBs | AML Canada",
+    title="FINTRAC Reporting Software and API Submission | AML Canada",
     desc="FINTRAC reporting software for STRs, LCTRs, EFTRs, LVCTRs and CDRs: data import, 24-hour rule checks, validation, maker-checker approval and API submission.",
     service_type="FINTRAC reporting software",
     offers=[],
@@ -1273,7 +1273,7 @@ DEEP["fintrac-reporting-software.html"] = dict(
             <li><strong>FINTRAC Web Reporting System.</strong> You enter and submit reports one at a time in a browser. FINTRAC says it is geared to businesses with lower reporting volumes.</li>
             <li><strong>FINTRAC API report submission.</strong> A system-to-system connection that sends report data straight to FINTRAC, geared to businesses with higher volumes.</li>
           </ul>
-          <p>The older batch systems are being retired. FINTRAC's transition periods for moving higher-volume reporting to the API ended on November 6, 2023 for LCTRs and LVCTRs, July 3, 2024 for STRs, and August 22, 2024 for EFTRs and casino disbursement reports (<a href="{F_API}" rel="noopener">FINTRAC, API report submission</a>, checked November 15, 2026).</p>"""),
+          <p>The older batch systems are being retired. FINTRAC's transition periods for moving higher-volume reporting to the API ended on November 6, 2023 for LCTRs and LVCTRs, July 3, 2024 for STRs, and August 22, 2024 for EFTRs and casino disbursement reports (<a href="{F_API}" rel="noopener">FINTRAC, API report submission</a>, checked November 15, 2026). Our <a href="fintrac-api-report-submission.html">guide to FINTRAC API report submission</a> covers enrolment and validation, and the <a href="fintrac-24-hour-rule.html">24-hour rule guide</a> covers aggregation.</p>"""),
         ("three-ways", "Three ways to file with FINTRAC", f"""          <p>For the five electronic reports, the choice is between using one of FINTRAC's two systems directly and using a reporting platform that prepares reports and submits them through one of them. A business without the technical capability to report electronically must use FINTRAC's paper forms (<a href="{F_METHODS}" rel="noopener">FINTRAC, Methods to report</a>).</p>
           <div class="table-wrap"><table>
             <thead><tr><th scope="col">Option</th><th scope="col">How it works</th><th scope="col">Geared to</th><th scope="col">What you set up</th><th scope="col">Checks before submission</th></tr></thead>
@@ -1308,7 +1308,7 @@ DEEP["fintrac-reporting-software.html"] = dict(
           <p>Submitted reports are kept in an archive you can download as PDF or CSV. Retention controls are confirmed in writing during scoping. That gives your effectiveness reviewer, and FINTRAC's examiners, a time-stamped record of each report's review and sign-off, the JSON data sent and FINTRAC's response.</p>"""),
         ("look-for", "What to look for in FINTRAC reporting software", """          <p>Whichever product you consider, these are the questions that matter for FINTRAC reporting:</p>
           <ul>
-            <li><strong>Report coverage.</strong> Does it cover the reports you file: STRs, LCTRs, EFTRs, LVCTRs and, for casinos, casino disbursement reports? Listed person or entity property reports go on paper.</li>
+            <li><strong>Report coverage.</strong> Does it cover the reports you file: <a href="how-to-file-str-fintrac.html">STRs</a>, <a href="large-cash-transaction-report-canada.html">LCTRs</a>, <a href="fintrac-eft-reporting.html">EFTRs</a>, <a href="large-virtual-currency-transaction-report.html">LVCTRs</a> and, for casinos, casino disbursement reports? Listed person or entity property reports go on paper.</li>
             <li><strong>24-hour rule.</strong> Does it apply the rule for each report type, and show which transactions it grouped so your team can confirm?</li>
             <li><strong>Validation.</strong> Does it check mandatory and mandatory-if-applicable fields before submission, and separate warnings from blocking errors, as FINTRAC's own validation does?</li>
             <li><strong>Approval trail.</strong> Can you show who prepared, reviewed, approved and submitted each report, and when?</li>

@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>ПЗ для звітності до FINTRAC для MSB | AML Canada</title>
+<title>ПЗ для звітності до FINTRAC і надсилання через API | AML Canada</title>
 <meta content="ПЗ для звітності до FINTRAC для STR, LCTR, EFTR, LVCTR і CDR: імпорт даних, перевірки за правилом 24 годин, валідація, затвердження за принципом чотирьох очей (maker-checker) і подання через API." name="description"/>
 <link href="https://amlcanada.ca/uk/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="ПЗ для звітності до FINTRAC для MSB | AML Canada" property="og:title"/>
+<meta content="ПЗ для звітності до FINTRAC і надсилання через API | AML Canada" property="og:title"/>
 <meta content="ПЗ для звітності до FINTRAC для STR, LCTR, EFTR, LVCTR і CDR: імпорт даних, перевірки за правилом 24 годин, валідація, затвердження за принципом чотирьох очей (maker-checker) і подання через API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/uk/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Система веб-звітності FINTRAC (FINTRAC Web Reporting System).</strong> Ви вводите й подаєте звіти по одному в браузері. За словами FINTRAC, вона розрахована на компанії з невеликими обсягами звітності.</li>
 <li><strong>Подання звітів через API FINTRAC (FINTRAC API report submission).</strong> Міжсистемне з’єднання, яке надсилає дані звітів безпосередньо до FINTRAC; розраховане на компанії з більшими обсягами.</li>
 </ul>
-<p>Старі системи пакетного подання виводяться з експлуатації. Перехідні періоди FINTRAC для переведення звітності з великими обсягами на API завершилися 6 листопада 2023 р. для LCTR і LVCTR, 3 липня 2024 р. для STR і 22 серпня 2024 р. для EFTR і звітів про виплати казино (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, подання звітів через API</a>, перевірено 15 листопада 2026 р.).</p>
+<p>Старі пакетні системи виводяться з експлуатації. Перехідні періоди FINTRAC для перенесення великої звітності на API завершилися 6 листопада 2023 р. для LCTR і LVCTR, 3 липня 2024 р. для STR і 22 серпня 2024 р. для EFTR і звітів про виплати казино (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, перевірено 15 листопада 2026 р.). Наш <a href="fintrac-api-report-submission.html">посібник щодо подання звітів до FINTRAC через API</a> охоплює реєстрацію і валідацію, а <a href="fintrac-24-hour-rule.html">посібник щодо правила 24 годин</a> — агрегування.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Три способи подання звітів до FINTRAC</h2>
@@ -323,7 +323,7 @@
 <h2>На що звертати увагу в ПЗ для звітності до FINTRAC</h2>
 <p>Хоч би який продукт ви розглядали, для звітності до FINTRAC важливі такі запитання:</p>
 <ul>
-<li><strong>Охоплення звітів.</strong> Чи охоплює він звіти, які ви подаєте: STR, LCTR, EFTR, LVCTR і, для казино, звіти про виплати казино? Звіти про майно осіб чи організацій, внесених до переліку, подаються на папері.</li>
+<li><strong>Охоплення звітів.</strong> Чи охоплює він звіти, які ви подаєте: <a href="how-to-file-str-fintrac.html">STR</a>, <a href="large-cash-transaction-report-canada.html">LCTR</a>, <a href="fintrac-eft-reporting.html">EFTR</a>, <a href="large-virtual-currency-transaction-report.html">LVCTR</a> і, для казино, звіти про виплати казино? Звіти про майно осіб чи організацій, внесених до переліку, подаються на папері.</li>
 <li><strong>Правило 24 годин.</strong> Чи застосовує він це правило для кожного типу звіту та чи показує, які операції він згрупував, щоб ваша команда могла це підтвердити?</li>
 <li><strong>Валідація.</strong> Чи перевіряє він до подання обов’язкові поля та поля з позначкою «mandatory if applicable» (обов’язково, якщо застосовно) і чи відокремлює попередження від блокувальних помилок, як це робить власна валідація FINTRAC?</li>
 <li><strong>Журнал затверджень.</strong> Чи можете ви показати, хто підготував, перевірив, затвердив і подав кожен звіт і коли?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Посібники на цю тему</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Звітність</span>
-<h3>Звітність MSB до FINTRAC: який звіт і коли</h3>
-<p>Компанії грошових послуг звітують до FINTRAC про підозрілі операції, великі суми готівки, міжнародні перекази, великі надходження віртуальної валюти та майно осіб, внесених до переліків. Кожен звіт має власну підставу й строк.</p>
+<h3>Як подати повідомлення про підозрілу операцію до FINTRAC</h3>
+<p>Щоб подати повідомлення про підозрілу операцію до FINTRAC, ви завершуєте оцінювання, підтверджуєте наявність обґрунтованих підстав для підозри, а потім подаєте повідомлення в найкоротший практично можливий строк через FINTRAC Web Reporting System, через API FINTRAC або, якщо ви не можете звітувати електронно, на папері. Форма має шість розділів, і два з них — ваш власний письмовий опис.</p>
+<span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Звітність</span>
+<h3>Звітність до FINTRAC через API: як працює подання звітів через API</h3>
+<p>Звітність до FINTRAC через API — це захищене з’єднання «система — система», яке передає дані звітів безпосередньо до FINTRAC. Воно приймає повідомлення про підозрілі операції, звіти про великі операції з готівкою, про великі операції з віртуальною валютою, про електронні перекази коштів і про виплати казино, і FINTRAC орієнтує його на компанії з більшими обсягами звітності.</p>
+<span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Великі операції з готівкою</span>
+<h3>Звіт про великі операції з готівкою в Канаді: як подати LCTR</h3>
+<p>Звіт про великі операції з готівкою в Канаді подається до FINTRAC, коли ви отримуєте 10 000 CAD або більше готівкою за одну операцію або за кілька операцій, пов’язаних правилом 24 годин. Його потрібно подати протягом 15 календарних днів після дня отримання готівки та зберігати копію щонайменше 5 років.</p>
 <span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

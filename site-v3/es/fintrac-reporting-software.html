@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Software de reportes a FINTRAC para MSB | AML Canada</title>
+<title>Software de reportes a FINTRAC y envío por API | AML Canada</title>
 <meta content="Software de reportes a FINTRAC para STR, LCTR, EFTR, LVCTR y CDR: importación de datos, comprobaciones de la regla de las 24 horas, validación, aprobación según el principio de los cuatro ojos (maker-checker) y envío por API." name="description"/>
 <link href="https://amlcanada.ca/es/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="Software de reportes a FINTRAC para MSB | AML Canada" property="og:title"/>
+<meta content="Software de reportes a FINTRAC y envío por API | AML Canada" property="og:title"/>
 <meta content="Software de reportes a FINTRAC para STR, LCTR, EFTR, LVCTR y CDR: importación de datos, comprobaciones de la regla de las 24 horas, validación, aprobación según el principio de los cuatro ojos (maker-checker) y envío por API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/es/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Sistema de Reporte Web de FINTRAC (FINTRAC Web Reporting System).</strong> Usted introduce y envía los reportes uno a uno en un navegador. FINTRAC indica que está pensado para empresas con volúmenes de reporte más bajos.</li>
 <li><strong>Envío de reportes por API de FINTRAC (FINTRAC API report submission).</strong> Una conexión de sistema a sistema que envía los datos de los reportes directamente a FINTRAC, pensada para empresas con volúmenes más altos.</li>
 </ul>
-<p>Los antiguos sistemas por lotes se están retirando. Los períodos de transición de FINTRAC para trasladar a la API los reportes de mayor volumen terminaron el 6 de noviembre de 2023 para los LCTR y LVCTR, el 3 de julio de 2024 para los STR y el 22 de agosto de 2024 para los EFTR y los reportes de desembolsos de casino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, consultado el 15 de noviembre de 2026).</p>
+<p>Los antiguos sistemas por lotes se están retirando. Los períodos de transición de FINTRAC para trasladar los reportes de mayor volumen a la API terminaron el 6 de noviembre de 2023 para los LCTR y LVCTR, el 3 de julio de 2024 para los STR y el 22 de agosto de 2024 para los EFTR y los reportes de desembolsos de casino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, verificado el 15 de noviembre de 2026). Nuestra <a href="fintrac-api-report-submission.html">guía sobre el envío de reportes a FINTRAC por API</a> trata la inscripción y la validación, y la <a href="fintrac-24-hour-rule.html">guía sobre la regla de las 24 horas</a> trata la agregación.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Tres formas de presentar reportes a FINTRAC</h2>
@@ -323,7 +323,7 @@
 <h2>Qué buscar en un software de reportes a FINTRAC</h2>
 <p>Sea cual sea el producto que considere, estas son las preguntas que importan para los reportes a FINTRAC:</p>
 <ul>
-<li><strong>Cobertura de reportes.</strong> ¿Cubre los reportes que usted presenta: STR, LCTR, EFTR, LVCTR y, en el caso de los casinos, los reportes de desembolsos de casino? Los reportes de bienes de personas o entidades incluidas en listas se presentan en papel.</li>
+<li><strong>Cobertura de reportes.</strong> ¿Cubre los reportes que usted presenta: <a href="how-to-file-str-fintrac.html">STR</a>, <a href="large-cash-transaction-report-canada.html">LCTR</a>, <a href="fintrac-eft-reporting.html">EFTR</a>, <a href="large-virtual-currency-transaction-report.html">LVCTR</a> y, en los casinos, los reportes de desembolsos de casino? Los reportes de bienes de personas o entidades incluidas en listas se presentan en papel.</li>
 <li><strong>Regla de las 24 horas.</strong> ¿Aplica la regla para cada tipo de reporte y muestra qué operaciones agrupó para que su equipo pueda confirmarlo?</li>
 <li><strong>Validación.</strong> ¿Comprueba los campos obligatorios y obligatorios si corresponde antes del envío, y separa las advertencias de los errores bloqueantes, como hace la propia validación de FINTRAC?</li>
 <li><strong>Registro de aprobaciones.</strong> ¿Puede demostrar quién preparó, revisó, aprobó y envió cada reporte, y cuándo?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Guías sobre este tema</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Reportes</span>
-<h3>Reportes a FINTRAC para MSB: qué reporte y cuándo</h3>
-<p>Las empresas de servicios monetarios reportan a FINTRAC las operaciones sospechosas, el efectivo de gran cuantía, las transferencias internacionales, las recepciones de moneda virtual de gran cuantía y los bienes de personas incluidas en listas. Cada reporte tiene su propio desencadenante y plazo.</p>
+<h3>Cómo presentar un reporte de operaciones sospechosas a FINTRAC</h3>
+<p>Para presentar un reporte de operaciones sospechosas a FINTRAC, usted completa su evaluación, confirma que tiene motivos razonables para sospechar y luego envía el reporte tan pronto como sea factible a través del Sistema de Reporte Web de FINTRAC, del envío de reportes por API de FINTRAC o, si no puede reportar electrónicamente, en papel. El formulario tiene seis secciones, y dos de ellas son su propia narrativa escrita.</p>
+<span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Reportes</span>
+<h3>Reportes a FINTRAC por API: cómo funciona el envío de reportes por API</h3>
+<p>Los reportes a FINTRAC por API son una conexión segura de sistema a sistema que envía los datos de los reportes directamente a FINTRAC. Acepta reportes de operaciones sospechosas, de efectivo de gran cuantía, de gran cuantía en moneda virtual, de transferencias electrónicas de fondos y de desembolsos de casino, y FINTRAC la orienta a empresas con mayores volúmenes de reporte.</p>
+<span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Operaciones en efectivo de gran cuantía</span>
+<h3>Reporte de operaciones en efectivo de gran cuantía en Canadá: cómo presentar un LCTR</h3>
+<p>En Canadá, el reporte de operaciones en efectivo de gran cuantía se presenta a FINTRAC cuando usted recibe 10.000 $ o más en efectivo en una operación, o en varias que la regla de las 24 horas vincula. Debe enviarlo dentro de los 15 días naturales siguientes al día en que recibe el efectivo, y conservar una copia durante al menos 5 años.</p>
 <span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

@@ -220,13 +220,13 @@ GUIDES["fintrac-reporting-requirements.html"] = dict(
         ("overview", "The reports at a glance", f"""          {REPORTS_TABLE}
           <p>Amounts are in Canadian dollars, or the equivalent in another currency or in virtual currency.</p>"""),
         ("str", "Suspicious transaction reports (STR)", f"""          <p>You must report a transaction, or an attempted one, when you have reasonable grounds to suspect it's related to money laundering, terrorist financing or, since August 19, 2024, a sanctions evasion offence (<a href="{L_PCMLTFA}" rel="noopener">PCMLTFA section 7</a>). A sanctions evasion offence means breaching a sanctions restriction under the United Nations Act, the Special Economic Measures Act or the Justice for Victims of Corrupt Foreign Officials Act. <a href="{F_SANC}" rel="noopener">FINTRAC's sanctions evasion guidance</a> explains how to flag these reports, and its <a href="{F_SANC_NOTICE}" rel="noopener">August 2024 notice</a> announced the change.</p>
-          <p>There's no minimum amount. FINTRAC expects the report "as soon as practicable": somewhere between immediately and as soon as possible, with completing the STR taking priority over other tasks.</p>
+          <p>There's no minimum amount. FINTRAC expects the report "as soon as practicable": somewhere between immediately and as soon as possible, with completing the STR taking priority over other tasks. For the full rules, see our <a href="how-to-file-str-fintrac.html">guide to filing an STR with FINTRAC</a>.</p>
           <p>Good STRs explain why: what you saw, the indicators, and how the facts fit together. A transaction can need both an STR and another report, for example a suspicious large cash deposit.</p>"""),
-        ("lctr", "Large cash transaction reports (LCTR)", f"""          <p>When you receive $10,000 or more in cash, in one transaction or in several that the 24-hour rule adds together, you report it within 15 calendar days. See <a href="{F_LCTR}" rel="noopener">FINTRAC's LCTR guidance</a>.</p>"""),
-        ("eftr", "Electronic funds transfer reports (EFTR)", """          <p>International electronic funds transfers of $10,000 or more, sent or finally received, in one transfer or in several that the 24-hour rule adds together, are reported within 5 working days.</p>"""),
-        ("lvctr", "Large virtual currency transaction reports (LVCTR)", """          <p>When you receive virtual currency worth $10,000 or more, in one transaction or in several that the 24-hour rule adds together, you report it within 5 working days after the day you receive it. A working day is Monday to Friday, excluding public holidays.</p>"""),
+        ("lctr", "Large cash transaction reports (LCTR)", f"""          <p>When you receive $10,000 or more in cash, in one transaction or in several that the 24-hour rule adds together, you report it within 15 calendar days. See <a href="{F_LCTR}" rel="noopener">FINTRAC's LCTR guidance</a>. For the full rules, see our <a href="large-cash-transaction-report-canada.html">guide to the large cash transaction report</a>.</p>"""),
+        ("eftr", "Electronic funds transfer reports (EFTR)", """          <p>International electronic funds transfers of $10,000 or more, sent or finally received, in one transfer or in several that the 24-hour rule adds together, are reported within 5 working days. For the full rules, see our <a href="fintrac-eft-reporting.html">guide to FINTRAC EFT reporting</a>. Higher-volume reporters send these reports through FINTRAC's API, which our <a href="fintrac-reporting-software.html">reporting software</a> submits to.</p>"""),
+        ("lvctr", "Large virtual currency transaction reports (LVCTR)", """          <p>When you receive virtual currency worth $10,000 or more, in one transaction or in several that the 24-hour rule adds together, you report it within 5 working days after the day you receive it. A working day is Monday to Friday, excluding public holidays. For the full rules, see our <a href="large-virtual-currency-transaction-report.html">guide to the large virtual currency transaction report</a>.</p>"""),
         ("24-hour-rule", "The 24-hour rule", f"""          <p>The 24-hour rule stops threshold reporting being avoided by splitting transactions. For cash and virtual currency, when you know that two or more transactions of the same type, totalling $10,000 or more within a 24-hour window, were conducted by the same person or entity, on behalf of the same person or entity, or for the same beneficiary, you report them together. The individual transactions can be any amount. Electronic funds transfers and casino disbursements have their own aggregation rules.</p>
-          <p>FINTRAC uses a static 24-hour window: you set fixed 24-hour periods, for example 9 a.m. one day to 8:59 a.m. the next. If a client gives you $6,000 in cash at 10 a.m. and another $5,000 at 3 p.m. in the same window, you file one LCTR for $11,000. Your systems need to add these up. <a href="{F_24}" rel="noopener">FINTRAC's 24-hour rule guidance</a> has more examples.</p>"""),
+          <p>FINTRAC uses a static 24-hour window: you set fixed 24-hour periods, for example 9 a.m. one day to 8:59 a.m. the next. If a client gives you $6,000 in cash at 10 a.m. and another $5,000 at 3 p.m. in the same window, you file one LCTR for $11,000. Your systems need to add these up. <a href="{F_24}" rel="noopener">FINTRAC's 24-hour rule guidance</a> has more examples. For the full rules, see our <a href="fintrac-24-hour-rule.html">guide to the FINTRAC 24-hour rule</a>.</p>"""),
         ("listed-property", "Listed person or entity property reports", f"""          <p>If you know or believe property in your possession or control is owned or controlled by a listed person or entity, you must file a Listed Person or Entity Property Report with FINTRAC immediately, and you can't deal with that property. This report replaced the terrorist property report on March 2, 2025. Since October 1, 2025, it also covers persons and entities listed under the Special Economic Measures Act and the Justice for Victims of Corrupt Foreign Officials Act.</p>
           <p>Separately from the FINTRAC report, the law requires you to disclose the property without delay to the Commissioner of the RCMP and the Director of CSIS. See <a href="{F_LPEP}" rel="noopener">FINTRAC's listed person property guidance</a>.</p>"""),
         ("travel-rule", "The travel rule", """          <p>When MSBs send electronic funds or virtual currency transfers, the information about who requested the transfer and the beneficiary must travel with it: names, addresses and account or reference numbers. Received travel-rule information can't be stripped out. The travel rule doesn't involve filing a report. It supports your record keeping and reporting.</p>"""),
@@ -247,7 +247,7 @@ GUIDES["fintrac-reporting-requirements.html"] = dict(
              ("Reporting electronic funds transfers", F_EFT), ("Reporting large virtual currency transactions", F_LVCTR), ("The 24-hour rule", F_24),
              ("Reporting listed person or entity property", F_LPEP), ("Travel rule", F_TRAVEL), ("Record keeping for MSBs", F_REC_MSB),
              ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act", L_PCMLTFA)],
-    related=["fintrac-ongoing-monitoring-transaction-monitoring.html", "fintrac-examination-preparation.html", "outsourced-vs-in-house-compliance-officer.html"],
+    related=["fintrac-eft-reporting.html", "large-cash-transaction-report-canada.html", "how-to-file-str-fintrac.html"],
 )
 
 # ------------------------------------------------------------------ 5. RPAA
@@ -4908,5 +4908,445 @@ GUIDES["commissioner-of-oaths-vs-notary-public.html"] = dict(
              ("Newfoundland and Labrador, Notaries public FAQ", CN_NL_NOTARY)],
     related=["apostille-vs-notarization-canada.html", "certified-true-copy-canada.html", "apostille-ontario.html"],
 )
+
+EFT_F_GUIDE = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/eft-dt/eft-dt-eng"
+EFT_F_24 = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng"
+EFT_F_API = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng"
+EFT_L_PCMLTFR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html"
+EFT_L_PCMLTFA = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html"
+
+GUIDES["fintrac-eft-reporting.html"] = dict(
+    checked="28 November 2026",
+    title="FINTRAC EFT Reporting: Who Files an EFTR and When | AML Canada",
+    desc="FINTRAC EFT reporting: which international transfers of $10,000 or more you report, initiation vs final receipt, the 24-hour rule and the 5-day deadline.",
+    crumb="EFT reporting",
+    h1="FINTRAC EFT reporting: who files an EFTR, and when",
+    lede="FINTRAC EFT reporting applies when a financial entity, money services business, foreign money services business or casino initiates or finally receives an international electronic funds transfer of $10,000 or more. The Electronic Funds Transfer Report (EFTR) is due within 5 working days. Transfers within Canada are not reported.",
+    label="Guide · EFT reporting",
+    service="fintrac-reporting-software.html",
+    date="2026-11-28",
+    takeaways=["Only international transfers of $10,000 or more are reported, sent or finally received.",
+               "The business that initiates or finally receives the transfer files. Intermediaries keep records instead.",
+               "Linked transfers in a static 24-hour window are added together, SWIFT and non-SWIFT alike.",
+               "The EFTR is due within 5 working days after the day you initiate or finally receive the transfer."],
+    sections=[
+        ("what-is-eftr", "What is FINTRAC EFT reporting?", f"""          <p>An EFTR tells FINTRAC about an international electronic funds transfer of $10,000 or more that your business initiates or finally receives. FINTRAC defines an international transfer as any electronic funds transfer "other than for the transfer of funds within Canada." See <a href="{EFT_F_GUIDE}" rel="noopener">FINTRAC's guidance on reporting electronic funds transfers</a>.</p>
+          <p>For SWIFT messages, only SWIFT MT-103 messages and their equivalent count. Direct deposits, pre-authorized debits, cheque imaging and presentment, and a beneficiary withdrawing cash from their own account are excluded, as are certain clearing and internal treasury transfers.</p>
+          <p>The EFTR sits alongside your other reports. Our <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements guide</a> compares every report, its threshold and its deadline.</p>"""),
+        ("who-must-report", "Who must report electronic funds transfers?", """          <p>Three sectors must comply with FINTRAC's EFT reporting requirements: financial entities, money services businesses (including foreign money services businesses) and casinos. Since July 1, 2024, armoured car businesses must register as money services businesses.</p>
+          <p>If you are an agent acting for another reporting entity, the entity you act for carries the reporting obligation for that activity. A service provider can submit and correct EFTRs on your behalf, but FINTRAC says the legal responsibility "cannot be delegated" (PCMLTFR s. 133).</p>"""),
+        ("initiation-final-receipt", "Initiation vs final receipt: which side files?", """          <p>The business at each end of the transfer files its own EFTR. Initiation is the first transmission of instructions, made by the first reporting entity at a client's request. Final receipt is when you are the last reporting entity to receive the transfer for remittance to a beneficiary.</p>
+          <p>If you only pass a transfer along as an intermediary, you don't report it to FINTRAC. You still keep records of it and send the requester and beneficiary details with it under the travel rule.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Your role</th><th scope="col">Report to FINTRAC?</th><th scope="col">Rule</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Financial entity or casino initiates</th><td>Yes, at $10,000 or more</td><td>PCMLTFR ss. 7(1)(b), 70(1)(b)</td></tr>
+                <tr><th scope="row">Financial entity or casino finally receives</th><td>Yes, at $10,000 or more</td><td>PCMLTFR ss. 7(1)(c), 70(1)(c)</td></tr>
+                <tr><th scope="row">MSB initiates or finally receives</th><td>Yes, at $10,000 or more</td><td>PCMLTFR s. 30(1)(b), (c)</td></tr>
+                <tr><th scope="row">MSB both initiates and finally receives</th><td>Yes, if requester and beneficiary have different residential status</td><td>PCMLTFR s. 30(1)(d), (e)</td></tr>
+                <tr><th scope="row">Foreign MSB</th><td>Yes, if the client in Canada sends or receives country to country</td><td>PCMLTFR s. 33(1)(b) to (e)</td></tr>
+                <tr><th scope="row">Intermediary only</th><td>No, but keep records and apply the travel rule</td><td>PCMLTFA s. 9.5</td></tr>
+              </tbody>
+            </table>
+          </div>"""),
+        ("msb-residential-status", "How do MSBs decide if a transfer is international?", """          <p>An MSB that is both the initiator and the final receiver of the same transfer must check the residential status of the requester and the beneficiary. FINTRAC treats a client as "in Canada" when, for example, their address is in Canada, their ID was issued in Canada, or their banking or payment service is based in Canada.</p>
+          <p>If the requester is in Canada and the beneficiary is outside Canada, you report the initiation. In the reverse case, you report the final receipt. If both are in Canada, there is no EFTR. FINTRAC says this rule captures transfers between clients of the same MSB that may never cross a border.</p>
+          <p>When you only initiate or only finally receive a transfer to or from Canada, you don't need to determine residential status.</p>"""),
+        ("threshold", "What is the $10,000 EFT threshold, and how do you convert currency?", """          <p>The threshold is $10,000 CAD or more in a single transfer, or in linked transfers under the 24-hour rule. For a transfer in a foreign currency, convert it using the Bank of Canada exchange rate in effect at the time of the transaction (PCMLTFR s. 125).</p>
+          <p>If the Bank of Canada doesn't publish a rate for that currency, use the rate you set in the normal course of business. FINTRAC expects your compliance policies and procedures to describe how you set it.</p>"""),
+        ("24-hour-rule", "How does the 24-hour rule apply to EFTs?", f"""          <p>You must file an EFTR when two or more international transfers total $10,000 or more within a static 24-hour window and you know they are linked (PCMLTFR ss. 127(1), 128(1)). The links that count depend on the direction of the transfer.</p>
+          <ul>
+            <li>Transfers you initiate: requested by the same person or entity, on behalf of the same person or entity, or for the same beneficiary.</li>
+            <li>Transfers you finally receive: requested by the same person or entity, or for the same beneficiary.</li>
+          </ul>
+          <p>SWIFT and non-SWIFT transfers are added together and reported in the same EFTR. FINTRAC's example: a $12,000 SWIFT transfer and a $7,000 non-SWIFT transfer requested by the same client in one window go on one report. Our <a href="fintrac-24-hour-rule.html">guide to the FINTRAC 24-hour rule</a> compares how the rule works for each report type, and <a href="{EFT_F_24}" rel="noopener">FINTRAC's 24-hour rule guidance</a> lists the exceptions.</p>"""),
+        ("deadline", "What is the EFTR deadline?", f"""          <p>You must send the EFTR to FINTRAC within five working days after the day you initiate or finally receive the transfer (<a href="{EFT_L_PCMLTFR}" rel="noopener">PCMLTFR s. 132(1)</a>). The clock starts the day after the transfer, so a Monday transfer is due by the following Monday, unless a public holiday falls in between.</p>"""),
+        ("what-to-include", "What information goes on an EFTR?", f"""          <p>The EFTR has two parts: general information and transaction information. The general part covers your business, the direction (initiation or final receipt), the aggregation type and the 24-hour window. The transaction part covers SWIFT or non-SWIFT, date and time, amount, currency, exchange rate and source of funds.</p>
+          <p>It also names the requester, any account holder or third party, the initiator, sender, receiver, beneficiary and any third party to the beneficiary. MSBs add the client's residential status. FINTRAC marks each field as mandatory, mandatory for processing or reasonable efforts.</p>
+          <h3>How to submit</h3>
+          <p>EFTRs go through the FINTRAC Web Reporting System, suited to lower volumes, or <a href="fintrac-api-report-submission.html">FINTRAC API report submission</a>, a system-to-system channel. Paper is only for businesses without the technical capability to report electronically (PCMLTFR s. 131). If you send many transfers, you can <a href="fintrac-reporting-software.html">file EFTRs through the API with our reporting software</a>, which applies 24-hour checks and validates each report before it is approved.</p>"""),
+        ("checklist", "EFTR process checklist", """          <ul>
+            <li>Your system flags every transfer that leaves or enters Canada, and excludes domestic ones.</li>
+            <li>Foreign currency amounts are converted at the Bank of Canada rate in effect at the time.</li>
+            <li>Your policies define your static 24-hour window, and the system adds linked transfers for each direction.</li>
+            <li>SWIFT and non-SWIFT transfers feed the same aggregation.</li>
+            <li>MSBs record residential status when they are both initiator and final receiver.</li>
+            <li>The deadline is counted in working days from the day after the transfer.</li>
+            <li>Intermediary transfers are recorded and carry travel-rule information, but aren't reported.</li>
+            <li>Any service provider filing for you is monitored, since the responsibility stays with you.</li>
+          </ul>"""),
+    ],
+    faqs=[("Does FINTRAC share EFTRs with the CRA?", "Only in the circumstances the Act sets. Under PCMLTFA s. 55(3)(b), FINTRAC must disclose designated information to the Canada Revenue Agency when it has reasonable grounds to suspect the information would be relevant to a money laundering, terrorist financing or sanctions evasion offence, and also to a tax evasion or false refund offence."),
+          ("Are domestic EFTs reported to FINTRAC?", "No. EFT reporting covers only transfers other than those within Canada. An MSB that sends money between two clients in Canada has no EFTR to file."),
+          ("How long do I have to file an EFTR?", "Five working days after the day you initiate or finally receive the transfer, under PCMLTFR s. 132(1)."),
+          ("Do I report incoming and outgoing transfers?", "Yes. You report the initiation of outgoing international transfers and the final receipt of incoming ones, each at $10,000 or more. Each direction has its own 24-hour rule links."),
+          ("Can a service provider file EFTRs for us?", "Yes. A service provider can submit and correct EFTRs on your behalf, but your business stays legally responsible for meeting the requirements.")],
+    sources=[("FINTRAC, Reporting electronic funds transfers to FINTRAC", EFT_F_GUIDE), ("FINTRAC, The 24-hour rule", EFT_F_24),
+             ("FINTRAC API report submission", EFT_F_API),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184", EFT_L_PCMLTFR),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17", EFT_L_PCMLTFA)],
+    related=["fintrac-24-hour-rule.html", "fintrac-api-report-submission.html", "large-cash-transaction-report-canada.html"],
+)
+
+
+# fintrac-24-hour-rule: exec() after guides_v3.py definitions (GUIDES, F_24, F_LCTR, F_EFT, F_LVCTR exist).
+# Official sources checked 28 November 2026.
+H24_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/page-14.html"
+
+GUIDES["fintrac-24-hour-rule.html"] = dict(
+    checked="28 November 2026",
+    title="FINTRAC 24-Hour Rule: How Aggregation Works | AML Canada",
+    desc="The FINTRAC 24-hour rule explained: the static window, conductor, on behalf of and beneficiary aggregation, and how it differs for LCTR, LVCTR and EFTR.",
+    crumb="24-hour rule",
+    h1="The FINTRAC 24-hour rule: when separate transactions become one report",
+    lede="The FINTRAC 24-hour rule treats two or more transactions of the same type that total $10,000 or more within 24 consecutive hours as a single transaction, when you know they share a conductor, an on-behalf-of party or a beneficiary. It applies to large cash, large virtual currency, electronic funds transfer and casino disbursement reports. The parties you aggregate on, and the exceptions, differ for each report.",
+    label="Guide · 24-hour rule",
+    service="fintrac-reporting-software.html",
+    date="2026-11-28",
+    takeaways=["PCMLTFR ss. 126 to 130 deem linked transactions totalling $10,000 or more within 24 consecutive hours to be a single transaction.",
+               "FINTRAC's guidance says you set a static 24-hour window, document it in your policies and state it in each report.",
+               "Since June 1, 2021, FINTRAC's guidance says transactions of any amount are aggregated, including ones of $10,000 or more.",
+               "Final receipt of an EFT aggregates only on requester and beneficiary, and the public body exceptions apply differently to each report."],
+    sections=[
+        ("what-it-is", "What is the FINTRAC 24-hour rule?", f"""          <p>The 24-hour rule is the requirement to add together two or more transactions of the same type that total $10,000 or more within 24 consecutive hours, when you know they are linked by the same party. The Regulations then treat them as a single transaction of $10,000 or more, which triggers the report.</p>
+          <p>The rule is set out in <a href="{H24_REGS}" rel="noopener">sections 126 to 130 of the Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations</a>. FINTRAC's <a href="{F_24}" rel="noopener">24-hour rule guidance</a> says all reporting entities must comply with it. Amounts are in Canadian dollars or the equivalent in foreign or virtual currency.</p>
+          <p>FINTRAC's guidance says the rule applies to all reports with a $10,000 threshold. The thresholds and deadlines for each report are covered in our guide to <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements</a>.</p>"""),
+        ("three-tests", "The three conditions for aggregation", """          <p>FINTRAC's guidance says you must aggregate transactions when all three of these conditions are met. If any one is missing, the rule doesn't combine them.</p>
+          <ul>
+            <li>They are the same transaction type, for example two receipts of cash.</li>
+            <li>Together they total $10,000 or more within a consecutive 24-hour window, which cannot exceed 24 hours.</li>
+            <li>They share the same aggregation type: the same conductor, the same on-behalf-of party (third party) or the same beneficiary.</li>
+          </ul>
+          <p>The Regulations add a knowledge test. Transactions are deemed to be one only if you know they are linked in one of those ways. FINTRAC's guidance also says you should consider the rule across all your locations, including ones in different cities or provinces.</p>"""),
+        ("static-window", "What is the static 24-hour window?", """          <p>A static 24-hour window is a fixed 24-hour period that you choose in advance, such as 9 a.m. Monday to 8:59 a.m. Tuesday. FINTRAC's guidance says you must set where your window begins and ends, and your policies and procedures should record those times.</p>
+          <p>You can use different static windows for different transaction types or business lines. FINTRAC gives the example of 12 a.m. to 11:59 p.m. for wire transfers and 8 p.m. to 7:59 p.m. for cash. Each transaction belongs to one window only and cannot overlap two.</p>
+          <p>You also enter your window's start and end times in a mandatory field when you submit a report. If you operate in more than one time zone, FINTRAC's examples convert every transaction to the time zone your window is based on.</p>
+          <p>The static window is for threshold reporting only. FINTRAC's guidance says you must still monitor all transactions, regardless of the window, for suspicious activity.</p>"""),
+        ("by-report", "How does the 24-hour rule apply to each report?", f"""          <p>The parties you aggregate on are set separately for each report in the Regulations. This table brings them together, with the exceptions that switch some of them off.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Report</th><th scope="col">Aggregate on</th><th scope="col">Exception (public body, $75 million listed corporation or trust, regulated pension fund administrator)</th><th scope="col">Regulation</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Large cash transaction report (LCTR)</th><td>Same conductor, same on-behalf-of party, same beneficiary</td><td>None in s. 126</td><td>PCMLTFR s. 126</td></tr>
+                <tr><th scope="row">Large virtual currency transaction report (LVCTR)</th><td>Same conductor, same on-behalf-of party, same beneficiary</td><td>Beneficiary aggregation doesn't apply if the beneficiary is one of these</td><td>PCMLTFR s. 129</td></tr>
+                <tr><th scope="row">EFTR, initiation of an international EFT</th><td>Same requester, same on-behalf-of party, same beneficiary</td><td>Requester and on-behalf-of aggregation don't apply if the request is made by or for one of these</td><td>PCMLTFR s. 127</td></tr>
+                <tr><th scope="row">EFTR, final receipt of an EFT</th><td>Same requester, same beneficiary (no on-behalf-of test)</td><td>Beneficiary aggregation doesn't apply if the beneficiary is one of these</td><td>PCMLTFR s. 128</td></tr>
+                <tr><th scope="row">Casino disbursement report</th><td>Requested by, received by, requested on behalf of, or received on behalf of the same person or entity</td><td>None in s. 130</td><td>PCMLTFR s. 130</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>FINTRAC's guidance says the EFT rule applies to financial entities, money services businesses, foreign money services businesses and casinos. Our guides on <a href="large-cash-transaction-report-canada.html">large cash transaction reports</a>, <a href="large-virtual-currency-transaction-report.html">large virtual currency transaction reports</a> and <a href="fintrac-eft-reporting.html">FINTRAC EFT reporting</a> cover each report in full.</p>"""),
+        ("exceptions", "When can't you use the 24-hour rule exceptions?", """          <p>FINTRAC's guidance says you cannot use the public body, large corporation or pension fund exception for any transaction that is $10,000 or more on its own. You report that transaction in a separate report, because it meets the threshold by itself.</p>
+          <p>The exception for very large corporations and trusts needs all of these: minimum net assets of $75 million on the last audited balance sheet, shares or units traded on a Canadian stock exchange or one designated under subsection 262(1) of the Income Tax Act, and operations in a Financial Action Task Force member country.</p>"""),
+        ("any-amount", "Do transactions over $10,000 count toward the rule?", """          <p>Yes. FINTRAC's guidance says that as of June 1, 2021, you aggregate transactions of any amount, at, below or above $10,000, when together they meet the rule. Before that date, transactions of $10,000 or more in the same window were reported separately.</p>
+          <p>A single transaction of $10,000 or more goes in its own report unless it can be aggregated with others. If it is already included in a 24-hour rule report, FINTRAC's guidance says you don't need to report it again on its own.</p>"""),
+        ("roles", "Same conductor, on behalf of or beneficiary: worked examples", """          <p>Aggregation follows the role a party plays. FINTRAC's guidance says a person who is the conductor in one transaction and the on-behalf-of party in another doesn't trigger aggregation on either role.</p>
+          <ol>
+            <li>Martha deposits $9,000 cash into Mike's account, and Iris deposits $4,000 on behalf of Martha into Tom's account. No roles match, so nothing is aggregated.</li>
+            <li>Martha deposits $9,000 cash into Mike's account, and Iris deposits $8,000 on behalf of Martha into Mike's account. Both have Mike as beneficiary, so you submit one report with both transactions, aggregated on the beneficiary.</li>
+          </ol>
+          <p>These examples come from FINTRAC's guidance. One person can hold two roles in the same transaction, such as a client depositing cash into their own account. When two reports contain exactly the same transactions under different aggregation types, FINTRAC says you may send only one, and should document that choice. If the reports overlap only partly, you must send all of them.</p>"""),
+        ("process", "What your 24-hour rule process should include", """          <p>FINTRAC's guidance says your business must have a process to review and aggregate transactions under the rule, documented in your compliance policies and procedures. This checklist turns the guidance into points to test.</p>
+          <ul>
+            <li>The start and end time of each static window, by transaction type or business line, and the time zone it uses.</li>
+            <li>How you link transactions by conductor, on-behalf-of party and beneficiary, across all locations.</li>
+            <li>Which aggregation types apply to each report, including the narrower set for EFT final receipt.</li>
+            <li>When you apply the public body, large corporation and pension fund exceptions, and the check for single transactions of $10,000 or more.</li>
+            <li>How you handle identical and partly overlapping reports, and where you record the decision.</li>
+            <li>How the window times are entered in the mandatory report field.</li>
+          </ul>
+          <p>Doing this by hand gets hard as volumes grow. Our <a href="fintrac-reporting-software.html">FINTRAC reporting software</a> runs configurable 24-hour aggregation checks for each report type and surfaces potentially related transactions for your team to confirm, so you can file aggregated LCTRs, LVCTRs and EFTRs through FINTRAC's API where you are enrolled.</p>"""),
+    ],
+    faqs=[("What is the 24-hour rule in money laundering reporting?", "In Canada, it is the requirement under PCMLTFR ss. 126 to 130 to treat two or more linked transactions of the same type that total $10,000 or more within 24 consecutive hours as one transaction for FINTRAC reporting."),
+          ("What is the FINTRAC static 24-hour rule?", "FINTRAC's guidance says you fix a static 24-hour window, such as 9 a.m. Monday to 8:59 a.m. Tuesday, and aggregate within it. You can use different windows for different transaction types or business lines."),
+          ("How does the 24-hour rule apply to EFTs?", "For international EFTs you initiate, you aggregate on the same requester, on-behalf-of party or beneficiary (PCMLTFR s. 127). For EFTs you finally receive, you aggregate on the same requester or beneficiary only (s. 128)."),
+          ("Does the static window change how I monitor for suspicious transactions?", "No. FINTRAC's guidance says you must monitor all transactions for suspicion regardless of the static 24-hour window."),
+          ("Do I aggregate transactions across branches?", "Yes. FINTRAC's guidance says to consider the 24-hour rule broadly across your business, including transactions at multiple locations in the same 24-hour window.")],
+    sources=[("FINTRAC, The 24-hour rule", F_24),
+             ("PCMLTFR SOR/2002-184, ss. 126 to 130", H24_REGS),
+             ("Reporting large cash transactions", F_LCTR),
+             ("Reporting electronic funds transfers", F_EFT),
+             ("Reporting large virtual currency transactions", F_LVCTR)],
+    related=["large-cash-transaction-report-canada.html", "large-virtual-currency-transaction-report.html", "fintrac-eft-reporting.html"],
+)
+
+
+LV_GUIDE = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng"
+LV_24 = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng"
+LV_PCMLTFR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html"
+
+GUIDES["large-virtual-currency-transaction-report.html"] = dict(
+    checked="28 November 2026",
+    title="Large Virtual Currency Transaction Report (LVCTR) | AML Canada",
+    desc="When a large virtual currency transaction report is due, how to convert crypto to Canadian dollars, how the 24-hour rule applies, and the exceptions.",
+    crumb="LVCTR",
+    h1="Large virtual currency transaction report: when and how to file",
+    lede="A large virtual currency transaction report (LVCTR) is due to FINTRAC within 5 working days when you receive virtual currency worth $10,000 or more, in one transaction or in linked receipts within 24 hours. You value the receipt with your own documented exchange rate, because the Bank of Canada publishes no virtual currency rates.",
+    label="Guide · Large virtual currency transactions",
+    service="fintrac-reporting-software.html",
+    date="2026-11-28",
+    takeaways=["An LVCTR is due when you receive virtual currency worth $10,000 or more, alone or in linked receipts within 24 consecutive hours.",
+               "You receive virtual currency when the transaction can no longer be reversed or cancelled.",
+               "The deadline is 5 working days after the day of receipt, counting Monday to Friday without public holidays.",
+               "You use your own exchange rate, set out in your policies, and report the rate on each transaction."],
+    sections=[
+        ("what-is-an-lvctr", "What is a large virtual currency transaction report?", f"""          <p>A large virtual currency transaction report tells FINTRAC that you received virtual currency equivalent to $10,000 or more in a single transaction, or in 2 or more receipts that the 24-hour rule adds together. FINTRAC's guidance says all reporting entities must comply with this requirement (<a href="{LV_GUIDE}" rel="noopener">FINTRAC's LVCTR guidance</a>, citing PCMLTFR s. 133).</p>
+          <p>Virtual currency is a digital representation of value, or a private key that gives access to one, that can be used for payment or investment and can be readily exchanged for funds or for another virtual currency that can (PCMLTFR s. 1(2)). Gaming tokens that can't be exchanged for funds, and currencies redeemable only for gift cards or loyalty rewards, fall outside the definition.</p>
+          <p>The report covers receipts only. Sending virtual currency is handled by other obligations, such as the <a href="fintrac-travel-rule-ministerial-directives.html">travel rule</a>.</p>"""),
+        ("when-is-it-received", "When do you receive virtual currency for reporting purposes?", """          <p>FINTRAC's guidance says you are in receipt of virtual currency when the transaction can no longer be reversed or cancelled. That moment starts both the threshold test and the deadline clock.</p>
+          <p>The guidance sets the order: first decide when you received the virtual currency, then decide whether the amount meets the $10,000 threshold. Your policies should say what event your business treats as irreversible receipt, so staff and systems apply it the same way each time.</p>"""),
+        ("deadline", "What is the LVCTR deadline?", f"""          <p>You must submit the LVCTR within 5 working days after the day on which you receive the amount (PCMLTFR s. 132(2), as cited in <a href="{LV_GUIDE}" rel="noopener">FINTRAC's guidance</a>). A working day for an EFT report or an LVCTR is Monday to Friday, excluding Saturday, Sunday and public holidays.</p>
+          <p>Receipt on a Friday therefore gives you until the following Friday, if no public holiday falls in between. The deadlines for other reports are compared in our <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements</a> guide.</p>"""),
+        ("exchange-rate", "Which exchange rate do you use to convert virtual currency?", f"""          <p>You must use the exchange rate you establish in the normal course of your business, because the Bank of Canada does not publish exchange rates for virtual currency (<a href="{LV_GUIDE}" rel="noopener">FINTRAC's guidance</a>, citing PCMLTFR s. 125). Your compliance policies and procedures must describe how you set that rate.</p>
+          <p>FINTRAC's guidance says your policies must cover how you select exchange rates and their source. Each reported transaction carries a mandatory "Exchange rate used for the transaction" field, which is the rate to Canadian dollars you used.</p>
+          <p>As of 28 November 2026, FINTRAC's guidance names no required price feed or time of day. In our view, a rate that is written down, applied consistently and kept with the record is easier to explain in an examination than one picked case by case.</p>"""),
+        ("24-hour-rule", "How does the 24-hour rule apply to virtual currency?", f"""          <p>You must also file when you receive 2 or more amounts of virtual currency totalling $10,000 or more within a consecutive 24-hour window and you know they were conducted by the same person or entity, on behalf of the same third party, or for the same beneficiary (PCMLTFR s. 129(1)). The individual amounts can be any size.</p>
+          <p>The LVCTR form asks for the start and end date and time of your 24-hour period, with the UTC offset. FINTRAC's guidance notes you aggregate on each party separately, so you can have one window for conductors and another for beneficiaries. The full mechanics, including how the rule differs for EFTs, are in our <a href="fintrac-24-hour-rule.html">FINTRAC 24-hour rule</a> guide and <a href="{LV_24}" rel="noopener">FINTRAC's 24-hour rule guidance</a>.</p>"""),
+        ("exceptions", "When is an LVCTR not required?", f"""          <p>FINTRAC's guidance lists 3 exceptions for the initial receipt of virtual currency (<a href="{LV_GUIDE}" rel="noopener">section 7 of the LVCTR guidance</a>). Later transactions involving the same virtual currency can still carry their own obligations.</p>
+          <ul>
+            <li>Linked receipts each under $10,000 that total $10,000 or more within 24 consecutive hours, when you know they are for a public body, a very large corporation or trust, or a regulated pension fund administration.</li>
+            <li>A receipt of $10,000 or more received as compensation for validating a transaction recorded in a distributed ledger, or as a nominal amount sent only to validate another transaction or a transfer of information.</li>
+            <li>Virtual currency received for your own operational purposes, such as currency received or bought as holdings for your business.</li>
+          </ul>"""),
+        ("form-and-fields", "What information goes in the LVCTR?", f"""          <p>The LVCTR form has 4 sections: general information, transaction information, starting action and completing action. One report can hold several transactions totalling $10,000 or more within one 24-hour period, at the same or different locations.</p>
+          <p>Fields are marked mandatory (*), mandatory for processing (‡), mandatory if applicable (†) or reasonable measures. When a report combines several receipts and none is $10,000 or more alone, mandatory fields not obtained at the time become reasonable measures fields (PCMLTFR s. 152(2)). Field-by-field rules are in Annex A of <a href="{LV_GUIDE}" rel="noopener">FINTRAC's LVCTR guidance</a>.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Check before you submit</th><th scope="col">Where FINTRAC sets it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Receipt time is when the transaction became irreversible</th><td>Section 3 of the guidance</td></tr>
+                <tr><th scope="row">Exchange rate to Canadian dollars is entered for each transaction</th><td>Annex A, starting action</td></tr>
+                <tr><th scope="row">Virtual currency type is selected, or "Other" with its full name</th><td>Annex A, starting action</td></tr>
+                <tr><th scope="row">Sending virtual currency address is given for every starting action</th><td>Annex A, starting action</td></tr>
+                <tr><th scope="row">24-hour period start and end include the UTC offset</th><td>Annex A, general information</td></tr>
+                <tr><th scope="row">Each transaction is marked above or below threshold</th><td>Annex A, transaction information</td></tr>
+                <tr><th scope="row">The report is filed within 5 working days of receipt</th><td>PCMLTFR s. 132(2)</td></tr>
+              </tbody>
+            </table>
+          </div>"""),
+        ("how-to-submit", "How do you submit an LVCTR to FINTRAC?", """          <p>You submit the report electronically through the FINTRAC Web Reporting System, which FINTRAC describes as geared to lower reporting volumes, or through FINTRAC API report submission, a system-to-system transfer (PCMLTFR s. 131(1)). Paper is allowed only if you lack the technical capability to report electronically.</p>
+          <p>A service provider can submit and correct LVCTRs for you, but FINTRAC's guidance says the legal responsibility stays with you and cannot be delegated. You must keep a copy of each LVCTR for at least 5 years from the date it was created (PCMLTFR ss. 144 and 148(1)(c)). How enrolment and acknowledgements work is covered in our <a href="fintrac-api-report-submission.html">FINTRAC API reporting</a> guide.</p>
+          <p>Our <a href="fintrac-reporting-software.html">software can prepare and file LVCTRs through the API</a>, with 24-hour aggregation checks for your team to confirm and validation before approval. Validation doesn't guarantee FINTRAC accepts a report.</p>"""),
+    ],
+    faqs=[("Is an LVCTR needed if the receipt is also suspicious?", "Possibly both. FINTRAC's guidance says you may need to submit an LVCTR and a suspicious transaction report for the same transaction. See our guide on <a href=\"how-to-file-str-fintrac.html\">how to file an STR</a>."),
+          ("Does sending $10,000 in virtual currency trigger an LVCTR?", "No. The LVCTR covers virtual currency you receive. Outgoing transfers carry other obligations, such as the travel rule."),
+          ("Can a stablecoin receipt need an LVCTR?", "Yes, if it meets the definition of virtual currency. A FINTRAC example in the LVCTR guidance reports a receipt of 16,000 USDT valued at $21,580."),
+          ("Who can file the LVCTR for us?", "A service provider can submit and correct the report for you, but as the reporting entity you remain legally responsible and that responsibility can't be delegated."),
+          ("How long do we keep a copy of an LVCTR?", "At least 5 years from the date the report was created, under PCMLTFR ss. 144 and 148(1)(c).")],
+    sources=[("FINTRAC, Reporting large virtual currency transactions to FINTRAC", LV_GUIDE),
+             ("FINTRAC, Reporting transactions to FINTRAC: The 24-hour rule", LV_24),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184", LV_PCMLTFR)],
+    related=["fintrac-24-hour-rule.html", "fintrac-eft-reporting.html", "how-to-file-str-fintrac.html"],
+)
+
+
+LCTR_G = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng"
+LCTR_24 = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng"
+LCTR_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html"
+
+GUIDES["large-cash-transaction-report-canada.html"] = dict(
+    checked="28 November 2026",
+    title="Large Cash Transaction Report in Canada (LCTR) | AML Canada",
+    desc="How a large cash transaction report works in Canada: what counts as cash, the 24-hour rule, foreign cash conversion, the 4 form sections, deadline and records.",
+    crumb="Large cash transaction report",
+    h1="Large cash transaction report in Canada: how to file an LCTR",
+    lede="A large cash transaction report in Canada is filed with FINTRAC when you receive $10,000 or more in cash in one transaction, or in several that the 24-hour rule links. You must submit it within 15 calendar days after the day you receive the cash, and keep a copy for at least 5 years.",
+    label="Guide · Large cash transactions",
+    service="fintrac-reporting-software.html",
+    date="2026-11-28",
+    takeaways=["An LCTR applies when you receive $10,000 or more in cash, alone or linked under the 24-hour rule.",
+               "Cash means bank notes and coins, Canadian or foreign. Cheques and virtual currency are not cash.",
+               "The report is due within 15 calendar days after the day you receive the cash.",
+               "Keep a copy of each LCTR for at least 5 years from the date it was created."],
+    sections=[
+        ("what-is-an-lctr", "What is a large cash transaction report?", f"""          <p>A large cash transaction report (LCTR) tells FINTRAC that you received $10,000 or more in cash in a single transaction, according to <a href="{LCTR_G}" rel="noopener">FINTRAC's LCTR guidance</a>. All reporting entities must meet the requirement. If you are a reporting entity and also an employee of one, your employer is responsible for the report.</p>
+          <p>A foreign money services business reports only cash of $10,000 or more received in a single transaction from a person or entity in Canada.</p>"""),
+        ("what-counts-as-cash", "What counts as cash for an LCTR?", """          <p>For an LCTR, cash means coins and bank notes issued by the Bank of Canada for circulation in Canada, coins and bank notes of other countries, and fiat currency. FINTRAC's guidance lists what is excluded: cheques, money orders, other similar negotiable instruments and virtual currency.</p>
+          <p>Virtual currency of $10,000 or more goes on a different report. See our guide to the <a href="large-virtual-currency-transaction-report.html">large virtual currency transaction report</a>.</p>"""),
+        ("24-hour-rule", "How does the 24-hour rule apply to cash?", f"""          <p>You must also file an LCTR when you receive 2 or more amounts of cash totalling $10,000 or more within a consecutive 24-hour window and you know they were conducted by the same person or entity, on behalf of the same person or entity, or for the same beneficiary (PCMLTFR s. 126).</p>
+          <p>The individual amounts can be below $10,000, and they can happen at the same or different locations. One report can hold all of them. How to set the window and which transactions count is covered in our guide to the <a href="fintrac-24-hour-rule.html">FINTRAC 24-hour rule</a> and in <a href="{LCTR_24}" rel="noopener">FINTRAC's 24-hour rule guidance</a>.</p>"""),
+        ("foreign-cash", "How do you convert foreign cash?", """          <p>Convert foreign cash into Canadian dollars using the Bank of Canada exchange rate in effect at the time of the transaction to see whether you have reached $10,000 CAD (PCMLTFR s. 125(a)). If the Bank of Canada does not publish a rate for that currency, use the rate you set in the normal course of business at the time of the transaction (PCMLTFR s. 125(b)).</p>
+          <p>FINTRAC's guidance says your process for setting that rate should be written into your compliance policies and procedures.</p>"""),
+        ("deadline-and-filing", "When and how do you file an LCTR?", """          <p>You must submit the LCTR within 15 calendar days after the day you receive the cash. FINTRAC's guidance lists two electronic channels: the FINTRAC Web Reporting System (FWR), aimed at lower reporting volumes, and FINTRAC API report submission, a secure system-to-system transfer (PCMLTFR s. 131(1)).</p>
+          <p>If you do not have the technical capability to report electronically, you must submit a paper report (PCMLTFR s. 131(2)). To file through FWR you enrol first and use the 7-digit reporting entity number FINTRAC assigns. Teams with steady volumes can <a href="fintrac-reporting-software.html">file LCTRs through the API with our reporting software</a>, which validates each report before it goes for approval.</p>"""),
+        ("form-fields", "What goes in the LCTR form?", """          <p>As of 28 November 2026, the LCTR form has 4 sections: general information, transaction information, starting action and completing action. FINTRAC's guidance describes what each one holds.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Section</th><th scope="col">Main information</th><th scope="col">Check before you submit</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">General information</th><td>Your business and contact details, aggregation type and 24-hour window, ministerial directives, your report reference number</td><td>The aggregation type matches how the transactions were linked</td></tr>
+                <tr><th scope="row">Transaction information</th><td>Date and time, method, location, purpose, whether the transaction is below or above $10,000 CAD, transaction reference number</td><td>Each transaction has its own date and time</td></tr>
+                <tr><th scope="row">Starting action</th><td>Amount and currency of cash received, source of cash, conductor, third party</td><td>Foreign cash amount and currency are both recorded</td></tr>
+                <tr><th scope="row">Completing action</th><td>Disposition, amount and currency, account or reference details, other people involved, beneficiary</td><td>Any reportable EFT in the disposition is flagged for its own report</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Fields are mandatory (marked *), mandatory for processing, mandatory if applicable, or reasonable measures. Leave fields that don't apply blank. FINTRAC says not to enter "N/A", "unknown" or symbols such as "x" or "-".</p>
+          <p>Where a report groups several transactions and information for a mandatory field was not obtained at the time, that field becomes a reasonable measures field. If one of those transactions is $10,000 CAD or more, the mandatory fields apply (PCMLTFR s. 152(2)).</p>"""),
+        ("exceptions", "When is an LCTR not required?", """          <p>You don't file an LCTR for $10,000 or more in cash received from a financial entity, a public body, or a person acting on behalf of a client that is a financial entity or public body (PCMLTFR s. 7(2) and the matching sector sections).</p>
+          <p>FINTRAC's guidance lists sector carve-outs. Life insurance companies, brokers and agents have exceptions for reinsurance and certain annuity and registered products. Financial entities can stop reporting on certain corporate clients if they give FINTRAC specified information on them (PCMLTFR s. 8). For a financial entity, life insurance company or securities dealer, the requirement does not apply to the operations of its foreign subsidiaries or branches outside Canada.</p>"""),
+        ("related-reports-records", "Which other reports and records go with an LCTR?", """          <p>The same transaction can need an LCTR and a suspicious transaction report when you have reasonable grounds to suspect money laundering or terrorist financing. See <a href="how-to-file-str-fintrac.html">how to file a suspicious transaction report</a>. If the cash is sent on by a reportable electronic funds transfer, you file an electronic funds transfer report as well; see <a href="fintrac-eft-reporting.html">FINTRAC EFT reporting</a>.</p>
+          <p>When you submit an LCTR, you must keep a copy for at least 5 years from the date the report was created. For how the LCTR sits beside every other FINTRAC report, see <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements</a>.</p>"""),
+    ],
+    faqs=[("How long do I have to file a large cash transaction report?", "15 calendar days after the day on which you receive the cash."),
+          ("Do banks report cash deposits of $10,000 or more?", "Yes. Banks are reporting entities, and all reporting entities must file an LCTR when they receive $10,000 or more in cash, including linked amounts under the 24-hour rule."),
+          ("Does foreign cash count toward the $10,000?", "Yes. Coins and bank notes of other countries are cash. Convert them at the Bank of Canada rate in effect at the time of the transaction, or your normal business rate if the Bank publishes none."),
+          ("Can I file an LCTR on paper?", "Only if you don't have the technical capability to submit electronically. Otherwise you file through FWR or FINTRAC API report submission."),
+          ("Do I need an LCTR and an STR for the same deposit?", "You may. If you have reasonable grounds to suspect the transaction is related to money laundering or terrorist financing, you file both.")],
+    sources=[("FINTRAC, Reporting large cash transactions to FINTRAC", LCTR_G),
+             ("FINTRAC, Reporting transactions to FINTRAC: the 24-hour rule", LCTR_24),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations", LCTR_REGS)],
+    related=["fintrac-24-hour-rule.html", "how-to-file-str-fintrac.html", "fintrac-api-report-submission.html"],
+)
+
+
+# Checked 28 November 2026.
+API_PAGE = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng"
+API_METHODS = "https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng"
+API_PORTAL = "https://www140.fintrac-canafe.canada.ca/home"
+API_SWAGGER = "https://www148.fintrac-canafe.canada.ca/swagger"
+API_LCTR_RULES = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng"
+API_MSG_SAMPLE = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json"
+API_FORMS = "https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng"
+
+GUIDES["fintrac-api-report-submission.html"] = dict(
+    checked="28 November 2026",
+    title="FINTRAC API Reporting: How API Submission Works | AML Canada",
+    desc="How FINTRAC API reporting works: which reports it takes, enrolment through the API portal, endpoints, submission limits, schemas and validation responses.",
+    crumb="FINTRAC API reporting",
+    h1="FINTRAC API reporting: how report submission by API works",
+    lede="FINTRAC API reporting is a secure system-to-system connection that sends report data straight to FINTRAC. It takes suspicious transaction, large cash, large virtual currency, electronic funds transfer and casino disbursement reports, and FINTRAC gears it to businesses with higher reporting volumes.",
+    label="Guide · Reporting",
+    service="fintrac-reporting-software.html",
+    date="2026-11-28",
+    takeaways=["FINTRAC's API takes STRs, LCTRs, LVCTRs, EFTRs and casino disbursement reports.",
+               "You need at least one application and secret, set up through FINTRAC's API portal.",
+               "A single report holds up to 500 transactions; a bulk file up to 5,000 reports within 300 MB.",
+               "FINTRAC's response shows whether each report was accepted, accepted with warnings or rejected."],
+    sections=[
+        ("what-it-is", "What is FINTRAC API report submission?", f"""          <p>FINTRAC API report submission is one of FINTRAC's two electronic reporting options. It allows for "the secure system-to-system transfer of report information", according to <a href="{API_PAGE}" rel="noopener">FINTRAC's API report submission page</a>. The other option, the FINTRAC Web Reporting System, submits reports one at a time and is geared to lower volumes.</p>
+          <p>Businesses with an Internet connection must submit their suspicious transaction, large cash, large virtual currency, electronic funds transfer and casino disbursement reports electronically, as FINTRAC's <a href="{API_METHODS}" rel="noopener">methods to report page</a> states. A business without the technical capability to report electronically must use <a href="{API_FORMS}" rel="noopener">FINTRAC's paper forms</a>.</p>"""),
+        ("which-reports", "Which reports can you send through the API?", f"""          <p>As of 28 November 2026, FINTRAC's API accepts five report types. Listed person or entity property reports can't go through the API and must be sent on the paper form.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Report</th><th scope="col">Through the API?</th><th scope="col">API transition period for higher-volume filers</th><th scope="col">API validation rules last updated</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Suspicious transaction report</th><td>Yes</td><td>Ended July 3, 2024</td><td>February 14, 2025</td></tr>
+              <tr><th scope="row">Large cash transaction report</th><td>Yes</td><td>Ended November 6, 2023</td><td>July 12, 2025</td></tr>
+              <tr><th scope="row">Large virtual currency transaction report</th><td>Yes</td><td>Ended November 6, 2023</td><td>July 12, 2025</td></tr>
+              <tr><th scope="row">Electronic funds transfer report</th><td>Yes</td><td>Ended August 22, 2024</td><td>July 12, 2025</td></tr>
+              <tr><th scope="row">Casino disbursement report</th><td>Yes</td><td>Ended August 22, 2024</td><td>June 23, 2026</td></tr>
+              <tr><th scope="row">Listed person or entity property report</th><td>No, paper form only</td><td>Not applicable</td><td>Not applicable</td></tr>
+            </tbody>
+          </table></div>
+          <p>The transition periods applied to businesses that submitted higher volumes through systems FINTRAC is decommissioning. Our <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements guide</a> covers when each report is due.</p>"""),
+        ("enrolment", "How do you enrol for FINTRAC API reporting?", f"""          <p>To submit by API you need an application, and FINTRAC says at a minimum one application and secret is required. Your technical administrator signs in to the <a href="{API_PORTAL}" rel="noopener">FINTRAC API portal</a> to get enrolment instructions and to learn how to create the application and secret keys that authenticate your submissions.</p>
+          <p>A business that submits larger volumes of reports and doesn't yet have API access contacts FINTRAC at F2R@fintrac-canafe.gc.ca. The same address handles technical support questions about API report submission.</p>"""),
+        ("endpoints", "How do the API endpoints work?", f"""          <p>FINTRAC has two groups of API endpoints: one for a single report and one for bulk submission of many reports at once. Both groups support three actions: create a report submission, change a report submission and delete a report submission. FINTRAC publishes the endpoint definitions on its <a href="{API_SWAGGER}" rel="noopener">Swagger page</a>.</p>
+          <p>FINTRAC also publishes a separate delete schema for removing a report you submitted.</p>"""),
+        ("limits", "What are the API submission limits?", f"""          <p>The single endpoint takes up to 500 transactions in one report, with a maximum file size of 25 MB. A bulk file is limited to 300 MB and can include up to 5,000 reports and up to 5,000 transactions per report, depending on how much data the reports hold. Over those limits, FINTRAC says you must create a new report for the extra transactions.</p>
+          <ul>
+            <li>To link transactions split across reports, add a suffix such as -01 or -02 to your report reference number, and keep counting transactions from one report to the next.</li>
+            <li>A single transaction can include up to 50 starting actions and 50 completing actions, as long as they occurred on the same date and time.</li>
+            <li>Actions at a different date and time need a new transaction in the same report, even if you are under 50.</li>
+          </ul>"""),
+        ("schemas", "What technical documentation does FINTRAC publish?", f"""          <p>FINTRAC publishes a JSON schema and a set of validation rules for each report type, plus shared schemas for bulk submission, validation messages and deletion. It also publishes JSON samples for some reports, for example four EFTR scenarios covering initiation and final receipt, and EFTR mock forms in PDF.</p>
+          <p>Each rule names a field, a rule type and an action. In FINTRAC's <a href="{API_LCTR_RULES}" rel="noopener">LCTR API validation rules</a>, for example, a missing activity sector is a presence rule with the action "Reject" and the message "Field is mandatory. (329)". Other rules have the action "Warning". The documents carry their own update dates, listed on FINTRAC's API report submission page.</p>"""),
+        ("acknowledgements", "What does FINTRAC send back after a submission?", f"""          <p>FINTRAC returns a response that acknowledges each report by your report reference. In FINTRAC's <a href="{API_MSG_SAMPLE}" rel="noopener">validation message sample</a>, a bulk response gives an overall status, a processing time and counts of reports accepted with no warnings, accepted with warnings and rejected.</p>
+          <p>Business-rule messages give the field path, the rule number, the type ("reject" or "warning") and an error code with English and French text; schema errors give the schema path and a message instead. The response counts reports accepted with warnings separately from rejected reports.</p>"""),
+        ("build-or-use", "Building your own connection or using reporting software", f"""          <p>A business can build its own connection against FINTRAC's schemas and rules, or use software that does. Either way the business stays responsible for what it reports.</p>
+          <p>Our <a href="fintrac-reporting-software.html">FINTRAC reporting software</a> prepares STRs, LCTRs, EFTRs, LVCTRs and CDRs, runs validation before approval and submits through FINTRAC API report submission where you're enrolled, capturing FINTRAC's acknowledgements, warnings and rejections. We also help with API enrolment. Validation doesn't guarantee FINTRAC will accept a report. For the reports themselves, see our guides to <a href="fintrac-eft-reporting.html">filing EFTRs</a> and <a href="large-cash-transaction-report-canada.html">large cash transaction reports</a>.</p>"""),
+    ],
+    faqs=[("Is FINTRAC API reporting mandatory?", "FINTRAC requires electronic reporting from businesses with an Internet connection. Its API page says businesses sending higher volumes through decommissioned systems had to complete their move to the API by the transition dates. FINTRAC gears its Web Reporting System to lower volumes."),
+          ("Can I file a listed person or entity property report through the API?", "No. FINTRAC says listed person or entity property reports must be submitted on the paper form."),
+          ("How many transactions can one API report hold?", "Up to 500 transactions in a single report through the single endpoint, with a 25 MB maximum. Bulk files can hold up to 5,000 reports and 5,000 transactions per report within 300 MB."),
+          ("Can I change or delete a report sent by API?", "Yes. Both the single and bulk endpoint groups support creating, changing and deleting a report submission."),
+          ("Who do I contact about FINTRAC API access?", "FINTRAC asks businesses to email F2R@fintrac-canafe.gc.ca for API access and for technical support with API report submission.")],
+    sources=[("FINTRAC, FINTRAC API report submission", API_PAGE), ("FINTRAC, Methods to report to FINTRAC", API_METHODS),
+             ("FINTRAC, LCTR API validation rules", API_LCTR_RULES), ("FINTRAC, Validation message sample (JSON)", API_MSG_SAMPLE),
+             ("FINTRAC API endpoints (Swagger)", API_SWAGGER), ("FINTRAC, Paper reporting forms", API_FORMS)],
+    related=["large-cash-transaction-report-canada.html", "fintrac-eft-reporting.html", "how-to-file-str-fintrac.html"],
+)
+
+
+STRG_FINTRAC = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng"
+STRG_PCMLTFA = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html"
+
+GUIDES["how-to-file-str-fintrac.html"] = dict(
+    checked="28 November 2026",
+    title="How to File a Suspicious Transaction Report | AML Canada",
+    desc="How to file a suspicious transaction report with FINTRAC: when it's due, who files it, the six form sections, the narrative, changes and record keeping.",
+    crumb="Filing an STR",
+    h1="How to file a suspicious transaction report with FINTRAC",
+    lede="To file a suspicious transaction report with FINTRAC, you complete your assessment, confirm you have reasonable grounds to suspect, then submit the report as soon as practicable through the FINTRAC Web Reporting System, FINTRAC API report submission or, if you can't report electronically, on paper. The form has six sections, and two of them are your own written narrative.",
+    label="Guide · Reporting",
+    service="fintrac-reporting-software.html",
+    also=["outsourced-compliance-officer.html"],
+    date="2026-11-28",
+    takeaways=["There is no monetary threshold for a suspicious transaction report.",
+               "The report is due as soon as practicable once you reach reasonable grounds to suspect.",
+               "A service provider can file for you, but the legal responsibility stays with your business.",
+               "Keep a copy of every STR for at least 5 years after the day you send it."],
+    sections=[
+        ("when", "When must an STR be filed?", f"""          <p>An STR must be filed as soon as practicable after you have completed the measures that let you establish reasonable grounds to suspect a transaction is related to money laundering or terrorist financing. FINTRAC's <a href="{STRG_FINTRAC}" rel="noopener">suspicious transaction reporting guidance</a> says the report "must be treated as a priority".</p>
+          <p>The duty to report comes from <a href="{STRG_PCMLTFA}" rel="noopener">PCMLTFA section 7</a>, and FINTRAC's guidance says it covers attempted transactions as well as completed ones. FINTRAC also says there is no monetary threshold, so a transaction of any amount can need a report.</p>
+          <p>FINTRAC says the greater the delay in submitting, the greater the need for a suitable explanation. You must finish the measures that led to your conclusion before you submit.</p>"""),
+        ("grounds", "What counts as reasonable grounds to suspect?", """          <p>Reasonable grounds to suspect is the threshold for filing, and FINTRAC describes it as a step above simple suspicion: there is a possibility that an offence has occurred. You don't have to verify the facts or prove that an offence took place.</p>
+          <p>FINTRAC says reaching this threshold means you considered the facts, the context, the money laundering or terrorist financing indicators and any sanctions evasion characteristics. The measures it lists include:</p>
+          <ul>
+            <li>screening for and identifying suspicious transactions</li>
+            <li>assessing the facts and context around the transaction</li>
+            <li>linking indicators to your assessment of the facts and context</li>
+            <li>explaining your grounds for suspicion in the report</li>
+          </ul>
+          <p>FINTRAC also says you should not ask for information you wouldn't normally request if you believe it would tip off the client.</p>"""),
+        ("who", "Who is responsible for submitting an STR to FINTRAC?", """          <p>The reporting entity is responsible for submitting the STR. FINTRAC's guidance says all reporting entities and their employees must report suspicious transactions, but an employee is only expected to report directly in the rare case where they believe their employer has not filed as required.</p>
+          <p>A service provider can submit and correct an STR on your behalf. FINTRAC says you remain ultimately responsible and that "this legal responsibility cannot be delegated". FINTRAC also says no one will be prosecuted for sending an STR in good faith.</p>
+          <p>FINTRAC's guidance says your compliance policies and procedures must set out how you identify and assess STRs and how you submit them to FINTRAC.</p>"""),
+        ("how", "How do you submit an STR?", """          <p>FINTRAC's guidance gives three ways to submit an STR: the FINTRAC Web Reporting System (FWR), which it describes as geared to lower reporting volumes; FINTRAC API report submission, a secure system-to-system transfer; and paper, only if you don't have the technical capability to report electronically.</p>
+          <p>Paper reports go by fax or mail, and FINTRAC says there is no official acknowledgement of receipt for a paper form. To file electronically through FWR you enrol and receive a 7-digit reporting entity number.</p>
+          <p>Each report needs a reporting entity report reference number that is unique to your business and used only once. One report can include one or more transactions.</p>"""),
+        ("fields", "What fields does the STR form contain?", """          <p>The STR form has 6 sections, and FINTRAC groups its fields as mandatory, mandatory for processing or reasonable efforts. The table follows FINTRAC's form structure and adds a check your team can run before each section is complete.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Section</th><th scope="col">What FINTRAC asks for</th><th scope="col">Check before you submit</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">General information</th><td>Report reference number, your business and contact details, ministerial directives</td><td>Is the reference number new and unique?</td></tr>
+                <tr><th scope="row">Transaction information</th><td>Completed or attempted status, date and time, method, location, purpose, your transaction reference</td><td>If attempted, have you said why it wasn't completed?</td></tr>
+                <tr><th scope="row">Starting action</th><td>Direction, amount and type of funds or virtual currency, source, how the funds were obtained, conductor and third party</td><td>Is every conductor and third party you know about entered?</td></tr>
+                <tr><th scope="row">Completing action</th><td>Disposition, amount, currency, account or address, others involved, beneficiary</td><td>Does each disposition match the starting action?</td></tr>
+                <tr><th scope="row">Details of suspicion</th><td>Free-text grounds for suspicion: facts, context and indicators</td><td>Could an outsider follow your reasoning?</td></tr>
+                <tr><th scope="row">Action taken</th><td>Free-text account of any action taken or planned</td><td>Have you recorded what you did, or that you took no action?</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Annex A of FINTRAC's guidance has the full field instructions and each field's category.</p>"""),
+        ("narrative", "How do you write the STR narrative?", """          <p>The narrative is the Details of suspicion and Action taken sections, and FINTRAC asks for clear, simple and concise language that an outsider can understand. It says to avoid jargon and terms or acronyms specific to your organization.</p>
+          <p>FINTRAC says a well-completed STR answers who, when, what, where, why and how:</p>
+          <ul>
+            <li>Who: the conductors, third parties, beneficiaries, account holders and sources of funds, their roles and their relationships.</li>
+            <li>When: the date of the transaction, and why it wasn't completed if it was only attempted.</li>
+            <li>What: the financial instruments or mechanisms used.</li>
+            <li>Where: the place the transaction happened.</li>
+            <li>Why: the indicators or sanctions evasion characteristics behind your suspicion, and the suspected offence if known.</li>
+            <li>How: the transactions themselves, entered in the structured fields of the form.</li>
+          </ul>
+          <p>In Details of suspicion you can also indicate whether the activity relates to money laundering, terrorist financing or sanctions evasion, and whether the report includes a politically exposed person.</p>"""),
+        ("after", "What happens after you file an STR?", """          <p>After you file, you must keep a copy of the STR for at least 5 years after the day you send it. FINTRAC's guidance cites section 12 of the Suspicious Transaction Reporting Regulations, SOR/2001-317, for this.</p>
+          <p>You can change a submitted STR to add missing information or correct it, but you must explain the change. FINTRAC says the revised report must be submitted within 20 days of the date you made the request for change.</p>
+          <p>If transactions continue, you must keep reporting them as long as the suspicion remains, and a later STR can reference the earlier one in the Related Report(s) section. A suspicious transaction can also need another report, such as a large cash transaction report. See <a href="fintrac-reporting-requirements.html">FINTRAC reporting requirements</a> for thresholds and deadlines, and <a href="fintrac-24-hour-rule.html">the 24-hour rule</a> for linked transactions.</p>"""),
+        ("software", "Can software file an STR for you?", """          <p>Software can prepare and submit an STR, but a person still decides whether to file. FINTRAC's guidance says that where you use an automated system to detect suspicious transactions, a person may still assess the transactions as a best practice.</p>
+          <p>Our <a href="fintrac-reporting-software.html">FINTRAC reporting software</a> prepares STRs with structured narrative fields, validates them before approval, routes them through maker-checker review and can file STRs through FINTRAC's API where your business is enrolled. It doesn't decide whether to file, it doesn't transfer your legal responsibility, and validation doesn't guarantee FINTRAC acceptance. For how API filing works, see <a href="fintrac-api-report-submission.html">FINTRAC API report submission</a>.</p>"""),
+    ],
+    faqs=[("At what point should you file an STR?", "Once you have completed the measures that establish reasonable grounds to suspect, and then as soon as practicable. FINTRAC says the report must be treated as a priority."),
+          ("Is there a minimum amount for a suspicious transaction report?", "No. FINTRAC's guidance says there is no monetary threshold for reporting a suspicious transaction, and attempted transactions are included."),
+          ("Can a consultant or service provider file our STRs?", "Yes. FINTRAC says a service provider can submit and correct STRs for you, but your business stays legally responsible and that responsibility can't be delegated."),
+          ("Can I correct an STR after submitting it?", "Yes. You must explain the change, and FINTRAC says the revised report must be submitted within 20 days of the date you made the request for change."),
+          ("What happens if we don't file an STR?", "FINTRAC says failing to submit an STR, or submitting it late, may impede its ability to carry out its mandate. Our guide to FINTRAC penalties covers the consequences.")],
+    sources=[("FINTRAC, Reporting suspicious transactions to FINTRAC", STRG_FINTRAC),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act", STRG_PCMLTFA)],
+    related=["large-cash-transaction-report-canada.html", "fintrac-eft-reporting.html", "fintrac-24-hour-rule.html"],
+)
+
 
 GUIDES = dict(sorted(GUIDES.items(), key=lambda kv: (kv[1].get("date", PUBLISHED), list(GUIDES).index(kv[0])), reverse=True))

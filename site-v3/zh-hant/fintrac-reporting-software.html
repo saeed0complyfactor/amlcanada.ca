@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>MSB 的 FINTRAC 申報軟件 | AML Canada</title>
+<title>FINTRAC 申報軟件與 API 提交 | AML Canada</title>
 <meta content="適用於 STR、LCTR、EFTR、LVCTR 及 CDR 的 FINTRAC 申報軟件：數據匯入、24 小時規則檢查、驗證、雙人覆核（maker-checker）審批及 API 提交。" name="description"/>
 <link href="https://amlcanada.ca/zh-hant/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="MSB 的 FINTRAC 申報軟件 | AML Canada" property="og:title"/>
+<meta content="FINTRAC 申報軟件與 API 提交 | AML Canada" property="og:title"/>
 <meta content="適用於 STR、LCTR、EFTR、LVCTR 及 CDR 的 FINTRAC 申報軟件：數據匯入、24 小時規則檢查、驗證、雙人覆核（maker-checker）審批及 API 提交。" property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/zh-hant/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>FINTRAC 網上申報系統（FINTRAC Web Reporting System）。</strong>您在瀏覽器中逐份填寫及提交報告。FINTRAC 表示，該系統適合申報量較低的企業。</li>
 <li><strong>FINTRAC API 報告提交（FINTRAC API report submission）。</strong>一種系統對系統的連接，將報告數據直接發送至 FINTRAC，適合申報量較高的企業。</li>
 </ul>
-<p>較舊的批次系統正逐步停用。FINTRAC 讓大量申報轉用 API 的過渡期已經結束：LCTR 及 LVCTR 於 2023 年 11 月 6 日結束，STR 於 2024 年 7 月 3 日結束，EFTR 及賭場支付報告於 2024 年 8 月 22 日結束（<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC，API 報告提交（API report submission）</a>，查核日期：2026 年 11 月 15 日）。</p>
+<p>較舊的批量（batch）系統正在停用。FINTRAC 將大申報量遷移至 API 的過渡期分別於 2023 年 11 月 6 日（LCTR 及 LVCTR）、2024 年 7 月 3 日（STR）以及 2024 年 8 月 22 日（EFTR 及賭場支付報告）結束（<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC，API 報告提交</a>，核查日期 2026 年 11 月 15 日）。我們的 <a href="fintrac-api-report-submission.html">FINTRAC API 報告提交指南</a>介紹登記及驗證，<a href="fintrac-24-hour-rule.html">24 小時規則指南</a>介紹合併計算。</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>向 FINTRAC 提交報告的三種方式</h2>
@@ -323,7 +323,7 @@
 <h2>選擇 FINTRAC 申報軟件時應留意甚麼</h2>
 <p>無論您考慮哪種產品，以下是與 FINTRAC 報告相關的關鍵問題：</p>
 <ul>
-<li><strong>報告涵蓋範圍。</strong>它是否涵蓋您提交的報告：STR、LCTR、EFTR、LVCTR，以及賭場適用的賭場支付報告？列名人士或實體財產報告以紙本方式提交。</li>
+<li><strong>報告覆蓋範圍。</strong>它是否涵蓋您提交的報告：<a href="how-to-file-str-fintrac.html">STR</a>、<a href="large-cash-transaction-report-canada.html">LCTR</a>、<a href="fintrac-eft-reporting.html">EFTR</a>、<a href="large-virtual-currency-transaction-report.html">LVCTR</a>，以及賭場適用的賭場支付報告？列名人士或實體財產報告須以紙本方式提交。</li>
 <li><strong>24 小時規則。</strong>它是否就每種報告類型應用該規則，並顯示其合併了哪些交易，以便您的團隊確認？</li>
 <li><strong>驗證。</strong>它是否如 FINTRAC 本身的驗證一樣，在提交前檢查必填及「如適用則必填」欄位，並將警告與阻截性錯誤分開？</li>
 <li><strong>審批紀錄。</strong>您能否顯示每份報告由誰在何時準備、審閱、批准及提交？</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">相關指南</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">申報</span>
-<h3>MSB 的 FINTRAC 申報：哪種報告，何時提交</h3>
-<p>貨幣服務企業須向 FINTRAC 申報可疑交易、大額現金、國際轉帳、大額虛擬貨幣收款及列名人士財產。每種報告都有其觸發條件及期限。</p>
+<h3>如何向 FINTRAC 提交可疑交易報告</h3>
+<p>向 FINTRAC 提交可疑交易報告時，您須完成評估，確認有合理理由懷疑，然後在切實可行的情況下盡快透過 FINTRAC 網上報告系統、FINTRAC API 報告提交，或在無法電子申報時以紙本方式提交報告。表格共六個部分，其中兩部分是您自己撰寫的敘述。</p>
+<span class="link-ink">閱讀指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">申報</span>
+<h3>FINTRAC API 申報：透過 API 提交報告如何運作</h3>
+<p>FINTRAC API 申報是一種安全的系統對系統連線，可將報告資料直接傳送至 FINTRAC。它接收可疑交易報告、大額現金交易報告、大額虛擬貨幣交易報告、電子資金轉帳報告及賭場支付報告，FINTRAC 將其定位於申報量較大的企業。</p>
+<span class="link-ink">閱讀指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">大額現金交易</span>
+<h3>加拿大大額現金交易報告：如何提交 LCTR</h3>
+<p>在加拿大，當您在一筆交易中、或在 24 小時規則關聯的多筆交易中收到 10,000 加元或以上現金時，須向 FINTRAC 提交大額現金交易報告。您必須在收到現金當日後 15 個曆日內提交，並保留副本至少 5 年。</p>
 <span class="link-ink">閱讀指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

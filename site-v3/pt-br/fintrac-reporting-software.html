@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Software de comunicações ao FINTRAC para MSBs | AML Canada</title>
+<title>Software de comunicação ao FINTRAC e envio por API | AML Canada</title>
 <meta content="Software de comunicações ao FINTRAC para STRs, LCTRs, EFTRs, LVCTRs e CDRs: importação de dados, verificações da regra das 24 horas, validação, aprovação pelo princípio dos quatro olhos (maker-checker) e envio por API." name="description"/>
 <link href="https://amlcanada.ca/pt-br/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="Software de comunicações ao FINTRAC para MSBs | AML Canada" property="og:title"/>
+<meta content="Software de comunicação ao FINTRAC e envio por API | AML Canada" property="og:title"/>
 <meta content="Software de comunicações ao FINTRAC para STRs, LCTRs, EFTRs, LVCTRs e CDRs: importação de dados, verificações da regra das 24 horas, validação, aprovação pelo princípio dos quatro olhos (maker-checker) e envio por API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/pt-br/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Sistema de Comunicação Web do FINTRAC (FINTRAC Web Reporting System).</strong> Você preenche e envia as comunicações uma de cada vez em um navegador. O FINTRAC diz que ele é voltado a empresas com volumes menores de comunicação.</li>
 <li><strong>Envio de comunicações por API do FINTRAC (FINTRAC API report submission).</strong> Uma conexão de sistema a sistema que envia os dados das comunicações diretamente ao FINTRAC, voltada a empresas com volumes maiores.</li>
 </ul>
-<p>Os antigos sistemas em lote estão sendo desativados. Os períodos de transição do FINTRAC para levar as comunicações de maior volume para a API terminaram em 6 de novembro de 2023 para LCTRs e LVCTRs, em 3 de julho de 2024 para STRs e em 22 de agosto de 2024 para EFTRs e comunicações de desembolsos de cassino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, verificado em 15 de novembro de 2026).</p>
+<p>Os sistemas antigos de envio em lote estão sendo desativados. Os períodos de transição do FINTRAC para levar as comunicações de maior volume à API terminaram em 6 de novembro de 2023 para LCTRs e LVCTRs, 3 de julho de 2024 para STRs e 22 de agosto de 2024 para EFTRs e comunicações de desembolsos de cassino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, verificado em 15 de novembro de 2026). Nosso <a href="fintrac-api-report-submission.html">guia sobre o envio de comunicações ao FINTRAC por API</a> trata da inscrição e da validação, e o <a href="fintrac-24-hour-rule.html">guia sobre a regra das 24 horas</a> trata da agregação.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Três formas de enviar comunicações ao FINTRAC</h2>
@@ -323,7 +323,7 @@
 <h2>O que procurar em um software de comunicações ao FINTRAC</h2>
 <p>Seja qual for o produto que você avaliar, estas são as perguntas que importam para as comunicações ao FINTRAC:</p>
 <ul>
-<li><strong>Cobertura de comunicações.</strong> Ele cobre as comunicações que você envia: STRs, LCTRs, EFTRs, LVCTRs e, para cassinos, as comunicações de desembolsos de cassino? As comunicações de bens de pessoa ou entidade listada são feitas em papel.</li>
+<li><strong>Cobertura de comunicações.</strong> Ele cobre as comunicações que você envia: <a href="how-to-file-str-fintrac.html">STRs</a>, <a href="large-cash-transaction-report-canada.html">LCTRs</a>, <a href="fintrac-eft-reporting.html">EFTRs</a>, <a href="large-virtual-currency-transaction-report.html">LVCTRs</a> e, para cassinos, comunicações de desembolsos de cassino? As comunicações de bens de pessoas ou entidades listadas são feitas em papel.</li>
 <li><strong>Regra das 24 horas.</strong> Ele aplica a regra para cada tipo de comunicação e mostra quais transações agrupou para que sua equipe possa confirmar?</li>
 <li><strong>Validação.</strong> Ele verifica os campos obrigatórios e obrigatórios, se aplicável, antes do envio, e separa alertas de erros impeditivos, como faz a própria validação do FINTRAC?</li>
 <li><strong>Trilha de aprovação.</strong> Você consegue mostrar quem preparou, revisou, aprovou e enviou cada comunicação, e quando?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Guias sobre o tema</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Comunicações</span>
-<h3>Comunicações ao FINTRAC para MSBs: qual comunicação e quando</h3>
-<p>As empresas de serviços monetários comunicam ao FINTRAC operações suspeitas, grandes operações em espécie, transferências internacionais, grandes recebimentos em moeda virtual e bens de pessoas listadas. Cada comunicação tem seu próprio gatilho e prazo.</p>
+<h3>Como enviar uma comunicação de operação suspeita ao FINTRAC</h3>
+<p>Para enviar uma comunicação de operação suspeita ao FINTRAC, você conclui sua avaliação, confirma que tem motivos razoáveis para suspeitar e então envia a comunicação assim que for praticável pelo Sistema de Comunicação Web do FINTRAC, pelo envio de comunicações por API do FINTRAC ou, se não puder comunicar eletronicamente, em papel. O formulário tem seis seções, e duas delas são a sua própria narrativa escrita.</p>
+<span class="link-ink">Leia o guia <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Comunicações</span>
+<h3>Comunicação ao FINTRAC por API: como funciona o envio de comunicações por API</h3>
+<p>A comunicação ao FINTRAC por API é uma conexão segura de sistema para sistema que envia os dados das comunicações diretamente ao FINTRAC. Ela aceita comunicações de operações suspeitas, de grandes operações em espécie, de grandes transações em moeda virtual, de transferências eletrônicas de fundos e de desembolsos de cassino, e o FINTRAC a direciona a empresas com maiores volumes de comunicação.</p>
+<span class="link-ink">Leia o guia <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Grandes operações em espécie</span>
+<h3>Comunicação de grande operação em espécie no Canadá: como enviar uma LCTR</h3>
+<p>No Canadá, a comunicação de grande operação em espécie é enviada ao FINTRAC quando você recebe CA$ 10.000 ou mais em espécie em uma operação, ou em várias que a regra das 24 horas vincula. Você deve enviá-la em até 15 dias corridos após o dia em que recebe o dinheiro, e guardar uma cópia por pelo menos 5 anos.</p>
 <span class="link-ink">Leia o guia <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Reportes a FINTRAC por API: cómo funciona el envío por API | AML Canada</title>
+<meta content="Cómo funcionan los reportes a FINTRAC por API: qué reportes acepta, la inscripción a través del portal API, los endpoints, los límites de envío, los esquemas y las respuestas de validación." name="description"/>
+<link href="https://amlcanada.ca/es/fintrac-api-report-submission.html" rel="canonical"/>
+<meta content="Reportes a FINTRAC por API: cómo funciona el envío por API | AML Canada" property="og:title"/>
+<meta content="Cómo funcionan los reportes a FINTRAC por API: qué reportes acepta, la inscripción a través del portal API, los endpoints, los límites de envío, los esquemas y las respuestas de validación." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="2026-11-28" property="article:modified_time"/>
+<meta content="https://amlcanada.ca/es/fintrac-api-report-submission.html" property="og:url"/>
+<meta content="AML Canada" property="og:site_name"/>
+<meta content="es" property="og:locale"/>
+<meta content="https://amlcanada.ca/og-default.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AML Canada: AML compliance for businesses FINTRAC regulates" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="#06080C" name="theme-color"/>
+<link as="font" crossorigin="" href="../fonts/geist-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../fonts/geist-mono-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" sizes="48x48"/>
+<link href="../icon-96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://amlcanada.ca/es/fintrac-api-report-submission.html#article","headline":"Reportes a FINTRAC por API: cómo funciona el envío de reportes por API","description":"Cómo funcionan los reportes a FINTRAC por API: qué reportes acepta, la inscripción a través del portal API, los endpoints, los límites de envío, los esquemas y las respuestas de validación.","url":"https://amlcanada.ca/es/fintrac-api-report-submission.html","mainEntityOfPage":"https://amlcanada.ca/es/fintrac-api-report-submission.html","image":"https://amlcanada.ca/og-default.png","inLanguage":"es","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@id":"https://amlcanada.ca/#organization"},"publisher":{"@id":"https://amlcanada.ca/#organization"},"about":{"@id":"https://amlcanada.ca/es/fintrac-reporting-software.html#service"}},{"@type":"BreadcrumbList","@id":"https://amlcanada.ca/es/fintrac-api-report-submission.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://amlcanada.ca/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://amlcanada.ca/es/guides.html"},{"@type":"ListItem","position":3,"name":"Reportes a FINTRAC por API","item":"https://amlcanada.ca/es/fintrac-api-report-submission.html"}]}]}</script>
+  <!--i18n:alt-->
+  <link rel="alternate" hreflang="en-CA" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://amlcanada.ca/fr/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="de" href="https://amlcanada.ca/de/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ar" href="https://amlcanada.ca/ar/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://amlcanada.ca/zh-hant/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="es" href="https://amlcanada.ca/es/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://amlcanada.ca/pt-br/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="it" href="https://amlcanada.ca/it/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pl" href="https://amlcanada.ca/pl/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ru" href="https://amlcanada.ca/ru/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="uk" href="https://amlcanada.ca/uk/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="x-default" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <!--/i18n:alt-->
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<svg aria-hidden="true" class="sprite" focusable="false">
+<symbol id="i-mark" viewbox="0 0 24 24"><path d="M2 8V2h6M16 2h6v6M22 16v6h-6M8 22H2v-6" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="12" cy="12" fill="var(--amber)" r="3.2"></circle></symbol>
+<symbol id="i-arrow" viewbox="0 0 16 16"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-down" viewbox="0 0 16 16"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-check" viewbox="0 0 16 16"><path d="m3 8.5 3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-gap" viewbox="0 0 16 16"><circle cx="8" cy="8" fill="none" r="5.5" stroke="currentColor" stroke-width="1.5"></circle><path d="M8 5v3.6" stroke="currentColor" stroke-width="1.5"></path><circle cx="8" cy="11" fill="currentColor" r=".9"></circle></symbol>
+<symbol id="i-plus" viewbox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 20 20"><path d="M2 7h16M2 13h16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-close" viewbox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-chev" viewbox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-chev-r" viewbox="0 0 16 16"><path d="m6 4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-out" viewbox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+</svg>
+<header class="nav" data-nav="">
+<div class="nav-pill">
+<a aria-label="Inicio de AML Canada" class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<nav aria-label="Principal" class="mega" data-mega="">
+<ul class="mega-bar">
+<li class="mega-item">
+<button aria-controls="mega-services" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">Servicios<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-services">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="Registro ante FINTRAC y el Banco de Canadá, programas de cumplimiento, oficiales de cumplimiento externalizados, revisiones y capacitación." data-title="Todos los servicios" href="services.html">Todos los servicios<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Un oficial de cumplimiento PLD/AML canadiense (MLRO): revisiones de incorporación de clientes, reportes a FINTRAC, políticas y evaluaciones de riesgos." data-title="Oficial de cumplimiento externalizado" href="outsourced-compliance-officer.html">Oficial de cumplimiento externalizado<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Registro ante FINTRAC para empresas de servicios monetarios, MSB extranjeras y operadores de moneda virtual." data-title="Registro de MSB" href="msb-registration.html">Registro de MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Dos vías para obtener una MSB registrada ante FINTRAC: comprar una empresa ya constituida o registrar la suya." data-title="Comprar o registrar una MSB" href="buy-or-register-msb-canada.html">Comprar o registrar una MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="14 documentos del programa de cumplimiento conforme a la PCMLTFA, basados en su negocio." data-title="Programas de cumplimiento" href="compliance-programs.html">Programas de cumplimiento<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Registro de proveedores de servicios de pago ante el Banco de Canadá conforme a la RPAA." data-title="Registro según la RPAA" href="rpaa-registration.html">Registro según la RPAA<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Marcos de gobernanza, riesgos, respuesta a incidentes, protección de fondos y continuidad para PSP." data-title="Programa de cumplimiento de la RPAA" href="rpaa-compliance-program.html">Programa de cumplimiento de la RPAA<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Una empresa canadiense ya registrada ante FINTRAC como empresa de servicios monetarios." data-title="MSB en venta" href="msb-for-sale.html">MSB en venta<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Una empresa canadiense, federal o de Ontario, normalmente constituida en un plazo de unas horas a 24 horas." data-title="Constitución de sociedades" href="incorporation-canada.html">Constitución de sociedades<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Certificación notarial y apostillas de documentos societarios canadienses para uso en el extranjero, a través de un notario colaborador autorizado en Ontario." data-title="Apostilla y certificación notarial" href="apostille-notarization-canada.html">Apostilla y certificación notarial<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Una plataforma que comprueba, aprueba y envía STR, LCTR, EFTR y LVCTR mediante el envío de reportes por API de FINTRAC (FINTRAC API report submission)." data-title="Software de reportes a FINTRAC" href="fintrac-reporting-software.html">Software de reportes a FINTRAC<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Una dirección comercial canadiense para MSB extranjeras y empresas que ingresan a Canadá." data-title="Dirección en Canadá" href="canadian-address.html">Dirección en Canadá<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="La revisión bienal que exige FINTRAC y la preparación para un examen." data-title="Revisiones de eficacia" href="effectiveness-reviews.html">Revisiones de eficacia<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Capacitación en PLD/AML para el personal de primera línea, los equipos de cumplimiento y la dirección." data-title="Capacitación" href="training.html">Capacitación<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">Todos los servicios</p>
+<p class="mega-desc" data-mega-desc="">Registro ante FINTRAC y el Banco de Canadá, programas de cumplimiento, oficiales de cumplimiento externalizados, revisiones y capacitación.</p>
+<a class="mega-more" data-mega-more="" href="services.html" tabindex="-1">Leer más<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li class="mega-item">
+<button aria-controls="mega-who" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">A quién ayudamos<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-who">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="Casas de cambio, empresas de transferencia de dinero y otras que deben registrarse ante FINTRAC, mantener el cumplimiento y presentar sus reportes a tiempo." data-title="Empresas de servicios monetarios" href="who-we-help.html#msb">Empresas de servicios monetarios<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Plataformas de intercambio de criptomonedas y operadores de moneda virtual, que se registran ante FINTRAC como empresas de servicios monetarios y reportan las operaciones de gran cuantía en moneda virtual." data-title="Operadores de moneda virtual" href="who-we-help.html#vc">Operadores de moneda virtual<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Procesadores de pagos, billeteras y otros PSP que se registran ante el Banco de Canadá conforme a la RPAA y, a menudo, también ante FINTRAC." data-title="Proveedores de servicios de pago" href="who-we-help.html#psp">Proveedores de servicios de pago<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Empresas fuera de Canadá que atienden a clientes en Canadá y necesitan una empresa canadiense, un registro, una dirección en Canadá, un oficial de cumplimiento o una empresa registrada que adquirir." data-title="Empresas extranjeras que ingresan a Canadá" href="who-we-help.html#foreign">Empresas extranjeras que ingresan a Canadá<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Empresas emergentes y en crecimiento que necesitan entender sus obligaciones y cumplirlas a medida que crecen." data-title="Empresas de pagos y fintech" href="who-we-help.html#fintech">Empresas de pagos y fintech<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Oficiales de cumplimiento de entidades informantes que necesitan apoyo adicional, una revisión o capacitación para sus equipos." data-title="Oficiales de cumplimiento" href="who-we-help.html#officers">Oficiales de cumplimiento<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">Empresas de servicios monetarios</p>
+<p class="mega-desc" data-mega-desc="">Casas de cambio, empresas de transferencia de dinero y otras que deben registrarse ante FINTRAC, mantener el cumplimiento y presentar sus reportes a tiempo.</p>
+<a class="mega-more" data-mega-more="" href="who-we-help.html#msb" tabindex="-1">Leer más<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li><a class="mega-plain" href="how-we-work.html">Cómo trabajamos</a></li>
+<li><a class="mega-plain" href="pricing.html">Precios</a></li>
+<li><a class="mega-plain" href="guides.html">Guías</a></li>
+<li><a class="mega-plain" href="about.html">Quiénes somos</a></li>
+</ul>
+</nav>
+<div class="nav-end">
+        <!--i18n:switch--><details class="lang-switch" data-lang-switch><summary aria-label="Idioma: Español"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 8h12.4M8 1.8c2 2 2 10.4 0 12.4M8 1.8c-2 2-2 10.4 0 12.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>ES</span></summary><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk">Українська</a></li></ul></details><!--/i18n:switch-->
+<a class="nbtn nbtn-amber" data-track="nav-book" href="contact.html"><span>Reservar una</span><span>consulta</span></a>
+<a class="nbtn nbtn-white" data-track="nav-gap-check" href="./#checker"><span>Diagnóstico</span><span>de brechas</span></a>
+<a class="nbtn nbtn-grey" href="mailto:info@amlcanada.ca"><span>Contacte</span><span>con nosotros</span></a>
+<button aria-controls="menu" aria-expanded="false" class="nav-menu" data-menu-open="" type="button">
+<svg aria-hidden="true"><use href="#i-menu"></use></svg>
+<span class="sr">Menú</span>
+</button>
+</div>
+</div>
+</header>
+<div aria-label="Menú" aria-modal="true" class="menu" data-menu="" hidden="" id="menu" role="dialog">
+<div class="menu-top">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<button class="nav-menu" data-menu-close="" type="button">
+<svg aria-hidden="true"><use href="#i-close"></use></svg>
+<span class="sr">Cerrar menú</span>
+</button>
+</div>
+<nav aria-label="Menú" class="menu-links">
+<a data-menu-link="" href="./">Inicio</a>
+<a data-menu-link="" href="services.html">Servicios</a>
+<a data-menu-link="" href="who-we-help.html">A quién ayudamos</a>
+<a data-menu-link="" href="how-we-work.html">Cómo trabajamos</a>
+<a data-menu-link="" href="pricing.html">Precios</a>
+<a data-menu-link="" href="guides.html">Guías</a>
+<a data-menu-link="" href="about.html">Quiénes somos</a>
+<a data-menu-link="" href="contact.html">Reservar una consulta</a>
+</nav>
+<div class="menu-sub">
+<a data-menu-link="" href="outsourced-compliance-officer.html">Oficial de cumplimiento externalizado</a><a data-menu-link="" href="msb-registration.html">Registro de MSB</a><a data-menu-link="" href="buy-or-register-msb-canada.html">Comprar o registrar una MSB</a><a data-menu-link="" href="compliance-programs.html">Programas de cumplimiento</a><a data-menu-link="" href="rpaa-registration.html">Registro según la RPAA</a><a data-menu-link="" href="rpaa-compliance-program.html">Programa de cumplimiento de la RPAA</a><a data-menu-link="" href="msb-for-sale.html">MSB en venta</a><a data-menu-link="" href="incorporation-canada.html">Constitución de sociedades</a><a data-menu-link="" href="apostille-notarization-canada.html">Apostilla y certificación notarial</a><a data-menu-link="" href="fintrac-reporting-software.html">Software de reportes a FINTRAC</a><a data-menu-link="" href="canadian-address.html">Dirección en Canadá</a><a data-menu-link="" href="effectiveness-reviews.html">Revisiones de eficacia</a><a data-menu-link="" href="training.html">Capacitación</a>
+</div>
+<!--i18n:switch--><nav class="lang-menu" aria-label="Idioma"><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk">Українська</a></li></ul></nav><!--/i18n:switch-->
+    <p class="menu-note"><a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a></p>
+</div>
+<main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-theme="dark">
+<canvas aria-hidden="true" class="page-canvas" data-label="Guía · Reportes" data-page-canvas=""></canvas>
+<div aria-hidden="true" class="page-boxes" data-page-boxes=""></div>
+<div aria-hidden="true" class="page-shade"></div>
+<div class="wrap page-hero-inner">
+<nav aria-label="Ruta de navegación" class="crumbs"><a href="./">Inicio</a><span aria-hidden="true">/</span><a href="guides.html">Guías</a><span aria-hidden="true">/</span><span aria-current="page">Reportes a FINTRAC por API</span></nav>
+<h1 id="page-title">Reportes a FINTRAC por API: cómo funciona el envío de reportes por API</h1>
+<p class="guide-meta">Guía · Publicada el 28 de noviembre de 2026 · 4 min de lectura · AML Canada</p>
+<p class="page-lede">Los reportes a FINTRAC por API son una conexión segura de sistema a sistema que envía los datos de los reportes directamente a FINTRAC. Acepta reportes de operaciones sospechosas, de efectivo de gran cuantía, de gran cuantía en moneda virtual, de transferencias electrónicas de fondos y de desembolsos de casino, y FINTRAC la orienta a empresas con mayores volúmenes de reporte.</p>
+</div>
+</section>
+<section aria-labelledby="tk-title" class="takeaways" data-theme="light" id="start">
+<div class="wrap">
+<div class="tk-card">
+<h2 class="fee-label" id="tk-title">Puntos clave</h2>
+<ul class="tk-list">
+<li>La API de FINTRAC acepta STR, LCTR, LVCTR, EFTR y reportes de desembolsos de casino.</li>
+<li>Necesita al menos una aplicación y un secreto, configurados a través del portal API de FINTRAC.</li>
+<li>Un solo reporte contiene hasta 500 operaciones; un archivo masivo, hasta 5.000 reportes dentro de 300 MB.</li>
+<li>La respuesta de FINTRAC muestra si cada reporte fue aceptado, aceptado con advertencias o rechazado.</li>
+</ul>
+</div>
+</div>
+</section>
+<section aria-label="Guía" class="guide" data-theme="light">
+<div class="wrap legal-grid">
+<nav aria-label="En esta página" class="legal-toc">
+<p class="legal-toc-h">En esta página</p>
+<ol>
+<li><a href="#what-it-is">¿Qué es el envío de reportes a FINTRAC por API?</a></li>
+<li><a href="#which-reports">¿Qué reportes se pueden enviar por la API?</a></li>
+<li><a href="#enrolment">¿Cómo se inscribe en los reportes a FINTRAC por API?</a></li>
+<li><a href="#endpoints">¿Cómo funcionan los endpoints de la API?</a></li>
+<li><a href="#limits">¿Cuáles son los límites de envío por API?</a></li>
+<li><a href="#schemas">¿Qué documentación técnica publica FINTRAC?</a></li>
+<li><a href="#acknowledgements">¿Qué devuelve FINTRAC después de un envío?</a></li>
+<li><a href="#build-or-use">Crear su propia conexión o usar software de reportes</a></li>
+</ol>
+</nav>
+<article class="legal-body guide-body">
+<section class="legal-sec guide-sec" id="what-it-is">
+<h2>¿Qué es el envío de reportes a FINTRAC por API?</h2>
+<p>El envío de reportes a FINTRAC por API es una de las dos opciones de reporte electrónico de FINTRAC. Permite «la transferencia segura de sistema a sistema de la información de los reportes», según la <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">página de FINTRAC sobre el envío de reportes por API</a>. La otra opción, el Sistema de Reporte Web de FINTRAC (FINTRAC Web Reporting System), envía los reportes de uno en uno y está orientada a volúmenes menores.</p>
+<p>Las empresas con conexión a Internet deben enviar electrónicamente sus reportes de operaciones sospechosas, de efectivo de gran cuantía, de gran cuantía en moneda virtual, de transferencias electrónicas de fondos y de desembolsos de casino, como indica la <a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">página de FINTRAC sobre los métodos de reporte</a>. Una empresa sin capacidad técnica para reportar electrónicamente debe usar los <a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">formularios en papel de FINTRAC</a>.</p>
+</section>
+<section class="legal-sec guide-sec" id="which-reports">
+<h2>¿Qué reportes se pueden enviar por la API?</h2>
+<p>A 28 de noviembre de 2026, la API de FINTRAC acepta cinco tipos de reportes. Los reportes de bienes de personas o entidades incluidas en listas (listed person or entity property reports) no pueden enviarse por la API y deben enviarse en el formulario en papel.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Reporte</th><th scope="col">¿Por la API?</th><th scope="col">Período de transición a la API para declarantes de mayor volumen</th><th scope="col">Última actualización de las reglas de validación de la API</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reporte de operaciones sospechosas</th><td>Sí</td><td>Finalizó el 3 de julio de 2024</td><td>14 de febrero de 2025</td></tr>
+<tr><th scope="row">Reporte de operaciones en efectivo de gran cuantía</th><td>Sí</td><td>Finalizó el 6 de noviembre de 2023</td><td>12 de julio de 2025</td></tr>
+<tr><th scope="row">Reporte de operaciones de gran cuantía en moneda virtual</th><td>Sí</td><td>Finalizó el 6 de noviembre de 2023</td><td>12 de julio de 2025</td></tr>
+<tr><th scope="row">Reporte de transferencias electrónicas de fondos</th><td>Sí</td><td>Finalizó el 22 de agosto de 2024</td><td>12 de julio de 2025</td></tr>
+<tr><th scope="row">Reporte de desembolsos de casino</th><td>Sí</td><td>Finalizó el 22 de agosto de 2024</td><td>23 de junio de 2026</td></tr>
+<tr><th scope="row">Reporte de bienes de personas o entidades incluidas en listas</th><td>No, solo formulario en papel</td><td>No aplicable</td><td>No aplicable</td></tr>
+</tbody>
+</table></div>
+<p>Los períodos de transición se aplicaban a las empresas que enviaban volúmenes mayores a través de sistemas que FINTRAC está retirando. Nuestra <a href="fintrac-reporting-requirements.html">guía sobre los requisitos de reporte de FINTRAC</a> indica cuándo vence cada reporte.</p>
+</section>
+<section class="legal-sec guide-sec" id="enrolment">
+<h2>¿Cómo se inscribe en los reportes a FINTRAC por API?</h2>
+<p>Para enviar por API necesita una aplicación, y FINTRAC indica que se requiere como mínimo una aplicación y un secreto. Su administrador técnico inicia sesión en el <a href="https://www140.fintrac-canafe.canada.ca/home" rel="noopener">portal API de FINTRAC</a> para obtener las instrucciones de inscripción y saber cómo crear la aplicación y las claves secretas que autentican sus envíos.</p>
+<p>Una empresa que envía volúmenes mayores de reportes y aún no tiene acceso a la API se pone en contacto con FINTRAC en F2R@fintrac-canafe.gc.ca. La misma dirección atiende las consultas de soporte técnico sobre el envío de reportes por API.</p>
+</section>
+<section class="legal-sec guide-sec" id="endpoints">
+<h2>¿Cómo funcionan los endpoints de la API?</h2>
+<p>FINTRAC tiene dos grupos de endpoints de API: uno para un reporte individual y otro para el envío masivo de muchos reportes a la vez. Ambos grupos admiten tres acciones: crear un envío de reporte, modificar un envío de reporte y eliminar un envío de reporte. FINTRAC publica las definiciones de los endpoints en su <a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">página Swagger</a>.</p>
+<p>FINTRAC también publica un esquema de eliminación aparte para retirar un reporte que usted haya enviado.</p>
+</section>
+<section class="legal-sec guide-sec" id="limits">
+<h2>¿Cuáles son los límites de envío por API?</h2>
+<p>El endpoint individual acepta hasta 500 operaciones en un reporte, con un tamaño máximo de archivo de 25 MB. Un archivo masivo está limitado a 300 MB y puede incluir hasta 5.000 reportes y hasta 5.000 operaciones por reporte, según la cantidad de datos que contengan los reportes. Por encima de esos límites, FINTRAC indica que debe crear un nuevo reporte para las operaciones adicionales.</p>
+<ul>
+<li>Para vincular operaciones repartidas entre reportes, añada un sufijo como -01 o -02 al número de referencia de su reporte y siga contando las operaciones de un reporte al siguiente.</li>
+<li>Una sola operación puede incluir hasta 50 acciones iniciales y 50 acciones finales, siempre que hayan ocurrido en la misma fecha y hora.</li>
+<li>Las acciones en una fecha y hora distintas requieren una nueva operación en el mismo reporte, aunque esté por debajo de 50.</li>
+</ul>
+</section>
+<section class="legal-sec guide-sec" id="schemas">
+<h2>¿Qué documentación técnica publica FINTRAC?</h2>
+<p>FINTRAC publica un esquema JSON y un conjunto de reglas de validación para cada tipo de reporte, además de esquemas comunes para el envío masivo, los mensajes de validación y la eliminación. También publica ejemplos JSON para algunos reportes, por ejemplo cuatro escenarios de EFTR que cubren el inicio y la recepción final, y formularios de muestra de EFTR en PDF.</p>
+<p>Cada regla nombra un campo, un tipo de regla y una acción. En las <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">reglas de validación de la API para el LCTR</a> de FINTRAC, por ejemplo, la falta del sector de actividad es una regla de presencia con la acción «Reject» y el mensaje «Field is mandatory. (329)». Otras reglas tienen la acción «Warning». Los documentos tienen sus propias fechas de actualización, que figuran en la página de FINTRAC sobre el envío de reportes por API.</p>
+</section>
+<section class="legal-sec guide-sec" id="acknowledgements">
+<h2>¿Qué devuelve FINTRAC después de un envío?</h2>
+<p>FINTRAC devuelve una respuesta que acusa recibo de cada reporte según su referencia de reporte. En el <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">ejemplo de mensaje de validación</a> de FINTRAC, una respuesta masiva da un estado general, un tiempo de procesamiento y el número de reportes aceptados sin advertencias, aceptados con advertencias y rechazados.</p>
+<p>Los mensajes de reglas de negocio indican la ruta del campo, el número de la regla, el tipo («reject» o «warning») y un código de error con texto en inglés y francés; los errores de esquema indican en su lugar la ruta del esquema y un mensaje. La respuesta cuenta los reportes aceptados con advertencias por separado de los rechazados.</p>
+</section>
+<section class="legal-sec guide-sec" id="build-or-use">
+<h2>Crear su propia conexión o usar software de reportes</h2>
+<p>Una empresa puede crear su propia conexión a partir de los esquemas y reglas de FINTRAC, o usar software que lo haga. En ambos casos, la empresa sigue siendo responsable de lo que reporta.</p>
+<p>Nuestro <a href="fintrac-reporting-software.html">software de reportes a FINTRAC</a> prepara STR, LCTR, EFTR, LVCTR y CDR, ejecuta la validación antes de la aprobación y envía a través del envío de reportes por API de FINTRAC si está inscrito, registrando los acuses de recibo, advertencias y rechazos de FINTRAC. También ayudamos con la inscripción en la API. La validación no garantiza que FINTRAC acepte un reporte. Para los reportes en sí, consulte nuestras guías sobre <a href="fintrac-eft-reporting.html">cómo presentar EFTR</a> y sobre los <a href="large-cash-transaction-report-canada.html">reportes de operaciones en efectivo de gran cuantía</a>.</p>
+</section>
+<p class="sources">Fuentes: <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, FINTRAC API report submission</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">FINTRAC, Methods to report to FINTRAC</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">FINTRAC, LCTR API validation rules</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">FINTRAC, Validation message sample (JSON)</a>; <a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">Endpoints de la API de FINTRAC (Swagger)</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">FINTRAC, Paper reporting forms</a>. Verificado el 28 de noviembre de 2026. Información general, no asesoramiento jurídico.</p>
+</article>
+</div>
+</section>
+<section aria-label="Servicio relacionado" class="gcta" data-theme="light">
+<div class="wrap">
+<a class="gcta-card" data-theme="dark" data-track="guide-service" href="fintrac-reporting-software.html">
+<span class="fee-label">¿Necesita ayuda con esto?</span>
+<span class="gcta-name">Software de reportes a FINTRAC</span>
+<span class="gcta-desc">Una plataforma que comprueba, aprueba y envía STR, LCTR, EFTR y LVCTR mediante el envío de reportes por API de FINTRAC (FINTRAC API report submission).</span>
+<span class="gcta-price">Cotización</span>
+<span aria-hidden="true" class="gcta-go"><svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="faq faq-inner" data-theme="light">
+<div class="wrap faq-grid">
+<div class="faq-head">
+<h2 id="faq-title">Reportes a FINTRAC por API: preguntas frecuentes</h2>
+<p>¿Aún tiene dudas? <a href="contact.html">Reserve una consulta</a> o escriba a <a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>.</p>
+</div>
+<div class="faq-panel">
+<details><summary>¿Son obligatorios los reportes a FINTRAC por API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC exige el reporte electrónico a las empresas con conexión a Internet. Su página sobre la API indica que las empresas que enviaban volúmenes mayores a través de sistemas retirados debían completar su paso a la API antes de las fechas de transición. FINTRAC orienta su Sistema de Reporte Web a volúmenes menores.</p></details>
+<details><summary>¿Puedo presentar un reporte de bienes de personas o entidades incluidas en listas por la API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>No. FINTRAC indica que los reportes de bienes de personas o entidades incluidas en listas deben enviarse en el formulario en papel.</p></details>
+<details><summary>¿Cuántas operaciones puede contener un reporte por API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Hasta 500 operaciones en un solo reporte por el endpoint individual, con un máximo de 25 MB. Los archivos masivos pueden contener hasta 5.000 reportes y 5.000 operaciones por reporte dentro de 300 MB.</p></details>
+<details><summary>¿Puedo modificar o eliminar un reporte enviado por API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Sí. Tanto el grupo de endpoints individual como el masivo admiten crear, modificar y eliminar un envío de reporte.</p></details>
+<details><summary>¿Con quién me pongo en contacto sobre el acceso a la API de FINTRAC?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC pide a las empresas que escriban a F2R@fintrac-canafe.gc.ca para obtener acceso a la API y soporte técnico sobre el envío de reportes por API.</p></details>
+</div>
+</div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Son obligatorios los reportes a FINTRAC por API?","acceptedAnswer":{"@type":"Answer","text":"FINTRAC exige el reporte electrónico a las empresas con conexión a Internet. Su página sobre la API indica que las empresas que enviaban volúmenes mayores a través de sistemas retirados debían completar su paso a la API antes de las fechas de transición. FINTRAC orienta su Sistema de Reporte Web a volúmenes menores."}},{"@type":"Question","name":"¿Puedo presentar un reporte de bienes de personas o entidades incluidas en listas por la API?","acceptedAnswer":{"@type":"Answer","text":"No. FINTRAC indica que los reportes de bienes de personas o entidades incluidas en listas deben enviarse en el formulario en papel."}},{"@type":"Question","name":"¿Cuántas operaciones puede contener un reporte por API?","acceptedAnswer":{"@type":"Answer","text":"Hasta 500 operaciones en un solo reporte por el endpoint individual, con un máximo de 25 MB. Los archivos masivos pueden contener hasta 5.000 reportes y 5.000 operaciones por reporte dentro de 300 MB."}},{"@type":"Question","name":"¿Puedo modificar o eliminar un reporte enviado por API?","acceptedAnswer":{"@type":"Answer","text":"Sí. Tanto el grupo de endpoints individual como el masivo admiten crear, modificar y eliminar un envío de reporte."}},{"@type":"Question","name":"¿Con quién me pongo en contacto sobre el acceso a la API de FINTRAC?","acceptedAnswer":{"@type":"Answer","text":"FINTRAC pide a las empresas que escriban a F2R@fintrac-canafe.gc.ca para obtener acceso a la API y soporte técnico sobre el envío de reportes por API."}}]}</script>
+<section aria-labelledby="gm-title" class="guides-more" data-theme="light">
+<div class="wrap">
+<h2 id="gm-title">Más guías</h2>
+<div class="gcard-grid">
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Operaciones en efectivo de gran cuantía</span>
+<h3>Reporte de operaciones en efectivo de gran cuantía en Canadá: cómo presentar un LCTR</h3>
+<p>En Canadá, el reporte de operaciones en efectivo de gran cuantía se presenta a FINTRAC cuando usted recibe 10.000 $ o más en efectivo en una operación, o en varias que la regla de las 24 horas vincula. Debe enviarlo dentro de los 15 días naturales siguientes al día en que recibe el efectivo, y conservar una copia durante al menos 5 años.</p>
+<span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-eft-reporting.html">
+<span class="gcard-tag">Reportes de transferencias electrónicas</span>
+<h3>Reportes de transferencias electrónicas a FINTRAC: quién presenta un EFTR y cuándo</h3>
+<p>Los reportes de transferencias electrónicas a FINTRAC se aplican cuando una entidad financiera, una empresa de servicios monetarios, una empresa de servicios monetarios extranjera o un casino inicia o recibe como destinatario final una transferencia electrónica internacional de 10.000 $ o más. El reporte de transferencias electrónicas de fondos (EFTR) debe presentarse dentro de 5 días hábiles. Las transferencias dentro de Canadá no se reportan.</p>
+<span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
+<span class="gcard-tag">Reportes</span>
+<h3>Cómo presentar un reporte de operaciones sospechosas a FINTRAC</h3>
+<p>Para presentar un reporte de operaciones sospechosas a FINTRAC, usted completa su evaluación, confirma que tiene motivos razonables para sospechar y luego envía el reporte tan pronto como sea factible a través del Sistema de Reporte Web de FINTRAC, del envío de reportes por API de FINTRAC o, si no puede reportar electrónicamente, en papel. El formulario tiene seis secciones, y dos de ellas son su propia narrativa escrita.</p>
+<span class="link-ink">Leer la guía <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="close-title" class="close" data-theme="dark">
+<canvas aria-hidden="true" class="close-canvas" data-close-canvas=""></canvas>
+<div class="wrap close-inner">
+<h2 id="close-title">Díganos con qué necesita ayuda.</h2>
+<a class="btn btn-amber" data-track="close-book" href="contact.html?need=reporting">Reservar una consulta <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
+</section>
+<p class="i18n-note wrap">Esta página es una traducción del inglés. En caso de discrepancia, prevalece la versión en inglés. <a href="https://amlcanada.ca/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">Leer en inglés</a></p></main>
+<footer class="footer" data-theme="dark">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<p>Servicios de cumplimiento PLD/AML y regulatorio en Canadá. Una consultora privada, no afiliada a FINTRAC ni al Banco de Canadá.</p>
+</div>
+<nav aria-label="Servicios" class="footer-col">
+<p class="footer-h">Servicios</p>
+<a href="outsourced-compliance-officer.html">Oficial de cumplimiento externalizado</a>
+<a href="msb-registration.html">Registro de MSB</a>
+<a href="buy-or-register-msb-canada.html">Comprar o registrar una MSB</a>
+<a href="compliance-programs.html">Programas de cumplimiento</a>
+<a href="rpaa-registration.html">Registro según la RPAA</a>
+<a href="rpaa-compliance-program.html">Programa de cumplimiento de la RPAA</a>
+<a href="msb-for-sale.html">MSB en venta</a>
+<a href="incorporation-canada.html">Constitución de sociedades</a>
+<a href="apostille-notarization-canada.html">Apostilla y certificación notarial</a>
+<a href="fintrac-reporting-software.html">Software de reportes a FINTRAC</a>
+<a href="canadian-address.html">Dirección en Canadá</a>
+<a href="effectiveness-reviews.html">Revisiones de eficacia</a>
+<a href="training.html">Capacitación</a>
+</nav>
+<nav aria-label="Empresa" class="footer-col">
+<p class="footer-h">Empresa</p>
+<a href="who-we-help.html">A quién ayudamos</a>
+<a href="how-we-work.html">Cómo trabajamos</a>
+<a href="pricing.html">Precios</a>
+<a href="guides.html">Guías</a>
+<a href="about.html">Quiénes somos</a>
+<a href="../careers.html">Empleo</a>
+<a href="contact.html">Reservar una consulta</a>
+</nav>
+<div class="footer-col">
+<p class="footer-h">Contáctenos</p>
+<a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>
+<a href="tel:+18078060444">+1 807-806-0444</a>
+<a href="https://wa.me/18078060444" rel="noopener">WhatsApp</a>
+<a href="https://t.me/sabbasi_1" rel="noopener">Telegram</a>
+<a href="https://www.linkedin.com/company/amlcanada/" rel="noopener">LinkedIn</a>
+<address>Suite 211, 320 Matheson Blvd West<br/>Mississauga, ON L5R 3R1</address>
+</div>
+</div>
+<div class="wrap footer-base">
+<p>© <span data-year="">2026</span> ComplyFactor Limited. AML Canada es operada por <a href="https://complyfactor.com" rel="noopener">ComplyFactor Limited</a>.</p>
+<p class="footer-legal"><a href="../privacy.html">Privacidad</a><a href="../terms.html">Términos</a><button class="footer-cookie" data-consent-open="" hidden="" type="button">Opciones de cookies</button></p>
+</div>
+<div class="wrap footer-note"><p>La información de este sitio es de carácter general y no constituye asesoramiento jurídico.</p></div>
+</footer>
+<div aria-label="Opciones de cookies" class="consent" data-consent="" hidden="" role="region">
+<p>Nos gustaría usar cookies de Google Analytics y Microsoft Clarity para entender cómo se utiliza este sitio. Solo se cargan si usted las acepta. <a href="../privacy.html#cookies">Cómo usamos los datos</a></p>
+<div class="consent-actions">
+<button class="nbtn nbtn-grey" data-consent-no="" type="button"><span>Rechazar</span></button>
+<button class="nbtn nbtn-amber" data-consent-yes="" type="button"><span>Aceptar</span></button>
+</div>
+</div>
+<script defer="" src="../site-config.js"></script>
+<script defer="" src="../analytics.js"></script>
+<script>window.I18N={"Client · ID verified": "Cliente · Identidad verificada", "4 cash deposits · 24h · $9,600 avg": "4 depósitos en efectivo · 24 h · media 9.600 $", "Intl EFT · $14,500 · Reportable": "EFT intl. · 14.500 $ · Reportable", "Name screen · Clear": "Verificación de nombre · Sin coincidencias", "FINTRAC registration": "Registro ante FINTRAC", "MSB registration": "Registro de MSB", "A representative for service in Canada": "Un representante para notificaciones en Canadá", "A named compliance officer": "Un oficial de cumplimiento designado", "Compliance programs": "Programas de cumplimiento", "Written policies and procedures": "Políticas y procedimientos por escrito", "A documented risk assessment": "Una evaluación de riesgos documentada", "An ongoing training program": "Un programa de formación continua", "Training": "Capacitación", "An effectiveness review in the last two years": "Una revisión de eficacia en los últimos dos años", "Effectiveness reviews": "Revisiones de eficacia", "FINTRAC registration, in progress": "Registro ante FINTRAC, en curso", "In place": "Implantado", "of {total}": "de {total}", "{have} of {total} in place.": "{have} de {total} implantados.", "Gaps: {list}.": "Brechas: {list}.", "No gaps flagged. We'd like a second opinion.": "No se ha señalado ninguna brecha. Nos gustaría una segunda opinión.", "and": "y", "That email address doesn't look complete. Please check it.": "Esa dirección de correo electrónico no parece completa. Compruébela, por favor.", "Please add your {list}.": "Añada su {list}, por favor.", "Sending…": "Enviando…", "Thank you. We'll be in touch to find a time.": "Gracias. Nos pondremos en contacto con usted para acordar una fecha.", "Online requests aren't switched on yet. Please email info@amlcanada.ca and we'll find a time.": "Las solicitudes en línea aún no están activadas. Escriba a info@amlcanada.ca y acordaremos una fecha.", "That didn't go through. Please check your connection and try again.": "No se ha podido enviar. Compruebe su conexión e inténtelo de nuevo.", "Showing {n} of {total}": "Mostrando {n} de {total}"}</script><script defer="" src="../main.js"></script>
+</body>
+</html>

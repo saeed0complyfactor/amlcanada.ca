@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Logiciel de déclaration à CANAFE pour les ESM | AML Canada</title>
+<title>Logiciel de déclaration à CANAFE et soumission par API | AML Canada</title>
 <meta content="Logiciel de déclaration à CANAFE pour les DOD, DOIE, DT, DOIMV et DDC : importation des données, vérifications de la règle des 24 heures, validation, approbation selon le principe des quatre yeux (maker-checker) et soumission par API." name="description"/>
 <link href="https://amlcanada.ca/fr/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="Logiciel de déclaration à CANAFE pour les ESM | AML Canada" property="og:title"/>
+<meta content="Logiciel de déclaration à CANAFE et soumission par API | AML Canada" property="og:title"/>
 <meta content="Logiciel de déclaration à CANAFE pour les DOD, DOIE, DT, DOIMV et DDC : importation des données, vérifications de la règle des 24 heures, validation, approbation selon le principe des quatre yeux (maker-checker) et soumission par API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/fr/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Système de déclaration Web de CANAFE.</strong> Vous saisissez et soumettez les déclarations une à une dans un navigateur. Selon CANAFE, il est conçu pour les entreprises dont le volume de déclarations est faible.</li>
 <li><strong>Soumission de déclarations par API de CANAFE.</strong> Une connexion de système à système qui transmet les données des déclarations directement à CANAFE, conçue pour les entreprises dont les volumes sont plus élevés.</li>
 </ul>
-<p>Les anciens systèmes de traitement par lots sont en voie d’être retirés. Les périodes de transition de CANAFE pour faire passer à l’API les déclarations à volume élevé ont pris fin le 6 novembre 2023 pour les DOIE et les DOIMV, le 3 juillet 2024 pour les DOD et le 22 août 2024 pour les DT et les déclarations de déboursement de casino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">CANAFE, Soumission de déclarations par API</a>, vérifié le 15 novembre 2026).</p>
+<p>Les anciens systèmes de transmission par lots sont en cours de retrait. Les périodes de transition de CANAFE pour faire passer les déclarations à volume élevé à l’API ont pris fin le 6 novembre 2023 pour les LCTR et les LVCTR, le 3 juillet 2024 pour les STR et le 22 août 2024 pour les EFTR et les déclarations de déboursement de casino (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">CANAFE, Soumission de déclarations par API</a>, vérifié le 15 novembre 2026). Notre <a href="fintrac-api-report-submission.html">guide sur la soumission de déclarations à CANAFE par API</a> traite de l’inscription et de la validation, et le <a href="fintrac-24-hour-rule.html">guide sur la règle des 24 heures</a> traite du regroupement.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Trois façons de faire vos déclarations à CANAFE</h2>
@@ -323,7 +323,7 @@
 <h2>Ce qu’il faut rechercher dans un logiciel de déclaration à CANAFE</h2>
 <p>Quel que soit le produit envisagé, voici les questions qui comptent pour les déclarations à CANAFE :</p>
 <ul>
-<li><strong>Déclarations couvertes.</strong> Couvre-t-il les déclarations que vous produisez : DOD, DOIE, DT, DOIMV et, pour les casinos, déclarations de déboursement de casino? Les déclarations de biens d’une personne ou entité inscrite se font sur papier.</li>
+<li><strong>Couverture des déclarations.</strong> Le logiciel couvre-t-il les déclarations que vous produisez : <a href="how-to-file-str-fintrac.html">STR</a>, <a href="large-cash-transaction-report-canada.html">LCTR</a>, <a href="fintrac-eft-reporting.html">EFTR</a>, <a href="large-virtual-currency-transaction-report.html">LVCTR</a> et, pour les casinos, les déclarations de déboursement de casino ? Les déclarations de biens d’une personne ou entité inscrite se font sur papier.</li>
 <li><strong>Règle des 24 heures.</strong> Applique-t-il la règle pour chaque type de déclaration, et montre-t-il quelles opérations il a regroupées pour que votre équipe puisse le confirmer?</li>
 <li><strong>Validation.</strong> Vérifie-t-il les champs obligatoires et obligatoires s’il y a lieu avant la soumission, et distingue-t-il les avertissements des erreurs bloquantes, comme le fait la validation de CANAFE?</li>
 <li><strong>Piste d’approbation.</strong> Pouvez-vous montrer qui a préparé, examiné, approuvé et soumis chaque déclaration, et à quel moment?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Guides sur le sujet</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Déclarations</span>
-<h3>Déclarations des ESM à CANAFE : quelle déclaration, et quand</h3>
-<p>Les entreprises de services monétaires déclarent à CANAFE les opérations douteuses, les opérations importantes en espèces, les télévirements internationaux, les réceptions importantes de monnaie virtuelle et les biens de personnes inscrites. Chaque déclaration a son propre élément déclencheur et son propre délai.</p>
+<h3>Comment produire une déclaration d’opérations douteuses auprès de CANAFE</h3>
+<p>Pour produire une déclaration d’opérations douteuses auprès de CANAFE, vous terminez votre évaluation, confirmez que vous avez des motifs raisonnables de soupçonner, puis soumettez la déclaration dès que possible par le Système de déclaration Web de CANAFE, par la soumission de déclarations par API ou, si vous ne pouvez pas déclarer par voie électronique, sur papier. Le formulaire compte six parties, dont deux sont votre propre exposé écrit.</p>
+<span class="link-ink">Lire le guide <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Déclarations</span>
+<h3>Déclaration à CANAFE par API : comment fonctionne la soumission de déclarations par API</h3>
+<p>La déclaration à CANAFE par API est une connexion sécurisée de système à système qui transmet les données des déclarations directement à CANAFE. Elle accepte les déclarations d’opérations douteuses, d’opérations importantes en espèces, d’opérations importantes en monnaie virtuelle, de télévirement et de déboursement de casino, et CANAFE la destine aux entreprises dont les volumes de déclaration sont plus élevés.</p>
+<span class="link-ink">Lire le guide <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Opérations importantes en espèces</span>
+<h3>Déclaration d’opérations importantes en espèces au Canada : comment produire une LCTR</h3>
+<p>Une déclaration d’opérations importantes en espèces est transmise à CANAFE lorsque vous recevez 10 000 $ ou plus en espèces en une seule opération, ou en plusieurs opérations liées par la règle des 24 heures. Vous devez la soumettre dans les 15 jours civils suivant le jour de la réception des espèces, et en conserver une copie pendant au moins 5 ans.</p>
 <span class="link-ink">Lire le guide <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

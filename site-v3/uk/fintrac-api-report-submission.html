@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Звітність до FINTRAC через API: як працює надсилання через API | AML Canada</title>
+<meta content="Як працює звітність до FINTRAC через API: які звіти приймаються, реєстрація через API-портал, кінцеві точки, обмеження на надсилання, схеми та відповіді валідації." name="description"/>
+<link href="https://amlcanada.ca/uk/fintrac-api-report-submission.html" rel="canonical"/>
+<meta content="Звітність до FINTRAC через API: як працює надсилання через API | AML Canada" property="og:title"/>
+<meta content="Як працює звітність до FINTRAC через API: які звіти приймаються, реєстрація через API-портал, кінцеві точки, обмеження на надсилання, схеми та відповіді валідації." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="2026-11-28" property="article:modified_time"/>
+<meta content="https://amlcanada.ca/uk/fintrac-api-report-submission.html" property="og:url"/>
+<meta content="AML Canada" property="og:site_name"/>
+<meta content="uk" property="og:locale"/>
+<meta content="https://amlcanada.ca/og-default.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AML Canada: AML compliance for businesses FINTRAC regulates" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="#06080C" name="theme-color"/>
+<link as="font" crossorigin="" href="../fonts/geist-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../fonts/geist-mono-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" sizes="48x48"/>
+<link href="../icon-96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://amlcanada.ca/uk/fintrac-api-report-submission.html#article","headline":"Звітність до FINTRAC через API: як працює подання звітів через API","description":"Як працює звітність до FINTRAC через API: які звіти приймаються, реєстрація через API-портал, кінцеві точки, обмеження на надсилання, схеми та відповіді валідації.","url":"https://amlcanada.ca/uk/fintrac-api-report-submission.html","mainEntityOfPage":"https://amlcanada.ca/uk/fintrac-api-report-submission.html","image":"https://amlcanada.ca/og-default.png","inLanguage":"uk","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@id":"https://amlcanada.ca/#organization"},"publisher":{"@id":"https://amlcanada.ca/#organization"},"about":{"@id":"https://amlcanada.ca/uk/fintrac-reporting-software.html#service"}},{"@type":"BreadcrumbList","@id":"https://amlcanada.ca/uk/fintrac-api-report-submission.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://amlcanada.ca/uk/"},{"@type":"ListItem","position":2,"name":"Посібники","item":"https://amlcanada.ca/uk/guides.html"},{"@type":"ListItem","position":3,"name":"Звітність до FINTRAC через API","item":"https://amlcanada.ca/uk/fintrac-api-report-submission.html"}]}]}</script>
+  <!--i18n:alt-->
+  <link rel="alternate" hreflang="en-CA" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://amlcanada.ca/fr/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="de" href="https://amlcanada.ca/de/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ar" href="https://amlcanada.ca/ar/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://amlcanada.ca/zh-hans/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://amlcanada.ca/zh-hant/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="es" href="https://amlcanada.ca/es/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://amlcanada.ca/pt-br/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="it" href="https://amlcanada.ca/it/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="pl" href="https://amlcanada.ca/pl/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="ru" href="https://amlcanada.ca/ru/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="uk" href="https://amlcanada.ca/uk/fintrac-api-report-submission.html">
+  <link rel="alternate" hreflang="x-default" href="https://amlcanada.ca/fintrac-api-report-submission.html">
+  <!--/i18n:alt-->
+</head>
+<body>
+<a class="skip" href="#main">Перейти до вмісту</a>
+<svg aria-hidden="true" class="sprite" focusable="false">
+<symbol id="i-mark" viewbox="0 0 24 24"><path d="M2 8V2h6M16 2h6v6M22 16v6h-6M8 22H2v-6" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="12" cy="12" fill="var(--amber)" r="3.2"></circle></symbol>
+<symbol id="i-arrow" viewbox="0 0 16 16"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-down" viewbox="0 0 16 16"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-check" viewbox="0 0 16 16"><path d="m3 8.5 3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-gap" viewbox="0 0 16 16"><circle cx="8" cy="8" fill="none" r="5.5" stroke="currentColor" stroke-width="1.5"></circle><path d="M8 5v3.6" stroke="currentColor" stroke-width="1.5"></path><circle cx="8" cy="11" fill="currentColor" r=".9"></circle></symbol>
+<symbol id="i-plus" viewbox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 20 20"><path d="M2 7h16M2 13h16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-close" viewbox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-chev" viewbox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-chev-r" viewbox="0 0 16 16"><path d="m6 4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-out" viewbox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+</svg>
+<header class="nav" data-nav="">
+<div class="nav-pill">
+<a aria-label="Головна сторінка AML Canada" class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<nav aria-label="Основне" class="mega" data-mega="">
+<ul class="mega-bar">
+<li class="mega-item">
+<button aria-controls="mega-services" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">Послуги<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-services">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="Реєстрація у FINTRAC і Банку Канади, програми комплаєнсу, аутсорсингові комплаєнс-офіцери, перевірки та навчання." data-title="Усі послуги" href="services.html">Усі послуги<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Канадський комплаєнс-офіцер з ПВК/ФТ (MLRO): перевірки під час онбордингу, звітність до FINTRAC, політики та оцінки ризиків." data-title="Аутсорсинговий комплаєнс-офіцер" href="outsourced-compliance-officer.html">Аутсорсинговий комплаєнс-офіцер<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Реєстрація у FINTRAC для компаній грошових послуг, іноземних MSB і дилерів віртуальної валюти." data-title="Реєстрація MSB" href="msb-registration.html">Реєстрація MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Два шляхи до MSB, зареєстрованої у FINTRAC: купити готову компанію або зареєструвати власну." data-title="Купити або зареєструвати MSB" href="buy-or-register-msb-canada.html">Купити або зареєструвати MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="14 документів програми комплаєнсу за PCMLTFA, складених з урахуванням вашого бізнесу." data-title="Програми комплаєнсу" href="compliance-programs.html">Програми комплаєнсу<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Реєстрація постачальника платіжних послуг у Банку Канади за RPAA." data-title="Реєстрація за RPAA" href="rpaa-registration.html">Реєстрація за RPAA<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Рамкові документи з управління, ризиків, реагування на інциденти, захисту коштів користувачів і безперервності діяльності для PSP." data-title="Програма комплаєнсу за RPAA" href="rpaa-compliance-program.html">Програма комплаєнсу за RPAA<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Канадська компанія, вже зареєстрована у FINTRAC як компанія грошових послуг." data-title="MSB на продаж" href="msb-for-sale.html">MSB на продаж<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Канадська компанія, федеральна або в Онтаріо, зазвичай зареєстрована протягом кількох годин — до 24 годин." data-title="Реєстрація компанії" href="incorporation-canada.html">Реєстрація компанії<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Нотаріальне засвідчення та апостиль канадських корпоративних документів для використання за кордоном через ліцензованого нотаріуса-партнера в Онтаріо." data-title="Апостиль і нотаріальне засвідчення" href="apostille-notarization-canada.html">Апостиль і нотаріальне засвідчення<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Платформа, яка перевіряє, затверджує та подає STR, LCTR, EFTR і LVCTR через API FINTRAC (FINTRAC API report submission)." data-title="ПЗ для звітності до FINTRAC" href="fintrac-reporting-software.html">ПЗ для звітності до FINTRAC<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Канадська ділова адреса для іноземних MSB і компаній, що виходять на ринок Канади." data-title="Канадська адреса" href="canadian-address.html">Канадська адреса<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Дворічна перевірка, якої вимагає FINTRAC, і підготовка до перевірки FINTRAC." data-title="Перевірки ефективності" href="effectiveness-reviews.html">Перевірки ефективності<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Навчання з ПВК/ФТ (AML) для фронт-офісу, команд комплаєнсу та керівництва." data-title="Навчання" href="training.html">Навчання<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">Усі послуги</p>
+<p class="mega-desc" data-mega-desc="">Реєстрація у FINTRAC і Банку Канади, програми комплаєнсу, аутсорсингові комплаєнс-офіцери, перевірки та навчання.</p>
+<a class="mega-more" data-mega-more="" href="services.html" tabindex="-1">Докладніше<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li class="mega-item">
+<button aria-controls="mega-who" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">Кому ми допомагаємо<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-who">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="Пункти обміну валют, компанії грошових переказів та інші, кому потрібно зареєструватися у FINTRAC, дотримуватися вимог і вчасно подавати звіти." data-title="Компанії грошових послуг" href="who-we-help.html#msb">Компанії грошових послуг<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Криптобіржі та дилери віртуальної валюти, які реєструються у FINTRAC як компанії грошових послуг і звітують про великі операції з віртуальною валютою." data-title="Дилери віртуальної валюти" href="who-we-help.html#vc">Дилери віртуальної валюти<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Платіжні процесори, гаманці та інші PSP, які реєструються в Банку Канади за RPAA, а часто й у FINTRAC." data-title="Постачальники платіжних послуг" href="who-we-help.html#psp">Постачальники платіжних послуг<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Компанії за межами Канади, які обслуговують клієнтів у Канаді та потребують канадської компанії, реєстрації, канадської адреси, комплаєнс-офіцера або зареєстрованої компанії для придбання." data-title="Іноземні компанії, що виходять на ринок Канади" href="who-we-help.html#foreign">Іноземні компанії, що виходять на ринок Канади<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Стартапи та компанії, що зростають, яким потрібно розуміти свої зобов’язання та виконувати їх у міру масштабування." data-title="Платіжні та фінтех-компанії" href="who-we-help.html#fintech">Платіжні та фінтех-компанії<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="Комплаєнс-офіцери звітних суб’єктів, яким потрібна додаткова пара рук, перевірка або навчання для їхніх команд." data-title="Комплаєнс-офіцери" href="who-we-help.html#officers">Комплаєнс-офіцери<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">Компанії грошових послуг</p>
+<p class="mega-desc" data-mega-desc="">Пункти обміну валют, компанії грошових переказів та інші, кому потрібно зареєструватися у FINTRAC, дотримуватися вимог і вчасно подавати звіти.</p>
+<a class="mega-more" data-mega-more="" href="who-we-help.html#msb" tabindex="-1">Докладніше<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li><a class="mega-plain" href="how-we-work.html">Як ми працюємо</a></li>
+<li><a class="mega-plain" href="pricing.html">Ціни</a></li>
+<li><a class="mega-plain" href="guides.html">Посібники</a></li>
+<li><a class="mega-plain" href="about.html">Про нас</a></li>
+</ul>
+</nav>
+<div class="nav-end">
+        <!--i18n:switch--><details class="lang-switch" data-lang-switch><summary aria-label="Мова: Українська"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 8h12.4M8 1.8c2 2 2 10.4 0 12.4M8 1.8c-2 2-2 10.4 0 12.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>UK</span></summary><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk" aria-current="true">Українська</a></li></ul></details><!--/i18n:switch-->
+<a class="nbtn nbtn-amber" data-track="nav-book" href="contact.html"><span>Записатися на</span><span>консультацію</span></a>
+<a class="nbtn nbtn-white" data-track="nav-gap-check" href="./#checker"><span>Аналіз</span><span>прогалин</span></a>
+<a class="nbtn nbtn-grey" href="mailto:info@amlcanada.ca"><span>Зв’язатися</span><span>з нами</span></a>
+<button aria-controls="menu" aria-expanded="false" class="nav-menu" data-menu-open="" type="button">
+<svg aria-hidden="true"><use href="#i-menu"></use></svg>
+<span class="sr">Меню</span>
+</button>
+</div>
+</div>
+</header>
+<div aria-label="Меню" aria-modal="true" class="menu" data-menu="" hidden="" id="menu" role="dialog">
+<div class="menu-top">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<button class="nav-menu" data-menu-close="" type="button">
+<svg aria-hidden="true"><use href="#i-close"></use></svg>
+<span class="sr">Закрити меню</span>
+</button>
+</div>
+<nav aria-label="Меню" class="menu-links">
+<a data-menu-link="" href="./">Головна</a>
+<a data-menu-link="" href="services.html">Послуги</a>
+<a data-menu-link="" href="who-we-help.html">Кому ми допомагаємо</a>
+<a data-menu-link="" href="how-we-work.html">Як ми працюємо</a>
+<a data-menu-link="" href="pricing.html">Ціни</a>
+<a data-menu-link="" href="guides.html">Посібники</a>
+<a data-menu-link="" href="about.html">Про нас</a>
+<a data-menu-link="" href="contact.html">Записатися на консультацію</a>
+</nav>
+<div class="menu-sub">
+<a data-menu-link="" href="outsourced-compliance-officer.html">Аутсорсинговий комплаєнс-офіцер</a><a data-menu-link="" href="msb-registration.html">Реєстрація MSB</a><a data-menu-link="" href="buy-or-register-msb-canada.html">Купити або зареєструвати MSB</a><a data-menu-link="" href="compliance-programs.html">Програми комплаєнсу</a><a data-menu-link="" href="rpaa-registration.html">Реєстрація за RPAA</a><a data-menu-link="" href="rpaa-compliance-program.html">Програма комплаєнсу за RPAA</a><a data-menu-link="" href="msb-for-sale.html">MSB на продаж</a><a data-menu-link="" href="incorporation-canada.html">Реєстрація компанії</a><a data-menu-link="" href="apostille-notarization-canada.html">Апостиль і нотаріальне засвідчення</a><a data-menu-link="" href="fintrac-reporting-software.html">ПЗ для звітності до FINTRAC</a><a data-menu-link="" href="canadian-address.html">Канадська адреса</a><a data-menu-link="" href="effectiveness-reviews.html">Перевірки ефективності</a><a data-menu-link="" href="training.html">Навчання</a>
+</div>
+<!--i18n:switch--><nav class="lang-menu" aria-label="Мова"><ul><li><a href="/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/fintrac-api-report-submission.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/fintrac-api-report-submission.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/fintrac-api-report-submission.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/fintrac-api-report-submission.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/fintrac-api-report-submission.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/fintrac-api-report-submission.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/fintrac-api-report-submission.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/fintrac-api-report-submission.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/fintrac-api-report-submission.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/fintrac-api-report-submission.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/fintrac-api-report-submission.html" hreflang="uk" lang="uk" aria-current="true">Українська</a></li></ul></nav><!--/i18n:switch-->
+    <p class="menu-note"><a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a></p>
+</div>
+<main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-theme="dark">
+<canvas aria-hidden="true" class="page-canvas" data-label="Посібник · Звітність" data-page-canvas=""></canvas>
+<div aria-hidden="true" class="page-boxes" data-page-boxes=""></div>
+<div aria-hidden="true" class="page-shade"></div>
+<div class="wrap page-hero-inner">
+<nav aria-label="Навігаційний ланцюжок" class="crumbs"><a href="./">Головна</a><span aria-hidden="true">/</span><a href="guides.html">Посібники</a><span aria-hidden="true">/</span><span aria-current="page">Звітність до FINTRAC через API</span></nav>
+<h1 id="page-title">Звітність до FINTRAC через API: як працює подання звітів через API</h1>
+<p class="guide-meta">Посібник · Опубліковано 28 листопада 2026 р. · 4 хв читання · AML Canada</p>
+<p class="page-lede">Звітність до FINTRAC через API — це захищене з’єднання «система — система», яке передає дані звітів безпосередньо до FINTRAC. Воно приймає повідомлення про підозрілі операції, звіти про великі операції з готівкою, про великі операції з віртуальною валютою, про електронні перекази коштів і про виплати казино, і FINTRAC орієнтує його на компанії з більшими обсягами звітності.</p>
+</div>
+</section>
+<section aria-labelledby="tk-title" class="takeaways" data-theme="light" id="start">
+<div class="wrap">
+<div class="tk-card">
+<h2 class="fee-label" id="tk-title">Основні тези</h2>
+<ul class="tk-list">
+<li>API FINTRAC приймає STR, LCTR, LVCTR, EFTR і звіти про виплати казино.</li>
+<li>Потрібен щонайменше один застосунок із секретом, налаштовані через API-портал FINTRAC.</li>
+<li>Один звіт вміщує до 500 операцій; пакетний файл — до 5 000 звітів у межах 300 МБ.</li>
+<li>Відповідь FINTRAC показує, чи кожен звіт прийнято, прийнято з попередженнями або відхилено.</li>
+</ul>
+</div>
+</div>
+</section>
+<section aria-label="Посібник" class="guide" data-theme="light">
+<div class="wrap legal-grid">
+<nav aria-label="На цій сторінці" class="legal-toc">
+<p class="legal-toc-h">На цій сторінці</p>
+<ol>
+<li><a href="#what-it-is">Що таке подання звітів до FINTRAC через API?</a></li>
+<li><a href="#which-reports">Які звіти можна надсилати через API?</a></li>
+<li><a href="#enrolment">Як зареєструватися для звітності до FINTRAC через API?</a></li>
+<li><a href="#endpoints">Як працюють кінцеві точки API?</a></li>
+<li><a href="#limits">Які обмеження на надсилання через API?</a></li>
+<li><a href="#schemas">Яку технічну документацію публікує FINTRAC?</a></li>
+<li><a href="#acknowledgements">Що FINTRAC повертає після надсилання?</a></li>
+<li><a href="#build-or-use">Власне підключення чи ПЗ для звітності</a></li>
+</ol>
+</nav>
+<article class="legal-body guide-body">
+<section class="legal-sec guide-sec" id="what-it-is">
+<h2>Що таке подання звітів до FINTRAC через API?</h2>
+<p>Подання звітів до FINTRAC через API — один із двох варіантів електронної звітності FINTRAC. Воно забезпечує «захищену передачу інформації звітів між системами», згідно зі <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">сторінкою FINTRAC про подання звітів через API</a>. Інший варіант, FINTRAC Web Reporting System, надсилає звіти по одному і розрахований на менші обсяги.</p>
+<p>Компанії з підключенням до Інтернету повинні подавати повідомлення про підозрілі операції, звіти про великі операції з готівкою, про великі операції з віртуальною валютою, про електронні перекази коштів і про виплати казино в електронному вигляді, як зазначено на <a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">сторінці FINTRAC про способи звітування</a>. Компанія без технічної можливості звітувати електронно повинна використовувати <a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">паперові форми FINTRAC</a>.</p>
+</section>
+<section class="legal-sec guide-sec" id="which-reports">
+<h2>Які звіти можна надсилати через API?</h2>
+<p>Станом на 28 листопада 2026 р. API FINTRAC приймає п’ять типів звітів. Звіти про майно осіб чи організацій, внесених до переліку, не можна подавати через API, їх надсилають на паперовій формі.</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Звіт</th><th scope="col">Через API?</th><th scope="col">Перехідний період на API для великих відправників</th><th scope="col">Останнє оновлення правил валідації API</th></tr></thead>
+<tbody>
+<tr><th scope="row">Повідомлення про підозрілу операцію</th><td>Так</td><td>Завершився 3 липня 2024 р.</td><td>14 лютого 2025 р.</td></tr>
+<tr><th scope="row">Звіт про великі операції з готівкою</th><td>Так</td><td>Завершився 6 листопада 2023 р.</td><td>12 липня 2025 р.</td></tr>
+<tr><th scope="row">Звіт про великі операції з віртуальною валютою</th><td>Так</td><td>Завершився 6 листопада 2023 р.</td><td>12 липня 2025 р.</td></tr>
+<tr><th scope="row">Звіт про електронний переказ коштів</th><td>Так</td><td>Завершився 22 серпня 2024 р.</td><td>12 липня 2025 р.</td></tr>
+<tr><th scope="row">Звіт про виплати казино</th><td>Так</td><td>Завершився 22 серпня 2024 р.</td><td>23 червня 2026 р.</td></tr>
+<tr><th scope="row">Звіт про майно особи чи організації, внесеної до переліку</th><td>Ні, лише паперова форма</td><td>Не застосовується</td><td>Не застосовується</td></tr>
+</tbody>
+</table></div>
+<p>Перехідні періоди стосувалися компаній, які надсилали великі обсяги через системи, що їх FINTRAC виводить з експлуатації. Наш <a href="fintrac-reporting-requirements.html">посібник щодо вимог до звітності до FINTRAC</a> зазначає строки подання кожного звіту.</p>
+</section>
+<section class="legal-sec guide-sec" id="enrolment">
+<h2>Як зареєструватися для звітності до FINTRAC через API?</h2>
+<p>Для надсилання через API потрібен застосунок, і FINTRAC зазначає, що потрібен щонайменше один застосунок із секретом. Ваш технічний адміністратор входить на <a href="https://www140.fintrac-canafe.canada.ca/home" rel="noopener">API-портал FINTRAC</a>, щоб отримати інструкції щодо реєстрації та дізнатися, як створити застосунок і секретні ключі (secret keys), які автентифікують ваші надсилання.</p>
+<p>Компанія, яка подає великі обсяги звітів і ще не має доступу до API, звертається до FINTRAC за адресою F2R@fintrac-canafe.gc.ca. Та сама адреса опрацьовує запитання технічної підтримки щодо подання звітів через API.</p>
+</section>
+<section class="legal-sec guide-sec" id="endpoints">
+<h2>Як працюють кінцеві точки API?</h2>
+<p>У FINTRAC дві групи кінцевих точок API: одна для окремого звіту і одна для пакетного надсилання багатьох звітів одночасно. Обидві групи підтримують три дії: створити надсилання звіту, змінити його та видалити. FINTRAC публікує визначення кінцевих точок на своїй <a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">сторінці Swagger</a>.</p>
+<p>FINTRAC також публікує окрему схему видалення для видалення надісланого звіту.</p>
+</section>
+<section class="legal-sec guide-sec" id="limits">
+<h2>Які обмеження на надсилання через API?</h2>
+<p>Одиночна кінцева точка приймає до 500 операцій в одному звіті за максимального розміру файлу 25 МБ. Пакетний файл обмежено 300 МБ, і він може містити до 5 000 звітів і до 5 000 операцій на звіт залежно від обсягу даних у звітах. У разі перевищення цих меж, як зазначає FINTRAC, потрібно створити новий звіт для додаткових операцій.</p>
+<ul>
+<li>Щоб пов’язати операції, розділені між звітами, додайте до номера звіту суфікс, наприклад -01 або -02, і продовжуйте нумерацію операцій від одного звіту до іншого.</li>
+<li>Одна операція може містити до 50 початкових дій і 50 завершальних дій, якщо вони відбулися в ту саму дату і час.</li>
+<li>Дії з іншою датою і часом потребують нової операції в тому самому звіті, навіть якщо ви не досягли 50.</li>
+</ul>
+</section>
+<section class="legal-sec guide-sec" id="schemas">
+<h2>Яку технічну документацію публікує FINTRAC?</h2>
+<p>FINTRAC публікує JSON-схему і набір правил валідації для кожного типу звіту, а також спільні схеми для пакетного надсилання, повідомлень валідації та видалення. Він також публікує JSON-приклади для деяких звітів, наприклад чотири сценарії EFTR, що охоплюють ініціювання та остаточне отримання, і зразки форм EFTR у PDF.</p>
+<p>Кожне правило вказує поле, тип правила і дію. Наприклад, у <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">правилах валідації API для LCTR</a> FINTRAC відсутність сектору діяльності — це правило наявності з дією «Reject» і повідомленням «Field is mandatory. (329)». Інші правила мають дію «Warning». Документи мають власні дати оновлення, перелічені на сторінці FINTRAC про подання звітів через API.</p>
+</section>
+<section class="legal-sec guide-sec" id="acknowledgements">
+<h2>Що FINTRAC повертає після надсилання?</h2>
+<p>FINTRAC повертає відповідь, що підтверджує кожен звіт за вашим номером звіту. У <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">зразку повідомлення валідації</a> FINTRAC пакетна відповідь містить загальний статус, час обробки та кількість звітів, прийнятих без попереджень, прийнятих із попередженнями і відхилених.</p>
+<p>Повідомлення щодо бізнес-правил містять шлях до поля, номер правила, тип («reject» або «warning») і код помилки з текстом англійською та французькою; помилки схеми натомість містять шлях у схемі та повідомлення. У відповіді звіти, прийняті з попередженнями, враховуються окремо від відхилених.</p>
+</section>
+<section class="legal-sec guide-sec" id="build-or-use">
+<h2>Власне підключення чи ПЗ для звітності</h2>
+<p>Компанія може побудувати власне підключення на основі схем і правил FINTRAC або використовувати ПЗ, яке це робить. У будь-якому разі компанія залишається відповідальною за те, про що повідомляє.</p>
+<p>Наше <a href="fintrac-reporting-software.html">ПЗ для звітності до FINTRAC</a> готує STR, LCTR, EFTR, LVCTR і CDR, виконує валідацію до затвердження і надсилає через API FINTRAC, якщо ви зареєстровані, фіксуючи підтвердження, попередження та відхилення FINTRAC. Ми також допомагаємо з реєстрацією в API. Валідація не гарантує, що FINTRAC прийме звіт. Про самі звіти див. наші посібники щодо <a href="fintrac-eft-reporting.html">подання EFTR</a> і <a href="large-cash-transaction-report-canada.html">звітів про великі операції з готівкою</a>.</p>
+</section>
+<p class="sources">Джерела: <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, FINTRAC API report submission</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng" rel="noopener">FINTRAC, Methods to report to FINTRAC</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng" rel="noopener">FINTRAC, LCTR API validation rules</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json" rel="noopener">FINTRAC, Validation message sample (JSON)</a>; <a href="https://www148.fintrac-canafe.canada.ca/swagger" rel="noopener">Кінцеві точки API FINTRAC (Swagger)</a>; <a href="https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng" rel="noopener">FINTRAC, Paper reporting forms</a>. Перевірено 28 листопада 2026 р. Загальна інформація, не юридична консультація.</p>
+</article>
+</div>
+</section>
+<section aria-label="Пов’язана послуга" class="gcta" data-theme="light">
+<div class="wrap">
+<a class="gcta-card" data-theme="dark" data-track="guide-service" href="fintrac-reporting-software.html">
+<span class="fee-label">Потрібна допомога з цим?</span>
+<span class="gcta-name">ПЗ для звітності до FINTRAC</span>
+<span class="gcta-desc">Платформа, яка перевіряє, затверджує та подає STR, LCTR, EFTR і LVCTR через API FINTRAC (FINTRAC API report submission).</span>
+<span class="gcta-price">Ціна за запитом</span>
+<span aria-hidden="true" class="gcta-go"><svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="faq faq-inner" data-theme="light">
+<div class="wrap faq-grid">
+<div class="faq-head">
+<h2 id="faq-title">Звітність до FINTRAC через API: поширені запитання</h2>
+<p>Досі маєте сумніви? <a href="contact.html">Запишіться на консультацію</a> або напишіть на <a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>.</p>
+</div>
+<div class="faq-panel">
+<details><summary>Чи обов’язкова звітність до FINTRAC через API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC вимагає електронної звітності від компаній із підключенням до Інтернету. На його сторінці про API зазначено, що компанії, які надсилали великі обсяги через виведені з експлуатації системи, мали завершити перехід на API до дат перехідного періоду. FINTRAC орієнтує свою Web Reporting System на менші обсяги.</p></details>
+<details><summary>Чи можна подати звіт про майно особи чи організації, внесених до переліку, через API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Ні. FINTRAC зазначає, що звіти про майно осіб чи організацій, внесених до переліку, подаються на паперовій формі.</p></details>
+<details><summary>Скільки операцій може містити один звіт через API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>До 500 операцій в одному звіті через одиночну кінцеву точку, максимум 25 МБ. Пакетні файли можуть містити до 5 000 звітів і 5 000 операцій на звіт у межах 300 МБ.</p></details>
+<details><summary>Чи можна змінити або видалити звіт, надісланий через API?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Так. І одиночна, і пакетна групи кінцевих точок підтримують створення, зміну та видалення надсилання звіту.</p></details>
+<details><summary>До кого звертатися щодо доступу до API FINTRAC?<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>FINTRAC просить компанії писати на F2R@fintrac-canafe.gc.ca щодо доступу до API і технічної підтримки під час подання звітів через API.</p></details>
+</div>
+</div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чи обов’язкова звітність до FINTRAC через API?","acceptedAnswer":{"@type":"Answer","text":"FINTRAC вимагає електронної звітності від компаній із підключенням до Інтернету. На його сторінці про API зазначено, що компанії, які надсилали великі обсяги через виведені з експлуатації системи, мали завершити перехід на API до дат перехідного періоду. FINTRAC орієнтує свою Web Reporting System на менші обсяги."}},{"@type":"Question","name":"Чи можна подати звіт про майно особи чи організації, внесених до переліку, через API?","acceptedAnswer":{"@type":"Answer","text":"Ні. FINTRAC зазначає, що звіти про майно осіб чи організацій, внесених до переліку, подаються на паперовій формі."}},{"@type":"Question","name":"Скільки операцій може містити один звіт через API?","acceptedAnswer":{"@type":"Answer","text":"До 500 операцій в одному звіті через одиночну кінцеву точку, максимум 25 МБ. Пакетні файли можуть містити до 5 000 звітів і 5 000 операцій на звіт у межах 300 МБ."}},{"@type":"Question","name":"Чи можна змінити або видалити звіт, надісланий через API?","acceptedAnswer":{"@type":"Answer","text":"Так. І одиночна, і пакетна групи кінцевих точок підтримують створення, зміну та видалення надсилання звіту."}},{"@type":"Question","name":"До кого звертатися щодо доступу до API FINTRAC?","acceptedAnswer":{"@type":"Answer","text":"FINTRAC просить компанії писати на F2R@fintrac-canafe.gc.ca щодо доступу до API і технічної підтримки під час подання звітів через API."}}]}</script>
+<section aria-labelledby="gm-title" class="guides-more" data-theme="light">
+<div class="wrap">
+<h2 id="gm-title">Інші посібники</h2>
+<div class="gcard-grid">
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Великі операції з готівкою</span>
+<h3>Звіт про великі операції з готівкою в Канаді: як подати LCTR</h3>
+<p>Звіт про великі операції з готівкою в Канаді подається до FINTRAC, коли ви отримуєте 10 000 CAD або більше готівкою за одну операцію або за кілька операцій, пов’язаних правилом 24 годин. Його потрібно подати протягом 15 календарних днів після дня отримання готівки та зберігати копію щонайменше 5 років.</p>
+<span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-eft-reporting.html">
+<span class="gcard-tag">Звітність про електронні перекази</span>
+<h3>Звітність про електронні перекази до FINTRAC: хто подає EFTR і коли</h3>
+<p>Звітність про електронні перекази до FINTRAC застосовується, коли фінансова організація, компанія грошових послуг, іноземна компанія грошових послуг або казино ініціює чи остаточно отримує міжнародний електронний переказ коштів на 10 000 CAD або більше. Звіт про електронний переказ коштів (EFTR) подається протягом 5 робочих днів. Про перекази в межах Канади не повідомляють.</p>
+<span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
+<span class="gcard-tag">Звітність</span>
+<h3>Як подати повідомлення про підозрілу операцію до FINTRAC</h3>
+<p>Щоб подати повідомлення про підозрілу операцію до FINTRAC, ви завершуєте оцінювання, підтверджуєте наявність обґрунтованих підстав для підозри, а потім подаєте повідомлення в найкоротший практично можливий строк через FINTRAC Web Reporting System, через API FINTRAC або, якщо ви не можете звітувати електронно, на папері. Форма має шість розділів, і два з них — ваш власний письмовий опис.</p>
+<span class="link-ink">Читати посібник <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="close-title" class="close" data-theme="dark">
+<canvas aria-hidden="true" class="close-canvas" data-close-canvas=""></canvas>
+<div class="wrap close-inner">
+<h2 id="close-title">Розкажіть, з чим вам потрібна допомога.</h2>
+<a class="btn btn-amber" data-track="close-book" href="contact.html?need=reporting">Записатися на консультацію <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
+</section>
+<p class="i18n-note wrap">Цю сторінку перекладено з англійської. У разі розбіжностей переважну силу має англійська версія. <a href="https://amlcanada.ca/fintrac-api-report-submission.html" hreflang="en-CA" lang="en-CA">Читати англійською</a></p></main>
+<footer class="footer" data-theme="dark">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<p>Послуги з ПВК/ФТ (AML) і регуляторного комплаєнсу в Канаді. Приватна консалтингова компанія, не пов’язана з FINTRAC чи Банком Канади.</p>
+</div>
+<nav aria-label="Послуги" class="footer-col">
+<p class="footer-h">Послуги</p>
+<a href="outsourced-compliance-officer.html">Аутсорсинговий комплаєнс-офіцер</a>
+<a href="msb-registration.html">Реєстрація MSB</a>
+<a href="buy-or-register-msb-canada.html">Купити або зареєструвати MSB</a>
+<a href="compliance-programs.html">Програми комплаєнсу</a>
+<a href="rpaa-registration.html">Реєстрація за RPAA</a>
+<a href="rpaa-compliance-program.html">Програма комплаєнсу за RPAA</a>
+<a href="msb-for-sale.html">MSB на продаж</a>
+<a href="incorporation-canada.html">Реєстрація компанії</a>
+<a href="apostille-notarization-canada.html">Апостиль і нотаріальне засвідчення</a>
+<a href="fintrac-reporting-software.html">ПЗ для звітності до FINTRAC</a>
+<a href="canadian-address.html">Канадська адреса</a>
+<a href="effectiveness-reviews.html">Перевірки ефективності</a>
+<a href="training.html">Навчання</a>
+</nav>
+<nav aria-label="Компанія" class="footer-col">
+<p class="footer-h">Компанія</p>
+<a href="who-we-help.html">Кому ми допомагаємо</a>
+<a href="how-we-work.html">Як ми працюємо</a>
+<a href="pricing.html">Ціни</a>
+<a href="guides.html">Посібники</a>
+<a href="about.html">Про нас</a>
+<a href="../careers.html">Вакансії</a>
+<a href="contact.html">Записатися на консультацію</a>
+</nav>
+<div class="footer-col">
+<p class="footer-h">Зв’язок з нами</p>
+<a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>
+<a href="tel:+18078060444">+1 807-806-0444</a>
+<a href="https://wa.me/18078060444" rel="noopener">WhatsApp</a>
+<a href="https://t.me/sabbasi_1" rel="noopener">Telegram</a>
+<a href="https://www.linkedin.com/company/amlcanada/" rel="noopener">LinkedIn</a>
+<address>Suite 211, 320 Matheson Blvd West<br/>Mississauga, ON L5R 3R1</address>
+</div>
+</div>
+<div class="wrap footer-base">
+<p>© <span data-year="">2026</span> ComplyFactor Limited. AML Canada управляє <a href="https://complyfactor.com" rel="noopener">ComplyFactor Limited</a>.</p>
+<p class="footer-legal"><a href="../privacy.html">Конфіденційність</a><a href="../terms.html">Умови</a><button class="footer-cookie" data-consent-open="" hidden="" type="button">Налаштування файлів cookie</button></p>
+</div>
+<div class="wrap footer-note"><p>Інформація на цьому сайті має загальний характер і не є юридичною консультацією.</p></div>
+</footer>
+<div aria-label="Налаштування файлів cookie" class="consent" data-consent="" hidden="" role="region">
+<p>Ми хотіли б використовувати файли cookie Google Analytics і Microsoft Clarity, щоб розуміти, як використовується цей сайт. Вони завантажуються лише за вашої згоди. <a href="../privacy.html#cookies">Як ми використовуємо дані</a></p>
+<div class="consent-actions">
+<button class="nbtn nbtn-grey" data-consent-no="" type="button"><span>Відхилити</span></button>
+<button class="nbtn nbtn-amber" data-consent-yes="" type="button"><span>Прийняти</span></button>
+</div>
+</div>
+<script defer="" src="../site-config.js"></script>
+<script defer="" src="../analytics.js"></script>
+<script>window.I18N={"Client · ID verified": "Клієнт · особу верифіковано", "4 cash deposits · 24h · $9,600 avg": "4 внески готівкою · 24 год · у середньому 9 600 CAD", "Intl EFT · $14,500 · Reportable": "Міжн. EFT · 14 500 CAD · Підлягає звітуванню", "Name screen · Clear": "Перевірка імені · Збігів немає", "FINTRAC registration": "Реєстрація у FINTRAC", "MSB registration": "Реєстрація MSB", "A representative for service in Canada": "Представник для отримання документів у Канаді", "A named compliance officer": "Призначений комплаєнс-офіцер", "Compliance programs": "Програми комплаєнсу", "Written policies and procedures": "Письмові політики та процедури", "A documented risk assessment": "Задокументована оцінка ризиків", "An ongoing training program": "Постійна програма навчання", "Training": "Навчання", "An effectiveness review in the last two years": "Перевірка ефективності за останні два роки", "Effectiveness reviews": "Перевірки ефективності", "FINTRAC registration, in progress": "Реєстрація у FINTRAC, у процесі", "In place": "Налагоджено", "of {total}": "з {total}", "{have} of {total} in place.": "{have} з {total} налагоджено.", "Gaps: {list}.": "Прогалини: {list}.", "No gaps flagged. We'd like a second opinion.": "Прогалин не виявлено. Хочемо отримати другу думку.", "and": "і", "That email address doesn't look complete. Please check it.": "Ця адреса електронної пошти виглядає неповною. Будь ласка, перевірте її.", "Please add your {list}.": "Будь ласка, додайте: {list}.", "Sending…": "Надсилання…", "Thank you. We'll be in touch to find a time.": "Дякуємо. Ми зв’яжемося з вами, щоб узгодити час.", "Online requests aren't switched on yet. Please email info@amlcanada.ca and we'll find a time.": "Онлайн-запити ще не ввімкнено. Будь ласка, напишіть на info@amlcanada.ca, і ми узгодимо час.", "That didn't go through. Please check your connection and try again.": "Не вдалося надіслати. Будь ласка, перевірте з’єднання та спробуйте ще раз.", "Showing {n} of {total}": "Показано {n} з {total}"}</script><script defer="" src="../main.js"></script>
+</body>
+</html>

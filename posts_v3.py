@@ -23,6 +23,161 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-11-28 FINTRAC FATF advisory (October 2026 plenary)
+# Update post. Facts checked 28 November 2026 against FINTRAC's advisory of 27 November 2026, the FATF statements of
+# 30 October 2026 and 19 June 2026, FINTRAC's directive, sanctions evasion and LPEPR guidance, and Justice Laws.
+FG_ADV = "https://fintrac-canafe.canada.ca/notices-avis/avs/2026-11-27-eng"
+FG_CFA = "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html"
+FG_IM = "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
+FG_IM_JUN = "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-june-2026.html"
+FG_DPRK = "https://fintrac-canafe.canada.ca/obligations/dir-dprk-eng"
+FG_IRI = "https://fintrac-canafe.canada.ca/obligations/dir-iri-eng"
+FG_RUS = "https://fintrac-canafe.canada.ca/obligations/dir-rus-eng"
+FG_SANC = F_SANCTIONS
+FG_LPEP = F_LPEP
+FG_ACT = L_PCMLTFA
+FG_REGS = L_PCMLTFR
+FG_SEMA_DPRK = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2011-167/FullText.html"
+FG_SEMA_IRAN = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-165/FullText.html"
+FG_SEMA_RUS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2014-58/FullText.html"
+FG_SEMA_MYA = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/FullText.html"
+
+POSTS["fatf-grey-list-october-2026-fintrac-advisory-msb.html"] = dict(
+    checked="28 November 2026",
+    title="FATF Grey List October 2026: FINTRAC Advisory | AML Canada",
+    desc="FINTRAC's FATF advisory of 27 November 2026: the grey list of 18, the four countries removed, and what the DPRK, Iran and Russia directives require of MSBs.",
+    crumb="FINTRAC FATF advisory, November 2026",
+    h1="FATF grey list October 2026: FINTRAC's advisory and the directives MSBs must follow",
+    lede="FINTRAC's FATF advisory of 27 November 2026 follows the 30 October 2026 FATF plenary, which cut the FATF grey list to 18 jurisdictions by removing Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco, and added none. For money services businesses (MSBs), the most specific obligations come from the Minister of Finance's directives on the DPRK, Iran and Russia, which make every transaction to or from those countries high risk at any amount. This post compares the three directives and lists the checks to run now.",
+    label="Update · Regulation",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html", "training.html"],
+    kind="update",
+    date="2026-11-28",
+    takeaways=["As of 28 November 2026, the FATF grey list has 18 jurisdictions. Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco were removed on 30 October 2026, and none was added.",
+               "The DPRK and Iran remain subject to FATF countermeasures, and Myanmar to enhanced due diligence.",
+               "The DPRK, Iran and Russia directives require high-risk treatment, identity verification, due diligence and records at any amount. Only the Iran directive adds reporting to FINTRAC for every such transaction.",
+               "The FATF does not call for enhanced due diligence on grey-list jurisdictions. PCMLTFR s. 156(1)(c)(iii) still requires your risk assessment to consider the geographic location of your activities."],
+    sections=[
+        ("advisory", "What did FINTRAC's FATF advisory of 27 November 2026 say?", f"""          <p>FINTRAC's <a href="{FG_ADV}" rel="noopener">advisory on financial transactions related to countries identified by the FATF</a> follows the FATF plenary of 30 October 2026. FINTRAC issues one after every FATF plenary. It points reporting entities to the FATF's two statements of that date: the <a href="{FG_CFA}" rel="noopener">high-risk jurisdictions subject to a call for action</a>, often called the black list, and the <a href="{FG_IM}" rel="noopener">jurisdictions under increased monitoring</a>, often called the grey list.</p>
+          <p>The advisory contains three kinds of text, and they carry different weight:</p>
+          <ul>
+            <li>Ministerial directives on the DPRK, Iran and Russia, issued by the Minister of Finance under s. 11.42 of the <a href="{FG_ACT}" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Act</a>. They bind you, and FINTRAC says it assesses compliance with them.</li>
+            <li>Reminders of duties already in law, such as suspicious transaction reports (STRs) and Listed Person or Entity Property Reports (LPEPRs).</li>
+            <li>Encouragements, such as enhanced customer due diligence for Myanmar. These are guidance.</li>
+          </ul>"""),
+        ("black-list", "Which countries are on the FATF black list?", f"""          <p>As of 28 November 2026, three jurisdictions are on the FATF list of high-risk jurisdictions subject to a call for action: the Democratic People's Republic of Korea (DPRK), Iran and Myanmar. The FATF calls for countermeasures on the DPRK and Iran and for enhanced due diligence on Myanmar. FINTRAC's advisory says the FATF maintained its position on Iran and Myanmar and reiterated its concerns about the DPRK.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Jurisdiction</th><th scope="col">FATF call (30 October 2026)</th><th scope="col">What applies in Canada</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">DPRK</th><td>Countermeasures: terminate correspondent relationships with DPRK banks, close their subsidiaries or branches, and limit business relationships and financial transactions with DPRK persons.</td><td>Ministerial directive, first in force 9 December 2017; current directive in force since 22 March 2025</td></tr>
+              <tr><th scope="row">Iran</th><td>Countermeasures, including limiting business relationships or financial transactions with Iran on a risk basis, virtual asset transactions included, and prohibiting new correspondent relationships.</td><td>Ministerial directive, first in force 25 July 2020 and amended 15 February 2024; current directive in force since 15 November 2025</td></tr>
+              <tr><th scope="row">Myanmar</th><td>Enhanced due diligence proportionate to the risk, including more monitoring of the business relationship. The FATF will consider countermeasures if no further progress is made by February 2027.</td><td>No directive. The advisory sets STR, risk assessment and due diligence expectations.</td></tr>
+            </tbody>
+          </table></div>
+          <p>Russia is on neither FATF list, and its FATF membership has been suspended since 24 February 2023. <a href="{FG_RUS}" rel="noopener">FINTRAC's Russia guidance</a> says the Russia directive, first issued on 24 February 2024 and reissued in force since 22 March 2025, rests on findings that Russia's measures are ineffective and insufficient, and on the risk that Russia may be facilitating sanctions evasion.</p>"""),
+        ("grey-list", "Which countries are on the FATF grey list after October 2026?", f"""          <p>As of 28 November 2026, the FATF grey list has 18 jurisdictions. The <a href="{FG_IM}" rel="noopener">30 October 2026 statement</a> removed Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco and named no new jurisdiction. Its list is the <a href="{FG_IM_JUN}" rel="noopener">19 June 2026 list</a> without those four. The dates below are when each jurisdiction made its high-level political commitment to work with the FATF.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Jurisdiction</th><th scope="col">High-level political commitment</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Angola</th><td>October 2024</td></tr>
+              <tr><th scope="row">Bolivia</th><td>June 2025</td></tr>
+              <tr><th scope="row">Bosnia and Herzegovina</th><td>June 2026</td></tr>
+              <tr><th scope="row">Cameroon</th><td>June 2023</td></tr>
+              <tr><th scope="row">Haiti</th><td>June 2021</td></tr>
+              <tr><th scope="row">Iraq</th><td>June 2026</td></tr>
+              <tr><th scope="row">Kenya</th><td>February 2024</td></tr>
+              <tr><th scope="row">Kuwait</th><td>February 2026</td></tr>
+              <tr><th scope="row">Lao PDR</th><td>February 2025</td></tr>
+              <tr><th scope="row">Lebanon</th><td>October 2024</td></tr>
+              <tr><th scope="row">Nepal</th><td>February 2025</td></tr>
+              <tr><th scope="row">Papua New Guinea</th><td>February 2026</td></tr>
+              <tr><th scope="row">South Sudan</th><td>June 2021</td></tr>
+              <tr><th scope="row">Syria</th><td>February 2010</td></tr>
+              <tr><th scope="row">Venezuela</th><td>June 2024</td></tr>
+              <tr><th scope="row">Vietnam</th><td>June 2023</td></tr>
+              <tr><th scope="row">Virgin Islands (UK)</th><td>June 2025</td></tr>
+              <tr><th scope="row">Yemen</th><td>February 2010</td></tr>
+            </tbody>
+          </table></div>
+          <p>All action plan deadlines have expired for Cameroon, Haiti and South Sudan. Vietnam's deadlines expired in May 2025, and the FATF expects tangible improvements from it in February 2027.</p>
+          <p>FINTRAC's advisory lists the same 18, naming the Virgin Islands (UK) as the British Virgin Islands.</p>
+          <h3>Which countries were removed from the FATF grey list?</h3>
+          <p>The FATF removed four jurisdictions on 30 October 2026 because they had met the commitments in their action plans.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Jurisdiction</th><th scope="col">Deficiencies identified by the FATF</th><th scope="col">Continues to work with</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Bulgaria</th><td>October 2023</td><td>MONEYVAL</td></tr>
+              <tr><th scope="row">Côte d'Ivoire</th><td>October 2024</td><td>GIABA</td></tr>
+              <tr><th scope="row">Democratic Republic of the Congo</th><td>October 2022</td><td>GABAC and ESAAMLG</td></tr>
+              <tr><th scope="row">Monaco</th><td>June 2024</td><td>MONEYVAL</td></tr>
+            </tbody>
+          </table></div>"""),
+        ("directives", "The DPRK, Iran and Russia directives compared", f"""          <p>Each directive applies to every person or entity referred to in s. 5 of the Act, which includes MSBs under paragraphs 5(h) and 5(h.1). Each requires you to treat every financial transaction originating from or bound for the country as high risk, whatever its amount, and to verify identity, apply due diligence and keep records. Only the Iran directive also requires you to report all such transactions to FINTRAC.</p>
+          <p>The directives do not prohibit transactions. Sanctions law does: s. 5 of the <a href="{FG_SEMA_DPRK}" rel="noopener">Special Economic Measures (DPRK) Regulations</a> bars financial services to, from or for the benefit of the DPRK or any person in the DPRK, subject to the exceptions in s. 11. Those exceptions include non-commercial remittances of less than $1,000 where a record is kept. Section 3 of the <a href="{FG_SEMA_IRAN}" rel="noopener">Iran</a>, <a href="{FG_SEMA_RUS}" rel="noopener">Russia</a> and <a href="{FG_SEMA_MYA}" rel="noopener">Myanmar</a> regulations bars dealings with, and financial services to, listed persons.</p>
+          <p>The three directives compare as follows:</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Measure</th><th scope="col">DPRK</th><th scope="col">Iran</th><th scope="col">Russia</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Treat every transaction originating from or bound for the country, regardless of amount, as high risk for the purposes of s. 9.6(3) of the Act</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><th scope="row">Verify the identity of any person or entity requesting or benefiting from the transaction under Part 3 of the Regulations</th><td>Yes, regardless of amount</td><td>Yes, regardless of amount (the advisory says 'any client (person or entity)')</td><td>Yes, regardless of amount</td></tr>
+              <tr><th scope="row">Customer due diligence with particular attention to sanctions evasion: source of funds or virtual currency, purpose, beneficial ownership or control</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><th scope="row">Keep and retain a record, regardless of amount</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><th scope="row">Report all such transactions to FINTRAC</th><td>No</td><td>Yes</td><td>No</td></tr>
+              <tr><th scope="row">Compliance program policies and procedures to assess the sanctions evasion risk tied to the country, before any transaction originating from or bound for a foreign state, foreign entity or 5(e.1) entity</th><td>Yes</td><td>Yes</td><td>Not listed</td></tr>
+              <tr><th scope="row">Correspondent banking measures for entities in s. 9.4(1) of the Act</th><td>Yes</td><td>Yes</td><td>Not listed</td></tr>
+            </tbody>
+          </table></div>
+          <p>The compliance program measure sits in the part of the DPRK and Iran directives that applies to every s. 5 person or entity, so it applies to MSBs. The correspondent banking measures apply to the entities that s. 9.4(1) names, such as banks, credit unions and trust companies, and to those prescribed in <a href="{FG_REGS}" rel="noopener">PCMLTFR</a> s. 16(1). MSBs are not among them.</p>
+          <p>FINTRAC's <a href="{FG_IRI}" rel="noopener">Iran</a> and <a href="{FG_RUS}" rel="noopener">Russia</a> guidance gives examples of a connection, such as a transaction involving the rial or the ruble. A client's Iranian or Russian passport alone does not bring a transaction within a directive, and the <a href="{FG_DPRK}" rel="noopener">DPRK guidance</a> says that directive does not apply without a suspicion or explicit connection. For Iran, a below-threshold electronic funds transfer or virtual currency receipt goes on an EFTR or LVCTR with "IR2020" in the Ministerial Directive field. Our post on the <a href="ofac-sanctions-canadian-msbs-iran-fintrac.html">OFAC sanctions on eight Canadian MSBs</a> and our <a href="fintrac-travel-rule-ministerial-directives.html">ministerial directives guide</a> cover the Iran rules in more detail.</p>
+          <p>FINTRAC's Iran and Russia guidance says failure to comply with a ministerial directive "is a very serious offence" and could result in a penalty.</p>"""),
+        ("myanmar", "What does the advisory require for Myanmar?", f"""          <p>Myanmar has no ministerial directive. FINTRAC's advisory says you must be aware of the risks of doing business with persons and entities based in or connected to Myanmar. You must determine whether to file an STR for transactions or attempted transactions to or from Myanmar, and consider the geographic location of a person's or entity's activities in your risk assessment. FINTRAC also encourages enhanced due diligence, including asking the reasons for intended transactions.</p>
+          <p>The <a href="{FG_CFA}" rel="noopener">FATF's statement</a> says that, as part of enhanced due diligence, financial institutions should increase the degree and nature of monitoring of the business relationship to find transactions that appear unusual or suspicious. It says fraud and cyber scam activities in Myanmar remain extensive, and it asks that enhanced due diligence not disrupt or discourage remittances, humanitarian assistance or legitimate non-profit activity.</p>
+          <p>AML Canada's view: if you serve Myanmar corridors, write down the monitoring rules, the extra questions staff ask and who reviews the alerts. Our guide to <a href="fintrac-ongoing-monitoring-transaction-monitoring.html">transaction monitoring for MSBs</a> covers rule design.</p>"""),
+        ("grey-list-risk", "Do FATF grey list countries need enhanced due diligence?", f"""          <p>The FATF does not call for enhanced due diligence on grey-list jurisdictions. Its 30 October 2026 statement says the FATF Standards "do not envisage derisking" and asks jurisdictions to use the information in their risk analysis. It also says flows of funds for humanitarian assistance, legitimate non-profit activity and remittances should be neither disrupted nor discouraged. FINTRAC's advisory lists the grey-list countries and sets no measures for them.</p>
+          <p>Canadian law already treats geography as a risk factor. <a href="{FG_REGS}" rel="noopener">PCMLTFR</a> s. 156(1)(c)(iii) requires your risk assessment to consider the geographic location of your activities, and s. 9.6(3) of the Act requires special measures whenever you consider the risk high. PCMLTFR s. 157 defines them as written policies and procedures for enhanced identity verification and other enhanced measures, such as more frequent ongoing monitoring.</p>
+          <p>AML Canada's view: record each grey-list country you send to or receive from as a geographic factor and rate it together with the client, product and channel factors. Apply the s. 157 measures where the combined rating is high. For Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco, change the rating after you have reviewed your own transaction data for those corridors. Our guide to the <a href="fintrac-risk-assessment-msb.html">FINTRAC risk assessment for MSBs</a> shows how to document these factors.</p>"""),
+        ("sanctions", "Sanctions evasion and LPEPR duties the advisory repeats", f"""          <p>The advisory repeats that, since 19 August 2024, you must report to FINTRAC transactions suspected to be related to sanctions evasion, in addition to your existing reporting obligations. <a href="{FG_SANC}" rel="noopener">FINTRAC's sanctions evasion guidance</a> defines the offence by reference to orders and regulations under the United Nations Act, the Special Economic Measures Act and the Sergei Magnitsky Law, and says these reports go on an STR.</p>
+          <p><a href="{FG_LPEP}" rel="noopener">FINTRAC's LPEPR guidance</a> says you must send FINTRAC a Listed Person or Entity Property Report immediately when you are required to make a disclosure. The disclosure duties it lists are in s. 83.1 of the Criminal Code, orders and regulations under the United Nations Act and the Special Economic Measures Act, and s. 7(2) of the Sergei Magnitsky Law. The advisory notes that the Terrorist Property Report was renamed on 2 March 2025.</p>
+          <p>The advisory also asks you to consider STRs for transactions involving areas under Islamic State control, Afghanistan and the Middle East.</p>"""),
+        ("checklist", "Checklist for MSBs after the advisory", f"""          <p>These steps are AML Canada's view of how to apply the advisory. The second column names the law or guidance each step rests on.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Area</th><th scope="col">Basis</th><th scope="col">What to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Geographic risk factors</th><td>PCMLTFR s. 156(1)(c)(iii)</td><td>Update the country list in your business-wide risk assessment to the 30 October 2026 FATF statements, record the date, and re-rate the four removed jurisdictions on your own data.</td></tr>
+              <tr><th scope="row">Directive detection</th><td>FINTRAC Iran and Russia guidance</td><td>Flag addresses, the rial or ruble, sender, beneficiary or third-party details and, for Iran, IP geolocation that show a transaction originates from or is bound for one of the three countries. A passport or nationality alone does not bring a transaction within a directive.</td></tr>
+              <tr><th scope="row">Screening</th><td>Sanctions evasion STRs; LPEPRs</td><td>Screen clients and counterparties against the Consolidated Canadian Autonomous Sanctions List and the UN Security Council list, which FINTRAC points to, and rescreen when they change.</td></tr>
+              <tr><th scope="row">Transaction monitoring</th><td>FATF call on Myanmar; Act s. 9.6(3)</td><td>Add scenarios for Myanmar-linked transfers and fraud and cyber scam patterns, and monitor business relationships with Myanmar exposure more often.</td></tr>
+              <tr><th scope="row">Reporting</th><td>Iran directive; FINTRAC sanctions and LPEPR guidance</td><td>Report Iran-connected transactions at any amount; for below-threshold EFTs and virtual currency receipts, select "IR2020" in the EFTR or LVCTR Ministerial Directive field. Report sanctions evasion suspicions on an STR and send LPEPRs immediately.</td></tr>
+              <tr><th scope="row">Record keeping</th><td>Directives; FINTRAC Iran and Russia guidance</td><td>Keep directive records at any amount, with source of funds or virtual currency and purpose, for at least five years.</td></tr>
+              <tr><th scope="row">Training</th><td>PCMLTFR s. 156(1)(d)</td><td>Brief staff and agents on the three directives, the Myanmar expectations and the updated grey list.</td></tr>
+              <tr><th scope="row">Policies</th><td>FINTRAC directive guidance</td><td>Say how you learn of new directives and FATF statements and who updates the program after each FATF plenary. The FATF has named February 2027 as its next checkpoint for Myanmar and Vietnam.</td></tr>
+            </tbody>
+          </table></div>
+          <p>The documents in our <a href="compliance-programs.html">compliance program service</a> include a Ministerial Directive Compliance Policy and a Business-Wide Risk Assessment.</p>"""),
+    ],
+    faqs=[("Which countries are on the FATF grey list?", "As of 28 November 2026, the grey list has 18 jurisdictions: Angola, Bolivia, Bosnia and Herzegovina, Cameroon, Haiti, Iraq, Kenya, Kuwait, Lao PDR, Lebanon, Nepal, Papua New Guinea, South Sudan, Syria, Venezuela, Vietnam, the Virgin Islands (UK) and Yemen."),
+          ("Which country was recently removed from the FATF grey list?", "On 30 October 2026 the FATF removed Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco from the grey list. At the June 2026 plenary it removed Algeria and Namibia. No jurisdiction was added in October 2026."),
+          ("Do Canadian MSBs have to report transactions with Iran to FINTRAC?", "Yes. The Ministerial Directive on Iran requires MSBs and other reporting entities to report all transactions originating from or bound for Iran to FINTRAC, whatever the amount. The DPRK and Russia directives do not."),
+          ("Can an MSB still onboard customers from these jurisdictions or send payments there?", "This is general information. The advisory and the directives do not prohibit transactions; they require high-risk treatment, checks and records, and Iran transactions must be reported. Prohibitions come from sanctions law, covered above. For grey-list countries, the FATF says its standards \"do not envisage derisking.\" AML Canada's view: banks and payment partners may set stricter rules.")],
+    sources=[("FINTRAC, Advisory: Financial transactions related to countries identified by the FATF (27 November 2026)", FG_ADV),
+             ("FATF, High-Risk Jurisdictions subject to a Call for Action (30 October 2026)", FG_CFA),
+             ("FATF, Jurisdictions under Increased Monitoring (30 October 2026)", FG_IM),
+             ("FATF, Jurisdictions under Increased Monitoring (19 June 2026)", FG_IM_JUN),
+             ("FINTRAC, Guidance on the Ministerial Directive on the DPRK", FG_DPRK),
+             ("FINTRAC, Guidance on the Ministerial Directive on Iran", FG_IRI),
+             ("FINTRAC, Guidance on the Ministerial Directive on Russia", FG_RUS),
+             ("FINTRAC, Report suspected sanctions evasion", FG_SANC),
+             ("FINTRAC, Reporting listed person or entity property", FG_LPEP),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17", FG_ACT),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184", FG_REGS),
+             ("Special Economic Measures (Democratic People's Republic of Korea) Regulations, SOR/2011-167", FG_SEMA_DPRK),
+             ("Special Economic Measures (Iran) Regulations, SOR/2010-165", FG_SEMA_IRAN),
+             ("Special Economic Measures (Russia) Regulations, SOR/2014-58", FG_SEMA_RUS),
+             ("Special Economic Measures (Myanmar) Regulations, SOR/2007-285", FG_SEMA_MYA)],
+    related=["fintrac-travel-rule-ministerial-directives.html", "fintrac-risk-assessment-msb.html", "fintrac-ongoing-monitoring-transaction-monitoring.html"],
+)
+
 # ------------------------------------------------------------------ 2026-11-27 FINTRAC supervision priorities (Matos speech)
 # Update post. Facts checked 27 November 2026 against FINTRAC's speaking notes of 9 October 2026,
 # FINTRAC's FATF statement of 29 September 2026, the FINTRAC modernization page and the AMP changes page.

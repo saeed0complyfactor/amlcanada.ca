@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Oprogramowanie do zgłoszeń do FINTRAC dla MSB | AML Canada</title>
+<title>Oprogramowanie do zgłoszeń do FINTRAC i przesyłanie przez API | AML Canada</title>
 <meta content="Oprogramowanie do zgłoszeń do FINTRAC dla STR, LCTR, EFTR, LVCTR i CDR: import danych, kontrole zasady 24 godzin, walidacja, zatwierdzanie według zasady czterech oczu (maker-checker) i składanie przez API." name="description"/>
 <link href="https://amlcanada.ca/pl/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="Oprogramowanie do zgłoszeń do FINTRAC dla MSB | AML Canada" property="og:title"/>
+<meta content="Oprogramowanie do zgłoszeń do FINTRAC i przesyłanie przez API | AML Canada" property="og:title"/>
 <meta content="Oprogramowanie do zgłoszeń do FINTRAC dla STR, LCTR, EFTR, LVCTR i CDR: import danych, kontrole zasady 24 godzin, walidacja, zatwierdzanie według zasady czterech oczu (maker-checker) i składanie przez API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/pl/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Internetowy system raportowania FINTRAC (FINTRAC Web Reporting System).</strong> Zgłoszenia wprowadza się i składa pojedynczo w przeglądarce. Według FINTRAC jest on przeznaczony dla firm o mniejszej liczbie zgłoszeń.</li>
 <li><strong>Składanie zgłoszeń przez API FINTRAC (FINTRAC API report submission).</strong> Połączenie typu system–system, które przesyła dane zgłoszeń bezpośrednio do FINTRAC, przeznaczone dla firm o większej liczbie zgłoszeń.</li>
 </ul>
-<p>Starsze systemy wsadowe są wycofywane. Okresy przejściowe FINTRAC na przeniesienie zgłoszeń o dużej liczbie do API zakończyły się 6 listopada 2023 dla LCTR i LVCTR, 3 lipca 2024 dla STR oraz 22 sierpnia 2024 dla EFTR i zgłoszeń wypłat z kasyna (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, sprawdzono 15 listopada 2026).</p>
+<p>Starsze systemy wsadowe są wycofywane. Okresy przejściowe FINTRAC na przeniesienie raportowania o dużym wolumenie do API zakończyły się 6 listopada 2023 r. dla LCTR i LVCTR, 3 lipca 2024 r. dla STR oraz 22 sierpnia 2024 r. dla EFTR i raportów o wypłatach z kasyna (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, sprawdzono 15 listopada 2026 r.). Nasz <a href="fintrac-api-report-submission.html">przewodnik po składaniu raportów do FINTRAC przez API</a> omawia rejestrację i walidację, a <a href="fintrac-24-hour-rule.html">przewodnik po zasadzie 24 godzin</a> omawia agregację.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Trzy sposoby składania zgłoszeń do FINTRAC</h2>
@@ -323,7 +323,7 @@
 <h2>Na co zwrócić uwagę w oprogramowaniu do zgłoszeń FINTRAC</h2>
 <p>Niezależnie od rozważanego produktu, w przypadku zgłoszeń do FINTRAC liczą się następujące pytania:</p>
 <ul>
-<li><strong>Zakres zgłoszeń.</strong> Czy obejmuje zgłoszenia, które Państwo składają: STR, LCTR, EFTR, LVCTR oraz, w przypadku kasyn, zgłoszenia wypłat z kasyna? Zgłoszenia mienia osób lub podmiotów wpisanych na listy składa się w formie papierowej.</li>
+<li><strong>Zakres zgłoszeń.</strong> Czy obejmuje zgłoszenia, które Państwo składają: <a href="how-to-file-str-fintrac.html">STR</a>, <a href="large-cash-transaction-report-canada.html">LCTR</a>, <a href="fintrac-eft-reporting.html">EFTR</a>, <a href="large-virtual-currency-transaction-report.html">LVCTR</a> oraz, w przypadku kasyn, zgłoszenia wypłat z kasyna? Zgłoszenia mienia osób lub podmiotów wpisanych na listy składa się w formie papierowej.</li>
 <li><strong>Zasada 24 godzin.</strong> Czy stosuje tę zasadę dla każdego rodzaju zgłoszenia i pokazuje, które transakcje zgrupowała, aby zespół mógł to potwierdzić?</li>
 <li><strong>Walidacja.</strong> Czy sprawdza pola obowiązkowe i obowiązkowe, jeśli dotyczy, przed złożeniem oraz oddziela ostrzeżenia od błędów blokujących, tak jak robi to walidacja FINTRAC?</li>
 <li><strong>Ścieżka zatwierdzeń.</strong> Czy można wykazać, kto przygotował, sprawdził, zatwierdził i złożył każde zgłoszenie oraz kiedy?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Poradniki na ten temat</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Zgłoszenia</span>
-<h3>Zgłoszenia do FINTRAC dla MSB: które zgłoszenie i kiedy</h3>
-<p>Przedsiębiorstwa usług pieniężnych zgłaszają do FINTRAC podejrzane transakcje, duże transakcje gotówkowe, przekazy międzynarodowe, duże wpływy waluty wirtualnej oraz mienie osób wpisanych na listy. Każde zgłoszenie ma własny warunek i termin.</p>
+<h3>Jak złożyć zgłoszenie podejrzanej transakcji do FINTRAC</h3>
+<p>Aby złożyć zgłoszenie podejrzanej transakcji do FINTRAC, należy zakończyć ocenę, potwierdzić istnienie uzasadnionych podstaw do podejrzeń, a następnie złożyć zgłoszenie tak szybko, jak to praktycznie możliwe, przez FINTRAC Web Reporting System, przez API FINTRAC lub, jeśli raportowanie elektroniczne nie jest możliwe, w formie papierowej. Formularz ma sześć sekcji, a dwie z nich to Państwa własny opis.</p>
+<span class="link-ink">Przeczytaj poradnik <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Zgłoszenia</span>
+<h3>Raportowanie do FINTRAC przez API: jak działa składanie raportów przez API</h3>
+<p>Raportowanie do FINTRAC przez API to bezpieczne połączenie typu system–system, które przesyła dane raportów bezpośrednio do FINTRAC. Przyjmuje zgłoszenia podejrzanych transakcji, raporty o dużych transakcjach gotówkowych, o dużych transakcjach w walucie wirtualnej, o elektronicznych przelewach środków i o wypłatach z kasyna, a FINTRAC kieruje je do firm o większej liczbie raportów.</p>
+<span class="link-ink">Przeczytaj poradnik <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Duże transakcje gotówkowe</span>
+<h3>Raport o dużych transakcjach gotówkowych w Kanadzie: jak złożyć LCTR</h3>
+<p>Raport o dużych transakcjach gotówkowych w Kanadzie składa się do FINTRAC, gdy otrzymują Państwo 10 000 CAD lub więcej w gotówce w jednej transakcji lub w kilku transakcjach powiązanych zasadą 24 godzin. Trzeba go złożyć w ciągu 15 dni kalendarzowych od dnia otrzymania gotówki i przechowywać kopię przez co najmniej 5 lat.</p>
 <span class="link-ink">Przeczytaj poradnik <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>

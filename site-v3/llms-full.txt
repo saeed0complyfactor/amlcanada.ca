@@ -1430,7 +1430,7 @@ A business with an internet connection must send FINTRAC its suspicious transact
 
 - **FINTRAC API report submission.** A system-to-system connection that sends report data straight to FINTRAC, geared to businesses with higher volumes.
 
-The older batch systems are being retired. FINTRAC's transition periods for moving higher-volume reporting to the API ended on November 6, 2023 for LCTRs and LVCTRs, July 3, 2024 for STRs, and August 22, 2024 for EFTRs and casino disbursement reports ([FINTRAC, API report submission](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng), checked November 15, 2026).
+The older batch systems are being retired. FINTRAC's transition periods for moving higher-volume reporting to the API ended on November 6, 2023 for LCTRs and LVCTRs, July 3, 2024 for STRs, and August 22, 2024 for EFTRs and casino disbursement reports ([FINTRAC, API report submission](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng), checked November 15, 2026). Our [guide to FINTRAC API report submission](https://amlcanada.ca/fintrac-api-report-submission.html) covers enrolment and validation, and the [24-hour rule guide](https://amlcanada.ca/fintrac-24-hour-rule.html) covers aggregation.
 
 ### Three ways to file with FINTRAC
 
@@ -1510,7 +1510,7 @@ Submitted reports are kept in an archive you can download as PDF or CSV. Retenti
 
 Whichever product you consider, these are the questions that matter for FINTRAC reporting:
 
-- **Report coverage.** Does it cover the reports you file: STRs, LCTRs, EFTRs, LVCTRs and, for casinos, casino disbursement reports? Listed person or entity property reports go on paper.
+- **Report coverage.** Does it cover the reports you file: [STRs](https://amlcanada.ca/how-to-file-str-fintrac.html), [LCTRs](https://amlcanada.ca/large-cash-transaction-report-canada.html), [EFTRs](https://amlcanada.ca/fintrac-eft-reporting.html), [LVCTRs](https://amlcanada.ca/large-virtual-currency-transaction-report.html) and, for casinos, casino disbursement reports? Listed person or entity property reports go on paper.
 
 - **24-hour rule.** Does it apply the rule for each report type, and show which transactions it grouped so your team can confirm?
 
@@ -1635,6 +1635,836 @@ If the company operates in Quebec and offers currency exchange, funds transfers,
 **Will my bank account continue after the sale?** Not reliably. FINTRAC registration doesn't guarantee banking, and an existing account may not continue after a change of control. We check bank accounts and payment partners, and whether they would continue, before the company is listed.
 
 Sources: [FINTRAC MSB registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng); [Update, renew or cancel your registration](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng); [Who is not eligible to register](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/no-eng); [PCMLTFA](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/); [Bank of Canada, Acquisitions of control and prescribed changes](https://www.bankofcanada.ca/2024/08/acquisitions-of-control-and-prescribed-changes/); [Revenu Québec, Money-services business licence](https://www.revenuquebec.ca/en/businesses/sector-specific-measures/money-services-businesses-msbs/money-services-business-licence-application/). Checked 11 October 2026.
+
+---
+
+## Guide: How to file a suspicious transaction report with FINTRAC
+
+URL: https://amlcanada.ca/how-to-file-str-fintrac.html
+
+To file a suspicious transaction report with FINTRAC, you complete your assessment, confirm you have reasonable grounds to suspect, then submit the report as soon as practicable through the FINTRAC Web Reporting System, FINTRAC API report submission or, if you can't report electronically, on paper. The form has six sections, and two of them are your own written narrative.
+
+**Key points:**
+- There is no monetary threshold for a suspicious transaction report.
+- The report is due as soon as practicable once you reach reasonable grounds to suspect.
+- A service provider can file for you, but the legal responsibility stays with your business.
+- Keep a copy of every STR for at least 5 years after the day you send it.
+
+### When must an STR be filed?
+
+An STR must be filed as soon as practicable after you have completed the measures that let you establish reasonable grounds to suspect a transaction is related to money laundering or terrorist financing. FINTRAC's [suspicious transaction reporting guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng) says the report "must be treated as a priority".
+
+The duty to report comes from [PCMLTFA section 7](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html), and FINTRAC's guidance says it covers attempted transactions as well as completed ones. FINTRAC also says there is no monetary threshold, so a transaction of any amount can need a report.
+
+FINTRAC says the greater the delay in submitting, the greater the need for a suitable explanation. You must finish the measures that led to your conclusion before you submit.
+
+### What counts as reasonable grounds to suspect?
+
+Reasonable grounds to suspect is the threshold for filing, and FINTRAC describes it as a step above simple suspicion: there is a possibility that an offence has occurred. You don't have to verify the facts or prove that an offence took place.
+
+FINTRAC says reaching this threshold means you considered the facts, the context, the money laundering or terrorist financing indicators and any sanctions evasion characteristics. The measures it lists include:
+
+- screening for and identifying suspicious transactions
+
+- assessing the facts and context around the transaction
+
+- linking indicators to your assessment of the facts and context
+
+- explaining your grounds for suspicion in the report
+
+FINTRAC also says you should not ask for information you wouldn't normally request if you believe it would tip off the client.
+
+### Who is responsible for submitting an STR to FINTRAC?
+
+The reporting entity is responsible for submitting the STR. FINTRAC's guidance says all reporting entities and their employees must report suspicious transactions, but an employee is only expected to report directly in the rare case where they believe their employer has not filed as required.
+
+A service provider can submit and correct an STR on your behalf. FINTRAC says you remain ultimately responsible and that "this legal responsibility cannot be delegated". FINTRAC also says no one will be prosecuted for sending an STR in good faith.
+
+FINTRAC's guidance says your compliance policies and procedures must set out how you identify and assess STRs and how you submit them to FINTRAC.
+
+### How do you submit an STR?
+
+FINTRAC's guidance gives three ways to submit an STR: the FINTRAC Web Reporting System (FWR), which it describes as geared to lower reporting volumes; FINTRAC API report submission, a secure system-to-system transfer; and paper, only if you don't have the technical capability to report electronically.
+
+Paper reports go by fax or mail, and FINTRAC says there is no official acknowledgement of receipt for a paper form. To file electronically through FWR you enrol and receive a 7-digit reporting entity number.
+
+Each report needs a reporting entity report reference number that is unique to your business and used only once. One report can include one or more transactions.
+
+### What fields does the STR form contain?
+
+The STR form has 6 sections, and FINTRAC groups its fields as mandatory, mandatory for processing or reasonable efforts. The table follows FINTRAC's form structure and adds a check your team can run before each section is complete.
+
+| Section | What FINTRAC asks for | Check before you submit |
+
+| General information | Report reference number, your business and contact details, ministerial directives | Is the reference number new and unique? |
+
+| Transaction information | Completed or attempted status, date and time, method, location, purpose, your transaction reference | If attempted, have you said why it wasn't completed? |
+
+| Starting action | Direction, amount and type of funds or virtual currency, source, how the funds were obtained, conductor and third party | Is every conductor and third party you know about entered? |
+
+| Completing action | Disposition, amount, currency, account or address, others involved, beneficiary | Does each disposition match the starting action? |
+
+| Details of suspicion | Free-text grounds for suspicion: facts, context and indicators | Could an outsider follow your reasoning? |
+
+| Action taken | Free-text account of any action taken or planned | Have you recorded what you did, or that you took no action? |
+
+Annex A of FINTRAC's guidance has the full field instructions and each field's category.
+
+### How do you write the STR narrative?
+
+The narrative is the Details of suspicion and Action taken sections, and FINTRAC asks for clear, simple and concise language that an outsider can understand. It says to avoid jargon and terms or acronyms specific to your organization.
+
+FINTRAC says a well-completed STR answers who, when, what, where, why and how:
+
+- Who: the conductors, third parties, beneficiaries, account holders and sources of funds, their roles and their relationships.
+
+- When: the date of the transaction, and why it wasn't completed if it was only attempted.
+
+- What: the financial instruments or mechanisms used.
+
+- Where: the place the transaction happened.
+
+- Why: the indicators or sanctions evasion characteristics behind your suspicion, and the suspected offence if known.
+
+- How: the transactions themselves, entered in the structured fields of the form.
+
+In Details of suspicion you can also indicate whether the activity relates to money laundering, terrorist financing or sanctions evasion, and whether the report includes a politically exposed person.
+
+### What happens after you file an STR?
+
+After you file, you must keep a copy of the STR for at least 5 years after the day you send it. FINTRAC's guidance cites section 12 of the Suspicious Transaction Reporting Regulations, SOR/2001-317, for this.
+
+You can change a submitted STR to add missing information or correct it, but you must explain the change. FINTRAC says the revised report must be submitted within 20 days of the date you made the request for change.
+
+If transactions continue, you must keep reporting them as long as the suspicion remains, and a later STR can reference the earlier one in the Related Report(s) section. A suspicious transaction can also need another report, such as a large cash transaction report. See [FINTRAC reporting requirements](https://amlcanada.ca/fintrac-reporting-requirements.html) for thresholds and deadlines, and [the 24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html) for linked transactions.
+
+### Can software file an STR for you?
+
+Software can prepare and submit an STR, but a person still decides whether to file. FINTRAC's guidance says that where you use an automated system to detect suspicious transactions, a person may still assess the transactions as a best practice.
+
+Our [FINTRAC reporting software](https://amlcanada.ca/fintrac-reporting-software.html) prepares STRs with structured narrative fields, validates them before approval, routes them through maker-checker review and can file STRs through FINTRAC's API where your business is enrolled. It doesn't decide whether to file, it doesn't transfer your legal responsibility, and validation doesn't guarantee FINTRAC acceptance. For how API filing works, see [FINTRAC API report submission](https://amlcanada.ca/fintrac-api-report-submission.html).
+
+### Questions
+
+**At what point should you file an STR?** Once you have completed the measures that establish reasonable grounds to suspect, and then as soon as practicable. FINTRAC says the report must be treated as a priority.
+
+**Is there a minimum amount for a suspicious transaction report?** No. FINTRAC's guidance says there is no monetary threshold for reporting a suspicious transaction, and attempted transactions are included.
+
+**Can a consultant or service provider file our STRs?** Yes. FINTRAC says a service provider can submit and correct STRs for you, but your business stays legally responsible and that responsibility can't be delegated.
+
+**Can I correct an STR after submitting it?** Yes. You must explain the change, and FINTRAC says the revised report must be submitted within 20 days of the date you made the request for change.
+
+**What happens if we don't file an STR?** FINTRAC says failing to submit an STR, or submitting it late, may impede its ability to carry out its mandate. Our guide to FINTRAC penalties covers the consequences.
+
+Sources: [FINTRAC, Reporting suspicious transactions to FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html). Checked 28 November 2026.
+
+---
+
+## Guide: FINTRAC API reporting: how report submission by API works
+
+URL: https://amlcanada.ca/fintrac-api-report-submission.html
+
+FINTRAC API reporting is a secure system-to-system connection that sends report data straight to FINTRAC. It takes suspicious transaction, large cash, large virtual currency, electronic funds transfer and casino disbursement reports, and FINTRAC gears it to businesses with higher reporting volumes.
+
+**Key points:**
+- FINTRAC's API takes STRs, LCTRs, LVCTRs, EFTRs and casino disbursement reports.
+- You need at least one application and secret, set up through FINTRAC's API portal.
+- A single report holds up to 500 transactions; a bulk file up to 5,000 reports within 300 MB.
+- FINTRAC's response shows whether each report was accepted, accepted with warnings or rejected.
+
+### What is FINTRAC API report submission?
+
+FINTRAC API report submission is one of FINTRAC's two electronic reporting options. It allows for "the secure system-to-system transfer of report information", according to [FINTRAC's API report submission page](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng). The other option, the FINTRAC Web Reporting System, submits reports one at a time and is geared to lower volumes.
+
+Businesses with an Internet connection must submit their suspicious transaction, large cash, large virtual currency, electronic funds transfer and casino disbursement reports electronically, as FINTRAC's [methods to report page](https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng) states. A business without the technical capability to report electronically must use [FINTRAC's paper forms](https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng).
+
+### Which reports can you send through the API?
+
+As of 28 November 2026, FINTRAC's API accepts five report types. Listed person or entity property reports can't go through the API and must be sent on the paper form.
+
+| Report | Through the API? | API transition period for higher-volume filers | API validation rules last updated |
+
+| Suspicious transaction report | Yes | Ended July 3, 2024 | February 14, 2025 |
+
+| Large cash transaction report | Yes | Ended November 6, 2023 | July 12, 2025 |
+
+| Large virtual currency transaction report | Yes | Ended November 6, 2023 | July 12, 2025 |
+
+| Electronic funds transfer report | Yes | Ended August 22, 2024 | July 12, 2025 |
+
+| Casino disbursement report | Yes | Ended August 22, 2024 | June 23, 2026 |
+
+| Listed person or entity property report | No, paper form only | Not applicable | Not applicable |
+
+The transition periods applied to businesses that submitted higher volumes through systems FINTRAC is decommissioning. Our [FINTRAC reporting requirements guide](https://amlcanada.ca/fintrac-reporting-requirements.html) covers when each report is due.
+
+### How do you enrol for FINTRAC API reporting?
+
+To submit by API you need an application, and FINTRAC says at a minimum one application and secret is required. Your technical administrator signs in to the [FINTRAC API portal](https://www140.fintrac-canafe.canada.ca/home) to get enrolment instructions and to learn how to create the application and secret keys that authenticate your submissions.
+
+A business that submits larger volumes of reports and doesn't yet have API access contacts FINTRAC at F2R@fintrac-canafe.gc.ca. The same address handles technical support questions about API report submission.
+
+### How do the API endpoints work?
+
+FINTRAC has two groups of API endpoints: one for a single report and one for bulk submission of many reports at once. Both groups support three actions: create a report submission, change a report submission and delete a report submission. FINTRAC publishes the endpoint definitions on its [Swagger page](https://www148.fintrac-canafe.canada.ca/swagger).
+
+FINTRAC also publishes a separate delete schema for removing a report you submitted.
+
+### What are the API submission limits?
+
+The single endpoint takes up to 500 transactions in one report, with a maximum file size of 25 MB. A bulk file is limited to 300 MB and can include up to 5,000 reports and up to 5,000 transactions per report, depending on how much data the reports hold. Over those limits, FINTRAC says you must create a new report for the extra transactions.
+
+- To link transactions split across reports, add a suffix such as -01 or -02 to your report reference number, and keep counting transactions from one report to the next.
+
+- A single transaction can include up to 50 starting actions and 50 completing actions, as long as they occurred on the same date and time.
+
+- Actions at a different date and time need a new transaction in the same report, even if you are under 50.
+
+### What technical documentation does FINTRAC publish?
+
+FINTRAC publishes a JSON schema and a set of validation rules for each report type, plus shared schemas for bulk submission, validation messages and deletion. It also publishes JSON samples for some reports, for example four EFTR scenarios covering initiation and final receipt, and EFTR mock forms in PDF.
+
+Each rule names a field, a rule type and an action. In FINTRAC's [LCTR API validation rules](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng), for example, a missing activity sector is a presence rule with the action "Reject" and the message "Field is mandatory. (329)". Other rules have the action "Warning". The documents carry their own update dates, listed on FINTRAC's API report submission page.
+
+### What does FINTRAC send back after a submission?
+
+FINTRAC returns a response that acknowledges each report by your report reference. In FINTRAC's [validation message sample](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json), a bulk response gives an overall status, a processing time and counts of reports accepted with no warnings, accepted with warnings and rejected.
+
+Business-rule messages give the field path, the rule number, the type ("reject" or "warning") and an error code with English and French text; schema errors give the schema path and a message instead. The response counts reports accepted with warnings separately from rejected reports.
+
+### Building your own connection or using reporting software
+
+A business can build its own connection against FINTRAC's schemas and rules, or use software that does. Either way the business stays responsible for what it reports.
+
+Our [FINTRAC reporting software](https://amlcanada.ca/fintrac-reporting-software.html) prepares STRs, LCTRs, EFTRs, LVCTRs and CDRs, runs validation before approval and submits through FINTRAC API report submission where you're enrolled, capturing FINTRAC's acknowledgements, warnings and rejections. We also help with API enrolment. Validation doesn't guarantee FINTRAC will accept a report. For the reports themselves, see our guides to [filing EFTRs](https://amlcanada.ca/fintrac-eft-reporting.html) and [large cash transaction reports](https://amlcanada.ca/large-cash-transaction-report-canada.html).
+
+### Questions
+
+**Is FINTRAC API reporting mandatory?** FINTRAC requires electronic reporting from businesses with an Internet connection. Its API page says businesses sending higher volumes through decommissioned systems had to complete their move to the API by the transition dates. FINTRAC gears its Web Reporting System to lower volumes.
+
+**Can I file a listed person or entity property report through the API?** No. FINTRAC says listed person or entity property reports must be submitted on the paper form.
+
+**How many transactions can one API report hold?** Up to 500 transactions in a single report through the single endpoint, with a 25 MB maximum. Bulk files can hold up to 5,000 reports and 5,000 transactions per report within 300 MB.
+
+**Can I change or delete a report sent by API?** Yes. Both the single and bulk endpoint groups support creating, changing and deleting a report submission.
+
+**Who do I contact about FINTRAC API access?** FINTRAC asks businesses to email F2R@fintrac-canafe.gc.ca for API access and for technical support with API report submission.
+
+Sources: [FINTRAC, FINTRAC API report submission](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng); [FINTRAC, Methods to report to FINTRAC](https://fintrac-canafe.canada.ca/reporting-declaration/electron-eng); [FINTRAC, LCTR API validation rules](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/lctr-doie-api-eng); [FINTRAC, Validation message sample (JSON)](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/validation/validation-message-sample.json); [FINTRAC API endpoints (Swagger)](https://www148.fintrac-canafe.canada.ca/swagger); [FINTRAC, Paper reporting forms](https://fintrac-canafe.canada.ca/reporting-declaration/form/form-eng). Checked 28 November 2026.
+
+---
+
+## Guide: Large cash transaction report in Canada: how to file an LCTR
+
+URL: https://amlcanada.ca/large-cash-transaction-report-canada.html
+
+A large cash transaction report in Canada is filed with FINTRAC when you receive $10,000 or more in cash in one transaction, or in several that the 24-hour rule links. You must submit it within 15 calendar days after the day you receive the cash, and keep a copy for at least 5 years.
+
+**Key points:**
+- An LCTR applies when you receive $10,000 or more in cash, alone or linked under the 24-hour rule.
+- Cash means bank notes and coins, Canadian or foreign. Cheques and virtual currency are not cash.
+- The report is due within 15 calendar days after the day you receive the cash.
+- Keep a copy of each LCTR for at least 5 years from the date it was created.
+
+### What is a large cash transaction report?
+
+A large cash transaction report (LCTR) tells FINTRAC that you received $10,000 or more in cash in a single transaction, according to [FINTRAC's LCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng). All reporting entities must meet the requirement. If you are a reporting entity and also an employee of one, your employer is responsible for the report.
+
+A foreign money services business reports only cash of $10,000 or more received in a single transaction from a person or entity in Canada.
+
+### What counts as cash for an LCTR?
+
+For an LCTR, cash means coins and bank notes issued by the Bank of Canada for circulation in Canada, coins and bank notes of other countries, and fiat currency. FINTRAC's guidance lists what is excluded: cheques, money orders, other similar negotiable instruments and virtual currency.
+
+Virtual currency of $10,000 or more goes on a different report. See our guide to the [large virtual currency transaction report](https://amlcanada.ca/large-virtual-currency-transaction-report.html).
+
+### How does the 24-hour rule apply to cash?
+
+You must also file an LCTR when you receive 2 or more amounts of cash totalling $10,000 or more within a consecutive 24-hour window and you know they were conducted by the same person or entity, on behalf of the same person or entity, or for the same beneficiary (PCMLTFR s. 126).
+
+The individual amounts can be below $10,000, and they can happen at the same or different locations. One report can hold all of them. How to set the window and which transactions count is covered in our guide to the [FINTRAC 24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html) and in [FINTRAC's 24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng).
+
+### How do you convert foreign cash?
+
+Convert foreign cash into Canadian dollars using the Bank of Canada exchange rate in effect at the time of the transaction to see whether you have reached $10,000 CAD (PCMLTFR s. 125(a)). If the Bank of Canada does not publish a rate for that currency, use the rate you set in the normal course of business at the time of the transaction (PCMLTFR s. 125(b)).
+
+FINTRAC's guidance says your process for setting that rate should be written into your compliance policies and procedures.
+
+### When and how do you file an LCTR?
+
+You must submit the LCTR within 15 calendar days after the day you receive the cash. FINTRAC's guidance lists two electronic channels: the FINTRAC Web Reporting System (FWR), aimed at lower reporting volumes, and FINTRAC API report submission, a secure system-to-system transfer (PCMLTFR s. 131(1)).
+
+If you do not have the technical capability to report electronically, you must submit a paper report (PCMLTFR s. 131(2)). To file through FWR you enrol first and use the 7-digit reporting entity number FINTRAC assigns. Teams with steady volumes can [file LCTRs through the API with our reporting software](https://amlcanada.ca/fintrac-reporting-software.html), which validates each report before it goes for approval.
+
+### What goes in the LCTR form?
+
+As of 28 November 2026, the LCTR form has 4 sections: general information, transaction information, starting action and completing action. FINTRAC's guidance describes what each one holds.
+
+| Section | Main information | Check before you submit |
+
+| General information | Your business and contact details, aggregation type and 24-hour window, ministerial directives, your report reference number | The aggregation type matches how the transactions were linked |
+
+| Transaction information | Date and time, method, location, purpose, whether the transaction is below or above $10,000 CAD, transaction reference number | Each transaction has its own date and time |
+
+| Starting action | Amount and currency of cash received, source of cash, conductor, third party | Foreign cash amount and currency are both recorded |
+
+| Completing action | Disposition, amount and currency, account or reference details, other people involved, beneficiary | Any reportable EFT in the disposition is flagged for its own report |
+
+Fields are mandatory (marked *), mandatory for processing, mandatory if applicable, or reasonable measures. Leave fields that don't apply blank. FINTRAC says not to enter "N/A", "unknown" or symbols such as "x" or "-".
+
+Where a report groups several transactions and information for a mandatory field was not obtained at the time, that field becomes a reasonable measures field. If one of those transactions is $10,000 CAD or more, the mandatory fields apply (PCMLTFR s. 152(2)).
+
+### When is an LCTR not required?
+
+You don't file an LCTR for $10,000 or more in cash received from a financial entity, a public body, or a person acting on behalf of a client that is a financial entity or public body (PCMLTFR s. 7(2) and the matching sector sections).
+
+FINTRAC's guidance lists sector carve-outs. Life insurance companies, brokers and agents have exceptions for reinsurance and certain annuity and registered products. Financial entities can stop reporting on certain corporate clients if they give FINTRAC specified information on them (PCMLTFR s. 8). For a financial entity, life insurance company or securities dealer, the requirement does not apply to the operations of its foreign subsidiaries or branches outside Canada.
+
+### Which other reports and records go with an LCTR?
+
+The same transaction can need an LCTR and a suspicious transaction report when you have reasonable grounds to suspect money laundering or terrorist financing. See [how to file a suspicious transaction report](https://amlcanada.ca/how-to-file-str-fintrac.html). If the cash is sent on by a reportable electronic funds transfer, you file an electronic funds transfer report as well; see [FINTRAC EFT reporting](https://amlcanada.ca/fintrac-eft-reporting.html).
+
+When you submit an LCTR, you must keep a copy for at least 5 years from the date the report was created. For how the LCTR sits beside every other FINTRAC report, see [FINTRAC reporting requirements](https://amlcanada.ca/fintrac-reporting-requirements.html).
+
+### Questions
+
+**How long do I have to file a large cash transaction report?** 15 calendar days after the day on which you receive the cash.
+
+**Do banks report cash deposits of $10,000 or more?** Yes. Banks are reporting entities, and all reporting entities must file an LCTR when they receive $10,000 or more in cash, including linked amounts under the 24-hour rule.
+
+**Does foreign cash count toward the $10,000?** Yes. Coins and bank notes of other countries are cash. Convert them at the Bank of Canada rate in effect at the time of the transaction, or your normal business rate if the Bank publishes none.
+
+**Can I file an LCTR on paper?** Only if you don't have the technical capability to submit electronically. Otherwise you file through FWR or FINTRAC API report submission.
+
+**Do I need an LCTR and an STR for the same deposit?** You may. If you have reasonable grounds to suspect the transaction is related to money laundering or terrorist financing, you file both.
+
+Sources: [FINTRAC, Reporting large cash transactions to FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng); [FINTRAC, Reporting transactions to FINTRAC: the 24-hour rule](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html). Checked 28 November 2026.
+
+---
+
+## Guide: Large virtual currency transaction report: when and how to file
+
+URL: https://amlcanada.ca/large-virtual-currency-transaction-report.html
+
+A large virtual currency transaction report (LVCTR) is due to FINTRAC within 5 working days when you receive virtual currency worth $10,000 or more, in one transaction or in linked receipts within 24 hours. You value the receipt with your own documented exchange rate, because the Bank of Canada publishes no virtual currency rates.
+
+**Key points:**
+- An LVCTR is due when you receive virtual currency worth $10,000 or more, alone or in linked receipts within 24 consecutive hours.
+- You receive virtual currency when the transaction can no longer be reversed or cancelled.
+- The deadline is 5 working days after the day of receipt, counting Monday to Friday without public holidays.
+- You use your own exchange rate, set out in your policies, and report the rate on each transaction.
+
+### What is a large virtual currency transaction report?
+
+A large virtual currency transaction report tells FINTRAC that you received virtual currency equivalent to $10,000 or more in a single transaction, or in 2 or more receipts that the 24-hour rule adds together. FINTRAC's guidance says all reporting entities must comply with this requirement ([FINTRAC's LVCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng), citing PCMLTFR s. 133).
+
+Virtual currency is a digital representation of value, or a private key that gives access to one, that can be used for payment or investment and can be readily exchanged for funds or for another virtual currency that can (PCMLTFR s. 1(2)). Gaming tokens that can't be exchanged for funds, and currencies redeemable only for gift cards or loyalty rewards, fall outside the definition.
+
+The report covers receipts only. Sending virtual currency is handled by other obligations, such as the [travel rule](https://amlcanada.ca/fintrac-travel-rule-ministerial-directives.html).
+
+### When do you receive virtual currency for reporting purposes?
+
+FINTRAC's guidance says you are in receipt of virtual currency when the transaction can no longer be reversed or cancelled. That moment starts both the threshold test and the deadline clock.
+
+The guidance sets the order: first decide when you received the virtual currency, then decide whether the amount meets the $10,000 threshold. Your policies should say what event your business treats as irreversible receipt, so staff and systems apply it the same way each time.
+
+### What is the LVCTR deadline?
+
+You must submit the LVCTR within 5 working days after the day on which you receive the amount (PCMLTFR s. 132(2), as cited in [FINTRAC's guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng)). A working day for an EFT report or an LVCTR is Monday to Friday, excluding Saturday, Sunday and public holidays.
+
+Receipt on a Friday therefore gives you until the following Friday, if no public holiday falls in between. The deadlines for other reports are compared in our [FINTRAC reporting requirements](https://amlcanada.ca/fintrac-reporting-requirements.html) guide.
+
+### Which exchange rate do you use to convert virtual currency?
+
+You must use the exchange rate you establish in the normal course of your business, because the Bank of Canada does not publish exchange rates for virtual currency ([FINTRAC's guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng), citing PCMLTFR s. 125). Your compliance policies and procedures must describe how you set that rate.
+
+FINTRAC's guidance says your policies must cover how you select exchange rates and their source. Each reported transaction carries a mandatory "Exchange rate used for the transaction" field, which is the rate to Canadian dollars you used.
+
+As of 28 November 2026, FINTRAC's guidance names no required price feed or time of day. In our view, a rate that is written down, applied consistently and kept with the record is easier to explain in an examination than one picked case by case.
+
+### How does the 24-hour rule apply to virtual currency?
+
+You must also file when you receive 2 or more amounts of virtual currency totalling $10,000 or more within a consecutive 24-hour window and you know they were conducted by the same person or entity, on behalf of the same third party, or for the same beneficiary (PCMLTFR s. 129(1)). The individual amounts can be any size.
+
+The LVCTR form asks for the start and end date and time of your 24-hour period, with the UTC offset. FINTRAC's guidance notes you aggregate on each party separately, so you can have one window for conductors and another for beneficiaries. The full mechanics, including how the rule differs for EFTs, are in our [FINTRAC 24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html) guide and [FINTRAC's 24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng).
+
+### When is an LVCTR not required?
+
+FINTRAC's guidance lists 3 exceptions for the initial receipt of virtual currency ([section 7 of the LVCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng)). Later transactions involving the same virtual currency can still carry their own obligations.
+
+- Linked receipts each under $10,000 that total $10,000 or more within 24 consecutive hours, when you know they are for a public body, a very large corporation or trust, or a regulated pension fund administration.
+
+- A receipt of $10,000 or more received as compensation for validating a transaction recorded in a distributed ledger, or as a nominal amount sent only to validate another transaction or a transfer of information.
+
+- Virtual currency received for your own operational purposes, such as currency received or bought as holdings for your business.
+
+### What information goes in the LVCTR?
+
+The LVCTR form has 4 sections: general information, transaction information, starting action and completing action. One report can hold several transactions totalling $10,000 or more within one 24-hour period, at the same or different locations.
+
+Fields are marked mandatory (*), mandatory for processing (‡), mandatory if applicable (†) or reasonable measures. When a report combines several receipts and none is $10,000 or more alone, mandatory fields not obtained at the time become reasonable measures fields (PCMLTFR s. 152(2)). Field-by-field rules are in Annex A of [FINTRAC's LVCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng).
+
+| Check before you submit | Where FINTRAC sets it |
+
+| Receipt time is when the transaction became irreversible | Section 3 of the guidance |
+
+| Exchange rate to Canadian dollars is entered for each transaction | Annex A, starting action |
+
+| Virtual currency type is selected, or "Other" with its full name | Annex A, starting action |
+
+| Sending virtual currency address is given for every starting action | Annex A, starting action |
+
+| 24-hour period start and end include the UTC offset | Annex A, general information |
+
+| Each transaction is marked above or below threshold | Annex A, transaction information |
+
+| The report is filed within 5 working days of receipt | PCMLTFR s. 132(2) |
+
+### How do you submit an LVCTR to FINTRAC?
+
+You submit the report electronically through the FINTRAC Web Reporting System, which FINTRAC describes as geared to lower reporting volumes, or through FINTRAC API report submission, a system-to-system transfer (PCMLTFR s. 131(1)). Paper is allowed only if you lack the technical capability to report electronically.
+
+A service provider can submit and correct LVCTRs for you, but FINTRAC's guidance says the legal responsibility stays with you and cannot be delegated. You must keep a copy of each LVCTR for at least 5 years from the date it was created (PCMLTFR ss. 144 and 148(1)(c)). How enrolment and acknowledgements work is covered in our [FINTRAC API reporting](https://amlcanada.ca/fintrac-api-report-submission.html) guide.
+
+Our [software can prepare and file LVCTRs through the API](https://amlcanada.ca/fintrac-reporting-software.html), with 24-hour aggregation checks for your team to confirm and validation before approval. Validation doesn't guarantee FINTRAC accepts a report.
+
+### Questions
+
+**Is an LVCTR needed if the receipt is also suspicious?** Possibly both. FINTRAC's guidance says you may need to submit an LVCTR and a suspicious transaction report for the same transaction. See our guide on <a href="how-to-file-str-fintrac.html">how to file an STR</a>.
+
+**Does sending $10,000 in virtual currency trigger an LVCTR?** No. The LVCTR covers virtual currency you receive. Outgoing transfers carry other obligations, such as the travel rule.
+
+**Can a stablecoin receipt need an LVCTR?** Yes, if it meets the definition of virtual currency. A FINTRAC example in the LVCTR guidance reports a receipt of 16,000 USDT valued at $21,580.
+
+**Who can file the LVCTR for us?** A service provider can submit and correct the report for you, but as the reporting entity you remain legally responsible and that responsibility can't be delegated.
+
+**How long do we keep a copy of an LVCTR?** At least 5 years from the date the report was created, under PCMLTFR ss. 144 and 148(1)(c).
+
+Sources: [FINTRAC, Reporting large virtual currency transactions to FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng); [FINTRAC, Reporting transactions to FINTRAC: The 24-hour rule](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html). Checked 28 November 2026.
+
+---
+
+## Guide: The FINTRAC 24-hour rule: when separate transactions become one report
+
+URL: https://amlcanada.ca/fintrac-24-hour-rule.html
+
+The FINTRAC 24-hour rule treats two or more transactions of the same type that total $10,000 or more within 24 consecutive hours as a single transaction, when you know they share a conductor, an on-behalf-of party or a beneficiary. It applies to large cash, large virtual currency, electronic funds transfer and casino disbursement reports. The parties you aggregate on, and the exceptions, differ for each report.
+
+**Key points:**
+- PCMLTFR ss. 126 to 130 deem linked transactions totalling $10,000 or more within 24 consecutive hours to be a single transaction.
+- FINTRAC's guidance says you set a static 24-hour window, document it in your policies and state it in each report.
+- Since June 1, 2021, FINTRAC's guidance says transactions of any amount are aggregated, including ones of $10,000 or more.
+- Final receipt of an EFT aggregates only on requester and beneficiary, and the public body exceptions apply differently to each report.
+
+### What is the FINTRAC 24-hour rule?
+
+The 24-hour rule is the requirement to add together two or more transactions of the same type that total $10,000 or more within 24 consecutive hours, when you know they are linked by the same party. The Regulations then treat them as a single transaction of $10,000 or more, which triggers the report.
+
+The rule is set out in [sections 126 to 130 of the Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/page-14.html). FINTRAC's [24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng) says all reporting entities must comply with it. Amounts are in Canadian dollars or the equivalent in foreign or virtual currency.
+
+FINTRAC's guidance says the rule applies to all reports with a $10,000 threshold. The thresholds and deadlines for each report are covered in our guide to [FINTRAC reporting requirements](https://amlcanada.ca/fintrac-reporting-requirements.html).
+
+### The three conditions for aggregation
+
+FINTRAC's guidance says you must aggregate transactions when all three of these conditions are met. If any one is missing, the rule doesn't combine them.
+
+- They are the same transaction type, for example two receipts of cash.
+
+- Together they total $10,000 or more within a consecutive 24-hour window, which cannot exceed 24 hours.
+
+- They share the same aggregation type: the same conductor, the same on-behalf-of party (third party) or the same beneficiary.
+
+The Regulations add a knowledge test. Transactions are deemed to be one only if you know they are linked in one of those ways. FINTRAC's guidance also says you should consider the rule across all your locations, including ones in different cities or provinces.
+
+### What is the static 24-hour window?
+
+A static 24-hour window is a fixed 24-hour period that you choose in advance, such as 9 a.m. Monday to 8:59 a.m. Tuesday. FINTRAC's guidance says you must set where your window begins and ends, and your policies and procedures should record those times.
+
+You can use different static windows for different transaction types or business lines. FINTRAC gives the example of 12 a.m. to 11:59 p.m. for wire transfers and 8 p.m. to 7:59 p.m. for cash. Each transaction belongs to one window only and cannot overlap two.
+
+You also enter your window's start and end times in a mandatory field when you submit a report. If you operate in more than one time zone, FINTRAC's examples convert every transaction to the time zone your window is based on.
+
+The static window is for threshold reporting only. FINTRAC's guidance says you must still monitor all transactions, regardless of the window, for suspicious activity.
+
+### How does the 24-hour rule apply to each report?
+
+The parties you aggregate on are set separately for each report in the Regulations. This table brings them together, with the exceptions that switch some of them off.
+
+| Report | Aggregate on | Exception (public body, $75 million listed corporation or trust, regulated pension fund administrator) | Regulation |
+
+| Large cash transaction report (LCTR) | Same conductor, same on-behalf-of party, same beneficiary | None in s. 126 | PCMLTFR s. 126 |
+
+| Large virtual currency transaction report (LVCTR) | Same conductor, same on-behalf-of party, same beneficiary | Beneficiary aggregation doesn't apply if the beneficiary is one of these | PCMLTFR s. 129 |
+
+| EFTR, initiation of an international EFT | Same requester, same on-behalf-of party, same beneficiary | Requester and on-behalf-of aggregation don't apply if the request is made by or for one of these | PCMLTFR s. 127 |
+
+| EFTR, final receipt of an EFT | Same requester, same beneficiary (no on-behalf-of test) | Beneficiary aggregation doesn't apply if the beneficiary is one of these | PCMLTFR s. 128 |
+
+| Casino disbursement report | Requested by, received by, requested on behalf of, or received on behalf of the same person or entity | None in s. 130 | PCMLTFR s. 130 |
+
+FINTRAC's guidance says the EFT rule applies to financial entities, money services businesses, foreign money services businesses and casinos. Our guides on [large cash transaction reports](https://amlcanada.ca/large-cash-transaction-report-canada.html), [large virtual currency transaction reports](https://amlcanada.ca/large-virtual-currency-transaction-report.html) and [FINTRAC EFT reporting](https://amlcanada.ca/fintrac-eft-reporting.html) cover each report in full.
+
+### When can't you use the 24-hour rule exceptions?
+
+FINTRAC's guidance says you cannot use the public body, large corporation or pension fund exception for any transaction that is $10,000 or more on its own. You report that transaction in a separate report, because it meets the threshold by itself.
+
+The exception for very large corporations and trusts needs all of these: minimum net assets of $75 million on the last audited balance sheet, shares or units traded on a Canadian stock exchange or one designated under subsection 262(1) of the Income Tax Act, and operations in a Financial Action Task Force member country.
+
+### Do transactions over $10,000 count toward the rule?
+
+Yes. FINTRAC's guidance says that as of June 1, 2021, you aggregate transactions of any amount, at, below or above $10,000, when together they meet the rule. Before that date, transactions of $10,000 or more in the same window were reported separately.
+
+A single transaction of $10,000 or more goes in its own report unless it can be aggregated with others. If it is already included in a 24-hour rule report, FINTRAC's guidance says you don't need to report it again on its own.
+
+### Same conductor, on behalf of or beneficiary: worked examples
+
+Aggregation follows the role a party plays. FINTRAC's guidance says a person who is the conductor in one transaction and the on-behalf-of party in another doesn't trigger aggregation on either role.
+
+- Martha deposits $9,000 cash into Mike's account, and Iris deposits $4,000 on behalf of Martha into Tom's account. No roles match, so nothing is aggregated.
+
+- Martha deposits $9,000 cash into Mike's account, and Iris deposits $8,000 on behalf of Martha into Mike's account. Both have Mike as beneficiary, so you submit one report with both transactions, aggregated on the beneficiary.
+
+These examples come from FINTRAC's guidance. One person can hold two roles in the same transaction, such as a client depositing cash into their own account. When two reports contain exactly the same transactions under different aggregation types, FINTRAC says you may send only one, and should document that choice. If the reports overlap only partly, you must send all of them.
+
+### What your 24-hour rule process should include
+
+FINTRAC's guidance says your business must have a process to review and aggregate transactions under the rule, documented in your compliance policies and procedures. This checklist turns the guidance into points to test.
+
+- The start and end time of each static window, by transaction type or business line, and the time zone it uses.
+
+- How you link transactions by conductor, on-behalf-of party and beneficiary, across all locations.
+
+- Which aggregation types apply to each report, including the narrower set for EFT final receipt.
+
+- When you apply the public body, large corporation and pension fund exceptions, and the check for single transactions of $10,000 or more.
+
+- How you handle identical and partly overlapping reports, and where you record the decision.
+
+- How the window times are entered in the mandatory report field.
+
+Doing this by hand gets hard as volumes grow. Our [FINTRAC reporting software](https://amlcanada.ca/fintrac-reporting-software.html) runs configurable 24-hour aggregation checks for each report type and surfaces potentially related transactions for your team to confirm, so you can file aggregated LCTRs, LVCTRs and EFTRs through FINTRAC's API where you are enrolled.
+
+### Questions
+
+**What is the 24-hour rule in money laundering reporting?** In Canada, it is the requirement under PCMLTFR ss. 126 to 130 to treat two or more linked transactions of the same type that total $10,000 or more within 24 consecutive hours as one transaction for FINTRAC reporting.
+
+**What is the FINTRAC static 24-hour rule?** FINTRAC's guidance says you fix a static 24-hour window, such as 9 a.m. Monday to 8:59 a.m. Tuesday, and aggregate within it. You can use different windows for different transaction types or business lines.
+
+**How does the 24-hour rule apply to EFTs?** For international EFTs you initiate, you aggregate on the same requester, on-behalf-of party or beneficiary (PCMLTFR s. 127). For EFTs you finally receive, you aggregate on the same requester or beneficiary only (s. 128).
+
+**Does the static window change how I monitor for suspicious transactions?** No. FINTRAC's guidance says you must monitor all transactions for suspicion regardless of the static 24-hour window.
+
+**Do I aggregate transactions across branches?** Yes. FINTRAC's guidance says to consider the 24-hour rule broadly across your business, including transactions at multiple locations in the same 24-hour window.
+
+Sources: [FINTRAC, The 24-hour rule](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng); [PCMLTFR SOR/2002-184, ss. 126 to 130](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/page-14.html); [Reporting large cash transactions](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng); [Reporting electronic funds transfers](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/eft-dt/eft-dt-eng); [Reporting large virtual currency transactions](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng). Checked 28 November 2026.
+
+---
+
+## Guide: FINTRAC EFT reporting: who files an EFTR, and when
+
+URL: https://amlcanada.ca/fintrac-eft-reporting.html
+
+FINTRAC EFT reporting applies when a financial entity, money services business, foreign money services business or casino initiates or finally receives an international electronic funds transfer of $10,000 or more. The Electronic Funds Transfer Report (EFTR) is due within 5 working days. Transfers within Canada are not reported.
+
+**Key points:**
+- Only international transfers of $10,000 or more are reported, sent or finally received.
+- The business that initiates or finally receives the transfer files. Intermediaries keep records instead.
+- Linked transfers in a static 24-hour window are added together, SWIFT and non-SWIFT alike.
+- The EFTR is due within 5 working days after the day you initiate or finally receive the transfer.
+
+### What is FINTRAC EFT reporting?
+
+An EFTR tells FINTRAC about an international electronic funds transfer of $10,000 or more that your business initiates or finally receives. FINTRAC defines an international transfer as any electronic funds transfer "other than for the transfer of funds within Canada." See [FINTRAC's guidance on reporting electronic funds transfers](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/eft-dt/eft-dt-eng).
+
+For SWIFT messages, only SWIFT MT-103 messages and their equivalent count. Direct deposits, pre-authorized debits, cheque imaging and presentment, and a beneficiary withdrawing cash from their own account are excluded, as are certain clearing and internal treasury transfers.
+
+The EFTR sits alongside your other reports. Our [FINTRAC reporting requirements guide](https://amlcanada.ca/fintrac-reporting-requirements.html) compares every report, its threshold and its deadline.
+
+### Who must report electronic funds transfers?
+
+Three sectors must comply with FINTRAC's EFT reporting requirements: financial entities, money services businesses (including foreign money services businesses) and casinos. Since July 1, 2024, armoured car businesses must register as money services businesses.
+
+If you are an agent acting for another reporting entity, the entity you act for carries the reporting obligation for that activity. A service provider can submit and correct EFTRs on your behalf, but FINTRAC says the legal responsibility "cannot be delegated" (PCMLTFR s. 133).
+
+### Initiation vs final receipt: which side files?
+
+The business at each end of the transfer files its own EFTR. Initiation is the first transmission of instructions, made by the first reporting entity at a client's request. Final receipt is when you are the last reporting entity to receive the transfer for remittance to a beneficiary.
+
+If you only pass a transfer along as an intermediary, you don't report it to FINTRAC. You still keep records of it and send the requester and beneficiary details with it under the travel rule.
+
+| Your role | Report to FINTRAC? | Rule |
+
+| Financial entity or casino initiates | Yes, at $10,000 or more | PCMLTFR ss. 7(1)(b), 70(1)(b) |
+
+| Financial entity or casino finally receives | Yes, at $10,000 or more | PCMLTFR ss. 7(1)(c), 70(1)(c) |
+
+| MSB initiates or finally receives | Yes, at $10,000 or more | PCMLTFR s. 30(1)(b), (c) |
+
+| MSB both initiates and finally receives | Yes, if requester and beneficiary have different residential status | PCMLTFR s. 30(1)(d), (e) |
+
+| Foreign MSB | Yes, if the client in Canada sends or receives country to country | PCMLTFR s. 33(1)(b) to (e) |
+
+| Intermediary only | No, but keep records and apply the travel rule | PCMLTFA s. 9.5 |
+
+### How do MSBs decide if a transfer is international?
+
+An MSB that is both the initiator and the final receiver of the same transfer must check the residential status of the requester and the beneficiary. FINTRAC treats a client as "in Canada" when, for example, their address is in Canada, their ID was issued in Canada, or their banking or payment service is based in Canada.
+
+If the requester is in Canada and the beneficiary is outside Canada, you report the initiation. In the reverse case, you report the final receipt. If both are in Canada, there is no EFTR. FINTRAC says this rule captures transfers between clients of the same MSB that may never cross a border.
+
+When you only initiate or only finally receive a transfer to or from Canada, you don't need to determine residential status.
+
+### What is the $10,000 EFT threshold, and how do you convert currency?
+
+The threshold is $10,000 CAD or more in a single transfer, or in linked transfers under the 24-hour rule. For a transfer in a foreign currency, convert it using the Bank of Canada exchange rate in effect at the time of the transaction (PCMLTFR s. 125).
+
+If the Bank of Canada doesn't publish a rate for that currency, use the rate you set in the normal course of business. FINTRAC expects your compliance policies and procedures to describe how you set it.
+
+### How does the 24-hour rule apply to EFTs?
+
+You must file an EFTR when two or more international transfers total $10,000 or more within a static 24-hour window and you know they are linked (PCMLTFR ss. 127(1), 128(1)). The links that count depend on the direction of the transfer.
+
+- Transfers you initiate: requested by the same person or entity, on behalf of the same person or entity, or for the same beneficiary.
+
+- Transfers you finally receive: requested by the same person or entity, or for the same beneficiary.
+
+SWIFT and non-SWIFT transfers are added together and reported in the same EFTR. FINTRAC's example: a $12,000 SWIFT transfer and a $7,000 non-SWIFT transfer requested by the same client in one window go on one report. Our [guide to the FINTRAC 24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html) compares how the rule works for each report type, and [FINTRAC's 24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng) lists the exceptions.
+
+### What is the EFTR deadline?
+
+You must send the EFTR to FINTRAC within five working days after the day you initiate or finally receive the transfer ([PCMLTFR s. 132(1)](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html)). The clock starts the day after the transfer, so a Monday transfer is due by the following Monday, unless a public holiday falls in between.
+
+### What information goes on an EFTR?
+
+The EFTR has two parts: general information and transaction information. The general part covers your business, the direction (initiation or final receipt), the aggregation type and the 24-hour window. The transaction part covers SWIFT or non-SWIFT, date and time, amount, currency, exchange rate and source of funds.
+
+It also names the requester, any account holder or third party, the initiator, sender, receiver, beneficiary and any third party to the beneficiary. MSBs add the client's residential status. FINTRAC marks each field as mandatory, mandatory for processing or reasonable efforts.
+
+### How to submit
+
+EFTRs go through the FINTRAC Web Reporting System, suited to lower volumes, or [FINTRAC API report submission](https://amlcanada.ca/fintrac-api-report-submission.html), a system-to-system channel. Paper is only for businesses without the technical capability to report electronically (PCMLTFR s. 131). If you send many transfers, you can [file EFTRs through the API with our reporting software](https://amlcanada.ca/fintrac-reporting-software.html), which applies 24-hour checks and validates each report before it is approved.
+
+### EFTR process checklist
+
+- Your system flags every transfer that leaves or enters Canada, and excludes domestic ones.
+
+- Foreign currency amounts are converted at the Bank of Canada rate in effect at the time.
+
+- Your policies define your static 24-hour window, and the system adds linked transfers for each direction.
+
+- SWIFT and non-SWIFT transfers feed the same aggregation.
+
+- MSBs record residential status when they are both initiator and final receiver.
+
+- The deadline is counted in working days from the day after the transfer.
+
+- Intermediary transfers are recorded and carry travel-rule information, but aren't reported.
+
+- Any service provider filing for you is monitored, since the responsibility stays with you.
+
+### Questions
+
+**Does FINTRAC share EFTRs with the CRA?** Only in the circumstances the Act sets. Under PCMLTFA s. 55(3)(b), FINTRAC must disclose designated information to the Canada Revenue Agency when it has reasonable grounds to suspect the information would be relevant to a money laundering, terrorist financing or sanctions evasion offence, and also to a tax evasion or false refund offence.
+
+**Are domestic EFTs reported to FINTRAC?** No. EFT reporting covers only transfers other than those within Canada. An MSB that sends money between two clients in Canada has no EFTR to file.
+
+**How long do I have to file an EFTR?** Five working days after the day you initiate or finally receive the transfer, under PCMLTFR s. 132(1).
+
+**Do I report incoming and outgoing transfers?** Yes. You report the initiation of outgoing international transfers and the final receipt of incoming ones, each at $10,000 or more. Each direction has its own 24-hour rule links.
+
+**Can a service provider file EFTRs for us?** Yes. A service provider can submit and correct EFTRs on your behalf, but your business stays legally responsible for meeting the requirements.
+
+Sources: [FINTRAC, Reporting electronic funds transfers to FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/eft-dt/eft-dt-eng); [FINTRAC, The 24-hour rule](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng); [FINTRAC API report submission](https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html). Checked 28 November 2026.
+
+---
+
+## Guide: FATF grey list October 2026: FINTRAC's advisory and the directives MSBs must follow
+
+URL: https://amlcanada.ca/fatf-grey-list-october-2026-fintrac-advisory-msb.html
+
+FINTRAC's FATF advisory of 27 November 2026 follows the 30 October 2026 FATF plenary, which cut the FATF grey list to 18 jurisdictions by removing Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco, and added none. For money services businesses (MSBs), the most specific obligations come from the Minister of Finance's directives on the DPRK, Iran and Russia, which make every transaction to or from those countries high risk at any amount. This post compares the three directives and lists the checks to run now.
+
+**Key points:**
+- As of 28 November 2026, the FATF grey list has 18 jurisdictions. Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco were removed on 30 October 2026, and none was added.
+- The DPRK and Iran remain subject to FATF countermeasures, and Myanmar to enhanced due diligence.
+- The DPRK, Iran and Russia directives require high-risk treatment, identity verification, due diligence and records at any amount. Only the Iran directive adds reporting to FINTRAC for every such transaction.
+- The FATF does not call for enhanced due diligence on grey-list jurisdictions. PCMLTFR s. 156(1)(c)(iii) still requires your risk assessment to consider the geographic location of your activities.
+
+### What did FINTRAC's FATF advisory of 27 November 2026 say?
+
+FINTRAC's [advisory on financial transactions related to countries identified by the FATF](https://fintrac-canafe.canada.ca/notices-avis/avs/2026-11-27-eng) follows the FATF plenary of 30 October 2026. FINTRAC issues one after every FATF plenary. It points reporting entities to the FATF's two statements of that date: the [high-risk jurisdictions subject to a call for action](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html), often called the black list, and the [jurisdictions under increased monitoring](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html), often called the grey list.
+
+The advisory contains three kinds of text, and they carry different weight:
+
+- Ministerial directives on the DPRK, Iran and Russia, issued by the Minister of Finance under s. 11.42 of the [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html). They bind you, and FINTRAC says it assesses compliance with them.
+
+- Reminders of duties already in law, such as suspicious transaction reports (STRs) and Listed Person or Entity Property Reports (LPEPRs).
+
+- Encouragements, such as enhanced customer due diligence for Myanmar. These are guidance.
+
+### Which countries are on the FATF black list?
+
+As of 28 November 2026, three jurisdictions are on the FATF list of high-risk jurisdictions subject to a call for action: the Democratic People's Republic of Korea (DPRK), Iran and Myanmar. The FATF calls for countermeasures on the DPRK and Iran and for enhanced due diligence on Myanmar. FINTRAC's advisory says the FATF maintained its position on Iran and Myanmar and reiterated its concerns about the DPRK.
+
+| Jurisdiction | FATF call (30 October 2026) | What applies in Canada |
+
+| DPRK | Countermeasures: terminate correspondent relationships with DPRK banks, close their subsidiaries or branches, and limit business relationships and financial transactions with DPRK persons. | Ministerial directive, first in force 9 December 2017; current directive in force since 22 March 2025 |
+
+| Iran | Countermeasures, including limiting business relationships or financial transactions with Iran on a risk basis, virtual asset transactions included, and prohibiting new correspondent relationships. | Ministerial directive, first in force 25 July 2020 and amended 15 February 2024; current directive in force since 15 November 2025 |
+
+| Myanmar | Enhanced due diligence proportionate to the risk, including more monitoring of the business relationship. The FATF will consider countermeasures if no further progress is made by February 2027. | No directive. The advisory sets STR, risk assessment and due diligence expectations. |
+
+Russia is on neither FATF list, and its FATF membership has been suspended since 24 February 2023. [FINTRAC's Russia guidance](https://fintrac-canafe.canada.ca/obligations/dir-rus-eng) says the Russia directive, first issued on 24 February 2024 and reissued in force since 22 March 2025, rests on findings that Russia's measures are ineffective and insufficient, and on the risk that Russia may be facilitating sanctions evasion.
+
+### Which countries are on the FATF grey list after October 2026?
+
+As of 28 November 2026, the FATF grey list has 18 jurisdictions. The [30 October 2026 statement](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html) removed Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco and named no new jurisdiction. Its list is the [19 June 2026 list](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-june-2026.html) without those four. The dates below are when each jurisdiction made its high-level political commitment to work with the FATF.
+
+| Jurisdiction | High-level political commitment |
+
+| Angola | October 2024 |
+
+| Bolivia | June 2025 |
+
+| Bosnia and Herzegovina | June 2026 |
+
+| Cameroon | June 2023 |
+
+| Haiti | June 2021 |
+
+| Iraq | June 2026 |
+
+| Kenya | February 2024 |
+
+| Kuwait | February 2026 |
+
+| Lao PDR | February 2025 |
+
+| Lebanon | October 2024 |
+
+| Nepal | February 2025 |
+
+| Papua New Guinea | February 2026 |
+
+| South Sudan | June 2021 |
+
+| Syria | February 2010 |
+
+| Venezuela | June 2024 |
+
+| Vietnam | June 2023 |
+
+| Virgin Islands (UK) | June 2025 |
+
+| Yemen | February 2010 |
+
+All action plan deadlines have expired for Cameroon, Haiti and South Sudan. Vietnam's deadlines expired in May 2025, and the FATF expects tangible improvements from it in February 2027.
+
+FINTRAC's advisory lists the same 18, naming the Virgin Islands (UK) as the British Virgin Islands.
+
+### Which countries were removed from the FATF grey list?
+
+The FATF removed four jurisdictions on 30 October 2026 because they had met the commitments in their action plans.
+
+| Jurisdiction | Deficiencies identified by the FATF | Continues to work with |
+
+| Bulgaria | October 2023 | MONEYVAL |
+
+| Côte d'Ivoire | October 2024 | GIABA |
+
+| Democratic Republic of the Congo | October 2022 | GABAC and ESAAMLG |
+
+| Monaco | June 2024 | MONEYVAL |
+
+### The DPRK, Iran and Russia directives compared
+
+Each directive applies to every person or entity referred to in s. 5 of the Act, which includes MSBs under paragraphs 5(h) and 5(h.1). Each requires you to treat every financial transaction originating from or bound for the country as high risk, whatever its amount, and to verify identity, apply due diligence and keep records. Only the Iran directive also requires you to report all such transactions to FINTRAC.
+
+The directives do not prohibit transactions. Sanctions law does: s. 5 of the [Special Economic Measures (DPRK) Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2011-167/FullText.html) bars financial services to, from or for the benefit of the DPRK or any person in the DPRK, subject to the exceptions in s. 11. Those exceptions include non-commercial remittances of less than $1,000 where a record is kept. Section 3 of the [Iran](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-165/FullText.html), [Russia](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2014-58/FullText.html) and [Myanmar](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/FullText.html) regulations bars dealings with, and financial services to, listed persons.
+
+The three directives compare as follows:
+
+| Measure | DPRK | Iran | Russia |
+
+| Treat every transaction originating from or bound for the country, regardless of amount, as high risk for the purposes of s. 9.6(3) of the Act | Yes | Yes | Yes |
+
+| Verify the identity of any person or entity requesting or benefiting from the transaction under Part 3 of the Regulations | Yes, regardless of amount | Yes, regardless of amount (the advisory says 'any client (person or entity)') | Yes, regardless of amount |
+
+| Customer due diligence with particular attention to sanctions evasion: source of funds or virtual currency, purpose, beneficial ownership or control | Yes | Yes | Yes |
+
+| Keep and retain a record, regardless of amount | Yes | Yes | Yes |
+
+| Report all such transactions to FINTRAC | No | Yes | No |
+
+| Compliance program policies and procedures to assess the sanctions evasion risk tied to the country, before any transaction originating from or bound for a foreign state, foreign entity or 5(e.1) entity | Yes | Yes | Not listed |
+
+| Correspondent banking measures for entities in s. 9.4(1) of the Act | Yes | Yes | Not listed |
+
+The compliance program measure sits in the part of the DPRK and Iran directives that applies to every s. 5 person or entity, so it applies to MSBs. The correspondent banking measures apply to the entities that s. 9.4(1) names, such as banks, credit unions and trust companies, and to those prescribed in [PCMLTFR](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html) s. 16(1). MSBs are not among them.
+
+FINTRAC's [Iran](https://fintrac-canafe.canada.ca/obligations/dir-iri-eng) and [Russia](https://fintrac-canafe.canada.ca/obligations/dir-rus-eng) guidance gives examples of a connection, such as a transaction involving the rial or the ruble. A client's Iranian or Russian passport alone does not bring a transaction within a directive, and the [DPRK guidance](https://fintrac-canafe.canada.ca/obligations/dir-dprk-eng) says that directive does not apply without a suspicion or explicit connection. For Iran, a below-threshold electronic funds transfer or virtual currency receipt goes on an EFTR or LVCTR with "IR2020" in the Ministerial Directive field. Our post on the [OFAC sanctions on eight Canadian MSBs](https://amlcanada.ca/ofac-sanctions-canadian-msbs-iran-fintrac.html) and our [ministerial directives guide](https://amlcanada.ca/fintrac-travel-rule-ministerial-directives.html) cover the Iran rules in more detail.
+
+FINTRAC's Iran and Russia guidance says failure to comply with a ministerial directive "is a very serious offence" and could result in a penalty.
+
+### What does the advisory require for Myanmar?
+
+Myanmar has no ministerial directive. FINTRAC's advisory says you must be aware of the risks of doing business with persons and entities based in or connected to Myanmar. You must determine whether to file an STR for transactions or attempted transactions to or from Myanmar, and consider the geographic location of a person's or entity's activities in your risk assessment. FINTRAC also encourages enhanced due diligence, including asking the reasons for intended transactions.
+
+The [FATF's statement](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html) says that, as part of enhanced due diligence, financial institutions should increase the degree and nature of monitoring of the business relationship to find transactions that appear unusual or suspicious. It says fraud and cyber scam activities in Myanmar remain extensive, and it asks that enhanced due diligence not disrupt or discourage remittances, humanitarian assistance or legitimate non-profit activity.
+
+AML Canada's view: if you serve Myanmar corridors, write down the monitoring rules, the extra questions staff ask and who reviews the alerts. Our guide to [transaction monitoring for MSBs](https://amlcanada.ca/fintrac-ongoing-monitoring-transaction-monitoring.html) covers rule design.
+
+### Do FATF grey list countries need enhanced due diligence?
+
+The FATF does not call for enhanced due diligence on grey-list jurisdictions. Its 30 October 2026 statement says the FATF Standards "do not envisage derisking" and asks jurisdictions to use the information in their risk analysis. It also says flows of funds for humanitarian assistance, legitimate non-profit activity and remittances should be neither disrupted nor discouraged. FINTRAC's advisory lists the grey-list countries and sets no measures for them.
+
+Canadian law already treats geography as a risk factor. [PCMLTFR](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html) s. 156(1)(c)(iii) requires your risk assessment to consider the geographic location of your activities, and s. 9.6(3) of the Act requires special measures whenever you consider the risk high. PCMLTFR s. 157 defines them as written policies and procedures for enhanced identity verification and other enhanced measures, such as more frequent ongoing monitoring.
+
+AML Canada's view: record each grey-list country you send to or receive from as a geographic factor and rate it together with the client, product and channel factors. Apply the s. 157 measures where the combined rating is high. For Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco, change the rating after you have reviewed your own transaction data for those corridors. Our guide to the [FINTRAC risk assessment for MSBs](https://amlcanada.ca/fintrac-risk-assessment-msb.html) shows how to document these factors.
+
+### Sanctions evasion and LPEPR duties the advisory repeats
+
+The advisory repeats that, since 19 August 2024, you must report to FINTRAC transactions suspected to be related to sanctions evasion, in addition to your existing reporting obligations. [FINTRAC's sanctions evasion guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/sanctions/sanctions-eng) defines the offence by reference to orders and regulations under the United Nations Act, the Special Economic Measures Act and the Sergei Magnitsky Law, and says these reports go on an STR.
+
+[FINTRAC's LPEPR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/Guide5/5-eng) says you must send FINTRAC a Listed Person or Entity Property Report immediately when you are required to make a disclosure. The disclosure duties it lists are in s. 83.1 of the Criminal Code, orders and regulations under the United Nations Act and the Special Economic Measures Act, and s. 7(2) of the Sergei Magnitsky Law. The advisory notes that the Terrorist Property Report was renamed on 2 March 2025.
+
+The advisory also asks you to consider STRs for transactions involving areas under Islamic State control, Afghanistan and the Middle East.
+
+### Checklist for MSBs after the advisory
+
+These steps are AML Canada's view of how to apply the advisory. The second column names the law or guidance each step rests on.
+
+| Area | Basis | What to do |
+
+| Geographic risk factors | PCMLTFR s. 156(1)(c)(iii) | Update the country list in your business-wide risk assessment to the 30 October 2026 FATF statements, record the date, and re-rate the four removed jurisdictions on your own data. |
+
+| Directive detection | FINTRAC Iran and Russia guidance | Flag addresses, the rial or ruble, sender, beneficiary or third-party details and, for Iran, IP geolocation that show a transaction originates from or is bound for one of the three countries. A passport or nationality alone does not bring a transaction within a directive. |
+
+| Screening | Sanctions evasion STRs; LPEPRs | Screen clients and counterparties against the Consolidated Canadian Autonomous Sanctions List and the UN Security Council list, which FINTRAC points to, and rescreen when they change. |
+
+| Transaction monitoring | FATF call on Myanmar; Act s. 9.6(3) | Add scenarios for Myanmar-linked transfers and fraud and cyber scam patterns, and monitor business relationships with Myanmar exposure more often. |
+
+| Reporting | Iran directive; FINTRAC sanctions and LPEPR guidance | Report Iran-connected transactions at any amount; for below-threshold EFTs and virtual currency receipts, select "IR2020" in the EFTR or LVCTR Ministerial Directive field. Report sanctions evasion suspicions on an STR and send LPEPRs immediately. |
+
+| Record keeping | Directives; FINTRAC Iran and Russia guidance | Keep directive records at any amount, with source of funds or virtual currency and purpose, for at least five years. |
+
+| Training | PCMLTFR s. 156(1)(d) | Brief staff and agents on the three directives, the Myanmar expectations and the updated grey list. |
+
+| Policies | FINTRAC directive guidance | Say how you learn of new directives and FATF statements and who updates the program after each FATF plenary. The FATF has named February 2027 as its next checkpoint for Myanmar and Vietnam. |
+
+The documents in our [compliance program service](https://amlcanada.ca/compliance-programs.html) include a Ministerial Directive Compliance Policy and a Business-Wide Risk Assessment.
+
+### Questions
+
+**Which countries are on the FATF grey list?** As of 28 November 2026, the grey list has 18 jurisdictions: Angola, Bolivia, Bosnia and Herzegovina, Cameroon, Haiti, Iraq, Kenya, Kuwait, Lao PDR, Lebanon, Nepal, Papua New Guinea, South Sudan, Syria, Venezuela, Vietnam, the Virgin Islands (UK) and Yemen.
+
+**Which country was recently removed from the FATF grey list?** On 30 October 2026 the FATF removed Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo and Monaco from the grey list. At the June 2026 plenary it removed Algeria and Namibia. No jurisdiction was added in October 2026.
+
+**Do Canadian MSBs have to report transactions with Iran to FINTRAC?** Yes. The Ministerial Directive on Iran requires MSBs and other reporting entities to report all transactions originating from or bound for Iran to FINTRAC, whatever the amount. The DPRK and Russia directives do not.
+
+**Can an MSB still onboard customers from these jurisdictions or send payments there?** This is general information. The advisory and the directives do not prohibit transactions; they require high-risk treatment, checks and records, and Iran transactions must be reported. Prohibitions come from sanctions law, covered above. For grey-list countries, the FATF says its standards "do not envisage derisking." AML Canada's view: banks and payment partners may set stricter rules.
+
+Sources: [FINTRAC, Advisory: Financial transactions related to countries identified by the FATF (27 November 2026)](https://fintrac-canafe.canada.ca/notices-avis/avs/2026-11-27-eng); [FATF, High-Risk Jurisdictions subject to a Call for Action (30 October 2026)](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/call-for-action-october-2026.html); [FATF, Jurisdictions under Increased Monitoring (30 October 2026)](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html); [FATF, Jurisdictions under Increased Monitoring (19 June 2026)](https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-june-2026.html); [FINTRAC, Guidance on the Ministerial Directive on the DPRK](https://fintrac-canafe.canada.ca/obligations/dir-dprk-eng); [FINTRAC, Guidance on the Ministerial Directive on Iran](https://fintrac-canafe.canada.ca/obligations/dir-iri-eng); [FINTRAC, Guidance on the Ministerial Directive on Russia](https://fintrac-canafe.canada.ca/obligations/dir-rus-eng); [FINTRAC, Report suspected sanctions evasion](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/sanctions/sanctions-eng); [FINTRAC, Reporting listed person or entity property](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/Guide5/5-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, SOR/2002-184](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html); [Special Economic Measures (Democratic People's Republic of Korea) Regulations, SOR/2011-167](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2011-167/FullText.html); [Special Economic Measures (Iran) Regulations, SOR/2010-165](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2010-165/FullText.html); [Special Economic Measures (Russia) Regulations, SOR/2014-58](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2014-58/FullText.html); [Special Economic Measures (Myanmar) Regulations, SOR/2007-285](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-285/FullText.html). Checked 28 November 2026.
 
 ---
 
@@ -8746,27 +9576,27 @@ Amounts are in Canadian dollars, or the equivalent in another currency or in vir
 
 You must report a transaction, or an attempted one, when you have reasonable grounds to suspect it's related to money laundering, terrorist financing or, since August 19, 2024, a sanctions evasion offence ([PCMLTFA section 7](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html)). A sanctions evasion offence means breaching a sanctions restriction under the United Nations Act, the Special Economic Measures Act or the Justice for Victims of Corrupt Foreign Officials Act. [FINTRAC's sanctions evasion guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/sanctions/sanctions-eng) explains how to flag these reports, and its [August 2024 notice](https://fintrac-canafe.canada.ca/notices-avis/avs/2024-08-02-eng) announced the change.
 
-There's no minimum amount. FINTRAC expects the report "as soon as practicable": somewhere between immediately and as soon as possible, with completing the STR taking priority over other tasks.
+There's no minimum amount. FINTRAC expects the report "as soon as practicable": somewhere between immediately and as soon as possible, with completing the STR taking priority over other tasks. For the full rules, see our [guide to filing an STR with FINTRAC](https://amlcanada.ca/how-to-file-str-fintrac.html).
 
 Good STRs explain why: what you saw, the indicators, and how the facts fit together. A transaction can need both an STR and another report, for example a suspicious large cash deposit.
 
 ### Large cash transaction reports (LCTR)
 
-When you receive $10,000 or more in cash, in one transaction or in several that the 24-hour rule adds together, you report it within 15 calendar days. See [FINTRAC's LCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng).
+When you receive $10,000 or more in cash, in one transaction or in several that the 24-hour rule adds together, you report it within 15 calendar days. See [FINTRAC's LCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng). For the full rules, see our [guide to the large cash transaction report](https://amlcanada.ca/large-cash-transaction-report-canada.html).
 
 ### Electronic funds transfer reports (EFTR)
 
-International electronic funds transfers of $10,000 or more, sent or finally received, in one transfer or in several that the 24-hour rule adds together, are reported within 5 working days.
+International electronic funds transfers of $10,000 or more, sent or finally received, in one transfer or in several that the 24-hour rule adds together, are reported within 5 working days. For the full rules, see our [guide to FINTRAC EFT reporting](https://amlcanada.ca/fintrac-eft-reporting.html). Higher-volume reporters send these reports through FINTRAC's API, which our [reporting software](https://amlcanada.ca/fintrac-reporting-software.html) submits to.
 
 ### Large virtual currency transaction reports (LVCTR)
 
-When you receive virtual currency worth $10,000 or more, in one transaction or in several that the 24-hour rule adds together, you report it within 5 working days after the day you receive it. A working day is Monday to Friday, excluding public holidays.
+When you receive virtual currency worth $10,000 or more, in one transaction or in several that the 24-hour rule adds together, you report it within 5 working days after the day you receive it. A working day is Monday to Friday, excluding public holidays. For the full rules, see our [guide to the large virtual currency transaction report](https://amlcanada.ca/large-virtual-currency-transaction-report.html).
 
 ### The 24-hour rule
 
 The 24-hour rule stops threshold reporting being avoided by splitting transactions. For cash and virtual currency, when you know that two or more transactions of the same type, totalling $10,000 or more within a 24-hour window, were conducted by the same person or entity, on behalf of the same person or entity, or for the same beneficiary, you report them together. The individual transactions can be any amount. Electronic funds transfers and casino disbursements have their own aggregation rules.
 
-FINTRAC uses a static 24-hour window: you set fixed 24-hour periods, for example 9 a.m. one day to 8:59 a.m. the next. If a client gives you $6,000 in cash at 10 a.m. and another $5,000 at 3 p.m. in the same window, you file one LCTR for $11,000. Your systems need to add these up. [FINTRAC's 24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng) has more examples.
+FINTRAC uses a static 24-hour window: you set fixed 24-hour periods, for example 9 a.m. one day to 8:59 a.m. the next. If a client gives you $6,000 in cash at 10 a.m. and another $5,000 at 3 p.m. in the same window, you file one LCTR for $11,000. Your systems need to add these up. [FINTRAC's 24-hour rule guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/24hour/1-eng) has more examples. For the full rules, see our [guide to the FINTRAC 24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html).
 
 ### Listed person or entity property reports
 

@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Software per le segnalazioni a FINTRAC per MSB | AML Canada</title>
+<title>Software per le segnalazioni a FINTRAC e invio via API | AML Canada</title>
 <meta content="Software per le segnalazioni a FINTRAC per STR, LCTR, EFTR, LVCTR e CDR: importazione dei dati, verifiche della regola delle 24 ore, convalida, approvazione secondo il principio dei quattro occhi (maker-checker) e invio tramite API." name="description"/>
 <link href="https://amlcanada.ca/it/fintrac-reporting-software.html" rel="canonical"/>
-<meta content="Software per le segnalazioni a FINTRAC per MSB | AML Canada" property="og:title"/>
+<meta content="Software per le segnalazioni a FINTRAC e invio via API | AML Canada" property="og:title"/>
 <meta content="Software per le segnalazioni a FINTRAC per STR, LCTR, EFTR, LVCTR e CDR: importazione dei dati, verifiche della regola delle 24 ore, convalida, approvazione secondo il principio dei quattro occhi (maker-checker) e invio tramite API." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://amlcanada.ca/it/fintrac-reporting-software.html" property="og:url"/>
@@ -256,7 +256,7 @@
 <li><strong>Sistema di segnalazione web di FINTRAC (FINTRAC Web Reporting System).</strong> Inserisce e invia le segnalazioni una alla volta in un browser. Secondo FINTRAC è pensato per le imprese con volumi di segnalazione più bassi.</li>
 <li><strong>Invio delle segnalazioni tramite API di FINTRAC (FINTRAC API report submission).</strong> Una connessione da sistema a sistema che invia i dati delle segnalazioni direttamente a FINTRAC, pensata per le imprese con volumi più elevati.</li>
 </ul>
-<p>I vecchi sistemi batch sono in fase di dismissione. I periodi di transizione di FINTRAC per il passaggio all'API delle segnalazioni ad alto volume si sono conclusi il 6 novembre 2023 per le LCTR e le LVCTR, il 3 luglio 2024 per le STR e il 22 agosto 2024 per le EFTR e le segnalazioni di erogazioni dei casinò (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, verificato il 15 novembre 2026).</p>
+<p>I vecchi sistemi batch vengono dismessi. I periodi di transizione di FINTRAC per spostare sull'API le segnalazioni a volumi elevati si sono conclusi il 6 novembre 2023 per LCTR e LVCTR, il 3 luglio 2024 per le STR e il 22 agosto 2024 per le EFTR e le segnalazioni di erogazioni dei casinò (<a href="https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng" rel="noopener">FINTRAC, API report submission</a>, verificato il 15 novembre 2026). La nostra <a href="fintrac-api-report-submission.html">guida all'invio delle segnalazioni a FINTRAC tramite API</a> tratta iscrizione e validazione, e la <a href="fintrac-24-hour-rule.html">guida alla regola delle 24 ore</a> tratta l'aggregazione.</p>
 </section>
 <section class="legal-sec guide-sec" id="three-ways">
 <h2>Tre modi per presentare segnalazioni a FINTRAC</h2>
@@ -323,7 +323,7 @@
 <h2>Che cosa cercare in un software per le segnalazioni a FINTRAC</h2>
 <p>Qualunque prodotto valuti, queste sono le domande che contano per le segnalazioni a FINTRAC:</p>
 <ul>
-<li><strong>Copertura delle segnalazioni.</strong> Copre le segnalazioni che Lei presenta: STR, LCTR, EFTR, LVCTR e, per i casinò, le segnalazioni di erogazioni dei casinò? Le segnalazioni di beni di persone o entità inserite negli elenchi si presentano su carta.</li>
+<li><strong>Copertura delle segnalazioni.</strong> Copre le segnalazioni che Lei presenta: <a href="how-to-file-str-fintrac.html">STR</a>, <a href="large-cash-transaction-report-canada.html">LCTR</a>, <a href="fintrac-eft-reporting.html">EFTR</a>, <a href="large-virtual-currency-transaction-report.html">LVCTR</a> e, per i casinò, le segnalazioni di erogazioni dei casinò? Le segnalazioni di beni di persone o entità inserite negli elenchi si presentano su carta.</li>
 <li><strong>Regola delle 24 ore.</strong> Applica la regola per ciascun tipo di segnalazione e mostra quali operazioni ha raggruppato, così che il Suo team possa confermarle?</li>
 <li><strong>Validazione.</strong> Controlla i campi obbligatori e quelli obbligatori se applicabili prima dell'invio, e distingue gli avvisi dagli errori bloccanti, come fa la validazione di FINTRAC?</li>
 <li><strong>Traccia delle approvazioni.</strong> È possibile dimostrare chi ha preparato, rivisto, approvato e inviato ogni segnalazione, e quando?</li>
@@ -400,10 +400,22 @@
 <div class="wrap">
 <h2 id="gm-title">Guide sull'argomento</h2>
 <div class="gcard-grid">
-<a class="gcard" data-reveal="" href="fintrac-reporting-requirements.html">
+<a class="gcard" data-reveal="" href="how-to-file-str-fintrac.html">
 <span class="gcard-tag">Segnalazioni</span>
-<h3>Segnalazioni a FINTRAC per le MSB: quale segnalazione e quando</h3>
-<p>Le imprese di servizi monetari segnalano a FINTRAC operazioni sospette, operazioni in contanti di importo elevato, trasferimenti internazionali, ricezioni di valuta virtuale di importo elevato e beni di persone inserite negli elenchi. Ogni segnalazione ha un proprio presupposto e una propria scadenza.</p>
+<h3>Come presentare una segnalazione di operazione sospetta a FINTRAC</h3>
+<p>Per presentare una segnalazione di operazione sospetta a FINTRAC, Lei completa la Sua valutazione, conferma di avere fondati motivi di sospetto e poi invia la segnalazione non appena possibile tramite il FINTRAC Web Reporting System, l'invio via API di FINTRAC oppure, se non può segnalare per via elettronica, su carta. Il modulo ha sei sezioni, e due di esse sono la Sua descrizione scritta.</p>
+<span class="link-ink">Leggi la guida <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="fintrac-api-report-submission.html">
+<span class="gcard-tag">Segnalazioni</span>
+<h3>Segnalazioni a FINTRAC tramite API: come funziona l'invio delle segnalazioni via API</h3>
+<p>Le segnalazioni a FINTRAC tramite API sono una connessione sicura da sistema a sistema che invia i dati delle segnalazioni direttamente a FINTRAC. Accetta le segnalazioni di operazioni sospette, di operazioni in contanti di importo elevato, di operazioni in valuta virtuale di importo elevato, di bonifici elettronici e di erogazioni dei casinò, e FINTRAC la destina alle imprese con volumi di segnalazione più elevati.</p>
+<span class="link-ink">Leggi la guida <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="large-cash-transaction-report-canada.html">
+<span class="gcard-tag">Operazioni in contanti di importo elevato</span>
+<h3>Segnalazione di operazioni in contanti di importo elevato in Canada: come presentare una LCTR</h3>
+<p>Una segnalazione di operazioni in contanti di importo elevato in Canada si presenta a FINTRAC quando Lei riceve 10.000 $ o più in contanti in un'unica operazione, o in più operazioni collegate dalla regola delle 24 ore. Deve presentarla entro 15 giorni di calendario dal giorno in cui riceve i contanti e conservarne una copia per almeno 5 anni.</p>
 <span class="link-ink">Leggi la guida <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
 </a>
 </div>
