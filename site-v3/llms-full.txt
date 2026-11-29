@@ -1638,6 +1638,134 @@ Sources: [FINTRAC MSB registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng
 
 ---
 
+## Guide: Consumer-driven banking accreditation: what registered PSPs need to know
+
+URL: https://amlcanada.ca/consumer-driven-banking-accreditation-psp-bank-of-canada.html
+
+Payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA) can apply to join Canada's consumer-driven banking framework through a streamlined route under section 17 of the Consumer-Driven Banking Act. The Bank of Canada described that route in draft guidelines it published for consultation on 2 November 2026. A PSP that applies would still need an independent security confirmation, compliance with the technical standard, insurance or a comparable guarantee, and a policy for assessing the integrity and good character of the people with significant responsibility for its consumer-driven banking activities. Comments are due by 8 December 2026.
+
+**Key points:**
+- The Bank of Canada is consulting on two draft accreditation guidelines under the Consumer-Driven Banking Act until 8 December 2026.
+- PSPs registered under the RPAA can apply through a streamlined pathway and must remain registered PSPs once accredited.
+- Applicants need a place of business in Canada, an independent third party's confirmation of their security safeguards, compliance with the technical standard, insurance or a comparable guarantee, and an integrity and good character policy.
+- On 13 November 2026 the Minister of Finance designated FDX, acting through its FDX Canada Council, as the technical standards body and OBSI as the external complaints body.
+
+### What did the Bank of Canada publish?
+
+On 2 November 2026 the Bank of Canada [launched a consultation](https://www.bankofcanada.ca/2026/11/bank-of-canada-launches-consultation-on-draft-supervisory-guidelines-related-to-accreditation/) on draft supervisory guidelines related to accreditation under the [Consumer-Driven Banking Act](https://laws-lois.justice.gc.ca/eng/acts/C-36.78/FullText.html) (CDBA). The Bank says more draft guidelines will follow.
+
+The [consultation page](https://www.bankofcanada.ca/regulatory-oversight/consumer-driven-banking/consultation-on-draft-supervisory-guidelines-for-consumer-driven-banking-supervision/) links two drafts, both dated October 2026:
+
+- [Participating entity accreditation application requirements](https://www.bankofcanada.ca/wp-content/uploads/2026/10/Participating-entity-accreditation-application-requirements-under-the-Consumer-Driven-Banking-Act.pdf), which covers financial institutions, registered PSPs and other entities such as corporations, trusts, partnerships and funds.
+
+- [Third-party service provider accreditation application requirements](https://www.bankofcanada.ca/wp-content/uploads/2026/10/Third-party-service-provider-accreditation-application-requirements-under-the-Consumer-Driven-Banking-Act.pdf), which covers providers that work for a participating entity.
+
+The CDBA received royal assent in March 2026, and the Department of Finance published [proposed Consumer-Driven Banking Regulations](https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html) (CDBR) in the Canada Gazette, Part I, on 27 June 2026. The framework lets individuals and businesses share their financial data with accredited service providers they choose. The regulatory impact statement says about nine million Canadians now share their banking credentials through screen scraping. The framework is meant to address the risks of that practice.
+
+### Which accreditation pathway applies to a PSP?
+
+The participating entity draft sets out three pathways, and third-party service providers have a separate accreditation under their own draft. A PSP registered under the RPAA uses the streamlined pathway in section 17 of the CDBA and sections 4 and 5 of the CDBR.
+
+| Applicant | Pathway | Legal basis |
+
+| PSP registered under the RPAA | Streamlined accreditation for registered PSPs | CDBA s. 17; CDBR ss. 4 and 5 |
+
+| Federal financial institution not listed in the Schedule to the CDBA, or a provincial financial institution | Streamlined accreditation for financial institutions | CDBA s. 15; CDBR s. 3 |
+
+| Other entity, such as a corporation, trust, partnership or fund | Standard (non-streamlined) accreditation | CDBA s. 19; CDBR ss. 6 and 7 |
+
+| Third-party service provider | Separate accreditation as an accredited third-party service provider (ATPSP) | CDBA s. 32(1); CDBR s. 14(1) |
+
+The PSP pathway depends on your RPAA status. Once accredited, a registered PSP must continue to be a registered PSP and keep meeting the requirements in paragraphs 5(1)(a), (d) and (e) of the CDBR. If you are not yet registered, start with our [RPAA registration service](https://amlcanada.ca/rpaa-registration.html) or the guide on [who must register as a PSP](https://amlcanada.ca/who-must-register-psp-rpaa.html).
+
+A third-party service provider must be accredited if it obtains or manages consumer consent, confirms or manages consumer authentication, or provides or receives consumer data on behalf of a participating entity.
+
+### What does a PSP need to show to be accredited?
+
+The draft lists five requirements for the streamlined pathway, and each needs supporting evidence in the application.
+
+### Place of business in Canada
+
+You declare that you have a place of business in Canada and give its civic address. The Bank may treat any of these as enough: a physical location in Canada, which can be a home office; incorporation under federal or provincial law; or employees, agents or mandataries in Canada.
+
+### Security safeguards confirmed by an independent third party
+
+A sufficiently skilled independent third party must confirm that you have implemented the security safeguards in section 37 of the CDBR. That party should be recognized by an established industry or professional body to perform cyber security assessments. The confirmation should rest on an assessment completed within the 12 months before you apply. For each section 37 requirement it should name the standard or method used, describe the scope, list material limitations and state whether the requirement is met. The draft says ISO 27001 certifications, SOC reports and assessments based on the NIST Cybersecurity Framework may provide evidence for certain safeguards.
+
+### Technical standard
+
+You must show that you comply with the technical standard referred to in section 125 of the CDBA. The draft was written before a technical standards body was designated, and the Bank says it will add guidance on this requirement once one is designated. The designation was made on 13 November 2026, as set out below.
+
+### Insurance or a comparable guarantee
+
+The Bank expects professional indemnity insurance and cyber insurance, or comparable guarantees with equivalent protection. Coverage should not exclude privacy or data-related incidents or losses from your consumer-driven banking activities. You are expected to document a methodology for setting the coverage amount, review it periodically, and file a copy of the policy with a written statement explaining why the coverage is enough.
+
+### Integrity and good character policy
+
+An entity applicant needs a policy, approved by senior management, to assess and regularly reassess the integrity and good character of the individuals with significant responsibility for its consumer-driven banking activities. These generally include senior executives and board members. They generally also include the individuals designated under section 80 of the CDBA for security safeguards and under paragraph 105(1)(b) for complaint handling. At a minimum the policy should consider criminal history, professional disciplinary history, regulatory or government investigations, and insolvency or bankruptcy history, and it must require those individuals to report changes in their circumstances.
+
+### How will the application process work?
+
+Applications go through a consumer-driven banking web application with an accreditation fee. The proposed regulations set the fee at $2,500, adjusted for inflation each year and rounded to the nearest $100. The draft guidelines set out these steps and time limits:
+
+- The Bank checks that the application is complete, sends a copy to the Minister of Finance and starts its review.
+
+- The Minister has 60 days to decide whether a national security review is needed, and may extend that by further 60-day periods. The Bank cannot accredit you in the meantime.
+
+- A national security review must finish within 180 days, with possible 180-day extensions. You have 30 days to answer the Minister's information requests.
+
+- If the Bank refuses accreditation, you have 30 days to request a review. The Governor's delegate decides within 120 days, and that decision can be appealed to the Federal Court.
+
+Accredited applicants are added to a public registry. The regulations would come into force in stages fixed by the Governor in Council, starting with accreditation.
+
+### Who are the technical standards and complaints bodies?
+
+The [Canada Gazette, Part I, of 21 November 2026](https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/notice-avis-eng.html) published two designations made by the Minister of Finance on 13 November 2026:
+
+- Financial Data Exchange Inc., acting through its FDX Canada Council, is the technical standards body responsible for the technical standard used for data sharing under the CDBA.
+
+- The Ombudsman for Banking Services and Investments (OBSI) is the external complaints body under subsection 114(1) of the CDBA.
+
+As of 29 November 2026, the Bank's consultation page lists only the two accreditation drafts.
+
+### What can a PSP prepare now?
+
+These steps are AML Canada's reading of the drafts for a registered PSP that is considering accreditation. The requirements may change when the guidelines and regulations are final.
+
+| Area | Basis in the draft | What to do |
+
+| RPAA status | Ongoing requirement to remain a registered PSP | Confirm your registration and keep your risk management and safeguarding frameworks current. |
+
+| Security evidence | CDBR s. 37; confirmation within 12 months | Map your current ISO 27001, SOC or NIST work to each section 37 safeguard and plan when an independent assessor would sign off. |
+
+| Technical standard | CDBA s. 125 | Follow the technical standard from FDX Canada Council and the Bank's guidance on how to show compliance. |
+
+| Insurance | Professional indemnity and cyber cover | Check your policies for privacy or data exclusions and write down how you would size the coverage. |
+
+| People | Integrity and good character policy | List who would have significant responsibility, including the security and complaints designates, and draft the assessment and reassessment process. |
+
+| Vendors | ATPSP accreditation | Identify any provider that would handle consent, authentication or data for you, as it would need its own accreditation. Our guide on RPAA outsourcing risk covers how to manage third parties now. |
+
+| Feedback | Consultation closes 8 December 2026 | Send comments by email with the subject line "Consumer-driven banking draft supervisory guidelines related to accreditation consultation" and name the section of the draft each comment relates to. |
+
+Our [RPAA compliance program service](https://amlcanada.ca/rpaa-compliance-program.html) covers the RPAA frameworks the streamlined pathway relies on.
+
+### Questions
+
+**Do RPAA-registered PSPs have to join the consumer-driven banking framework?** This is general information. The draft guidelines describe accreditation as something entities choose to apply for, and the Bank's consultation asks whether anything in the drafts could discourage voluntary participation. A registered PSP that wants to take part can use the streamlined pathway.
+
+**How much will consumer-driven banking accreditation cost?** The proposed Consumer-Driven Banking Regulations set a one-time accreditation fee of $2,500 per application, adjusted for inflation each year and rounded to the nearest $100. Participating entities would also pay a separate annual assessment fee. The Bank says more information on fees is forthcoming.
+
+**Can a PSP apply for accreditation now?** The Bank's pages and the proposed regulations give no date. The regulations would come into force when the relevant parts of the CDBA are brought into force by order of the Governor in Council, starting with the accreditation requirements. The Bank says details of the application process are forthcoming.
+
+**Does an ISO 27001 certificate meet the security requirement?** Not by itself, on the draft's wording. The draft says ISO 27001 certifications, SOC reports and NIST-based assessments may provide evidence for certain safeguards. The independent third party's confirmation should still address each requirement in section 37 of the CDBR and, where it relies on another framework, explain why that is a sufficient basis.
+
+**Who sets the technical standard for consumer-driven banking in Canada?** On 13 November 2026 the Minister of Finance designated Financial Data Exchange Inc., acting through its FDX Canada Council, as the technical standards body under section 125 of the CDBA. The notice appeared in the Canada Gazette, Part I, on 21 November 2026.
+
+Sources: [Bank of Canada, Consultation on draft supervisory guidelines related to accreditation (2 November 2026)](https://www.bankofcanada.ca/2026/11/bank-of-canada-launches-consultation-on-draft-supervisory-guidelines-related-to-accreditation/); [Bank of Canada, Consultation on draft supervisory guidelines for consumer-driven banking supervision](https://www.bankofcanada.ca/regulatory-oversight/consumer-driven-banking/consultation-on-draft-supervisory-guidelines-for-consumer-driven-banking-supervision/); [Bank of Canada, Participating entity accreditation application requirements under the CDBA (draft, October 2026)](https://www.bankofcanada.ca/wp-content/uploads/2026/10/Participating-entity-accreditation-application-requirements-under-the-Consumer-Driven-Banking-Act.pdf); [Bank of Canada, Third-party service provider accreditation application requirements under the CDBA (draft, October 2026)](https://www.bankofcanada.ca/wp-content/uploads/2026/10/Third-party-service-provider-accreditation-application-requirements-under-the-Consumer-Driven-Banking-Act.pdf); [Bank of Canada, Consumer-driven banking](https://www.bankofcanada.ca/regulatory-oversight/consumer-driven-banking/); [Canada Gazette, Part I, Proposed Consumer-Driven Banking Regulations (27 June 2026)](https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html); [Canada Gazette, Part I, Government notices: FDX and OBSI designations (21 November 2026)](https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/notice-avis-eng.html); [Consumer-Driven Banking Act](https://laws-lois.justice.gc.ca/eng/acts/C-36.78/FullText.html). Checked 29 November 2026.
+
+---
+
 ## Guide: How to file a suspicious transaction report with FINTRAC
 
 URL: https://amlcanada.ca/how-to-file-str-fintrac.html
