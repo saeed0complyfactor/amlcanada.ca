@@ -23,6 +23,106 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-01 Bill S-8 (Combatting Financial Crimes and Drug Trafficking Act)
+# Update post. Facts checked 1 December 2026 against the Department of Finance news release and backgrounder of
+# 3 November 2026, LEGISinfo for Bill S-8 (45-1), the first reading text of Bill S-8, the PCMLTFA (current to
+# 2026-11-12) and the Interpretation Act s. 5(4).
+S8_NR = "https://www.canada.ca/en/department-finance/news/2026/11/canada-minister-champagne-table-legislation-cracking-down-on-financial-crime-and-the-illicit-use-of-mail.html"
+S8_BG = "https://www.canada.ca/en/department-finance/news/2026/11/protecting-canadians-from-financial-crimes-and-safeguarding-the-integrity-of-the-financial-and-postal-systems.html"
+S8_LEGIS = "https://www.parl.ca/legisinfo/en/bill/45-1/s-8"
+S8_TEXT = "https://www.parl.ca/documentviewer/en/45-1/bill/S-8/first-reading"
+S8_REGREG = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-121/FullText.html"
+S8_INTERP = "https://laws-lois.justice.gc.ca/eng/acts/I-21/page-1.html"
+
+POSTS["bill-s-8-msb-registration-changes-canada.html"] = dict(
+    checked="1 December 2026",
+    title="Bill S-8: What Canada's New AML Bill Means for MSBs | AML Canada",
+    desc="Bill S-8 would add FINTRAC refusal grounds, a 90-day start-up filing, ministerial review powers and criminal record checks for 5% owners of Canadian MSBs.",
+    crumb="Bill S-8 and MSBs",
+    h1="Bill S-8: what the Combatting Financial Crimes and Drug Trafficking Act means for MSBs",
+    lede="Bill S-8, the Combatting Financial Crimes and Drug Trafficking Act, would tighten FINTRAC registration for money services businesses (MSBs). It adds new grounds to refuse or revoke a registration, requires newly registered MSBs to tell FINTRAC within 90 days whether they have started operating and which accounts they use, gives the Minister of Finance power to review registrations, and lowers the ownership threshold for criminal record checks from 20% to 5%. The government introduced the bill in the Senate on 3 November 2026. As of 1 December 2026 it is at committee stage in the Senate and is not yet law.",
+    label="Update · Regulation",
+    service="msb-registration.html",
+    also=["compliance-programs.html", "outsourced-compliance-officer.html"],
+    kind="update",
+    date="2026-12-01",
+    takeaways=["Bill S-8 had first reading in the Senate on 3 November 2026 and went to the Standing Senate Committee on Banking, Commerce and the Economy on 26 November 2026. It has not reached the House of Commons.",
+               "FINTRAC would have to deny an application or revoke a registration if it has reasonable grounds to believe an MSB gave false or misleading information, including by omission.",
+               "A newly registered MSB would have 90 days to tell FINTRAC whether it has started any registered activity and to list the accounts it uses for MSB services. If by then it has not started any registered activity or has not given the account details, it is deemed to have ceased all of its registered activities.",
+               "Criminal record checks would cover anyone who owns or controls 5% or more of an MSB, down from 20%. That change and the 90-day filing would start 90 days after royal assent."],
+    sections=[
+        ("what", "What is Bill S-8?", f"""          <p>Bill S-8 is a Senate government bill. Its short title is the Combatting Financial Crimes and Drug Trafficking Act. The Department of Finance <a href="{S8_NR}" rel="noopener">announced the bill on 3 November 2026</a>, the day it received first reading in the Senate.</p>
+          <p>Part 1 of the <a href="{S8_TEXT}" rel="noopener">bill</a> amends the Proceeds of Crime (Money Laundering) and Terrorist Financing Act (PCMLTFA) and three sets of regulations made under it. The Department's <a href="{S8_BG}" rel="noopener">backgrounder</a> lists five measures, covering MSBs, crypto ATMs, large cash transactions, the mail system and information sharing.</p>
+          <p>The backgrounder says Canada's 2025 National Risk Assessment finds MSBs "highly vulnerable" to money laundering and terrorist financing.</p>
+          <p>According to <a href="{S8_LEGIS}" rel="noopener">LEGISinfo</a>, the Senate completed second reading on 26 November 2026 and referred the bill to the Standing Senate Committee on Banking, Commerce and the Economy the same day. Report stage, third reading and every House of Commons stage are still ahead, and the bill can be amended at any of them.</p>"""),
+        ("registration", "How would Bill S-8 change FINTRAC registration?", f"""          <p>Section 11.11 of the <a href="{L_PCMLTFA}" rel="noopener">PCMLTFA</a> lists who is not eligible to register with FINTRAC. Clause 11 of the bill adds five grounds:</p>
+          <ul>
+            <li>a person or entity named in a ministerial directive under new section 11.206 that, if reviewed, the Minister has confirmed;</li>
+            <li>a payment service provider refused or revoked under the Retail Payment Activities Act for national security reasons;</li>
+            <li>a person or entity subject to a compliance order under subsection 73.17(1) of the PCMLTFA that is not making substantial progress in meeting its terms;</li>
+            <li>a person or entity whose application was denied, or whose registration was revoked, and that has not remedied the reason;</li>
+            <li>a person or entity acting on behalf of, or in concert with, someone in the previous group.</li>
+          </ul>
+          <p>The backgrounder says the goal of these changes is to prevent "the registration and re-registration of non-compliant and criminal MSBs". The bill also says FINTRAC shall deny an application, or revoke a registration, if it has reasonable grounds to believe the applicant gave false or misleading information, including by omission. Our guide on <a href="msb-registration-refused-revoked.html">MSB registration refusals and revocations</a> explains how the current process works.</p>
+          <p>The bill adds an item to Schedule 1 of the <a href="{S8_REGREG}" rel="noopener">Registration Regulations</a>. Applicants would give any licence, registration or authorization number issued to them by a federal or provincial body that supervises, regulates or licenses them.</p>"""),
+        ("start-up", "What would newly registered MSBs have to tell FINTRAC?", f"""          <p>New sections 11.191 to 11.193 add duties after registration:</p>
+          <ul>
+            <li>Within 90 days after registration, confirm whether you have started any of the activities you registered for.</li>
+            <li>Within the same 90 days, give the name, address, account number and branch or transit number of every financial entity, and every entity outside Canada that provides financial services, where you hold an account used to provide MSB services.</li>
+            <li>Within 90 days, give FINTRAC a list of the registered activities you are carrying out.</li>
+            <li>At least 30 days before you start an activity that requires registration but is not in your registration, notify FINTRAC.</li>
+          </ul>
+          <p>If an MSB has not started any registered activity, or has not given the account details, by the deadline, it is deemed to have ceased all of its registered activities. FINTRAC can extend the deadline if it is satisfied that the business is making substantial progress towards starting. False or misleading information in these filings, or in a change filed under section 11.2, would lead to revocation.</p>
+          <p>Under the amended AMP Regulations, missing the 90-day confirmation or account details would be a serious violation, and the activity list and 30-day notice would be minor ones. Our guide on <a href="how-to-register-msb-canada.html">how to register an MSB</a> covers the steps up to registration.</p>"""),
+        ("minister", "What new powers would the Minister of Finance have?", f"""          <p>New section 11.202 lets the Minister review an application or a registration "for reasons related to national security or to safeguarding the integrity of Canada's financial system". The amended Registration Regulations would set the review period at 180 days, which the Minister can extend by further 180-day periods. The Minister could also:</p>
+          <ul>
+            <li>require more information from an applicant or registered MSB;</li>
+            <li>require undertakings, impose conditions, or direct a business to take or stop taking measures, including by temporary order;</li>
+            <li>direct FINTRAC that a person or entity is not eligible for registration;</li>
+            <li>direct FINTRAC to suspend consideration of all registration and renewal applications, or those from a specified class, for a set period.</li>
+          </ul>
+          <p>A business refused or revoked because of a ministerial directive could apply to the Minister for a review within 30 days. A refusal tied to the Retail Payment Activities Act ground would have neither review, and refusals on other grounds would still go to FINTRAC's Director. People designated by the Minister could examine records, and enter places where they believe relevant records are kept, to check compliance with undertakings, conditions and orders.</p>
+          <p>The backgrounder says the bill would also let the Minister require enhanced due diligence on, or limit or prohibit, certain domestic transactions in prescribed circumstances. Our guide to <a href="fintrac-travel-rule-ministerial-directives.html">ministerial directives</a> covers the ones in force.</p>"""),
+        ("ownership", "What changes for owners and criminal record checks?", f"""          <p>Today an MSB entity applying for registration must file criminal record documents for its chief executive officer, president, directors and each person who owns or controls, directly or indirectly, 20% or more of the entity or its shares (PCMLTFA paragraph 11.12(1)(c)). Clause 35 of the bill replaces "20%" with "5%" in that paragraph, in the ineligibility ground in paragraph 11.11(1)(e) and in the agent checks in paragraph 9.93(2)(b). Clause 42 makes the same change in the Registration Regulations.</p>
+          <p>An MSB with several minority investors would need documents for more people, and so would an MSB that reviews the owners of its agents. Our guide on <a href="fintrac-msb-change-of-ownership.html">FINTRAC MSB change of ownership</a> covers how ownership changes are reported now.</p>"""),
+        ("cash-atm", "How do the cash and crypto ATM measures affect MSBs?", f"""          <p>New section 77.5 would make it an offence for a person or entity engaged in a business to accept a cash payment, donation or deposit of $10,000 or more in a single transaction or in a prescribed series of related transactions. The exceptions cover banks, credit unions, trust and loan companies, certain government entities, and anything prescribed by regulation. MSBs are not on that list, so their position will depend on the regulations. MSBs file <a href="large-cash-transaction-report-canada.html">large cash transaction reports</a> for cash of $10,000 or more today.</p>
+          <p>Anyone operating a crypto ATM would have to keep records and verify identity for each transaction, except in prescribed circumstances, cap each person or entity at $1,000 per machine in 24 consecutive hours, report each machine transaction to FINTRAC within 15 days, and give FINTRAC details of each machine, such as its location and the source of its cash. Operating a crypto ATM without a licence from the province where it is located, or knowingly hosting one or loading or collecting its cash, would become an offence 18 months after royal assent, with fines of up to $5,000,000 and up to five years in prison on indictment.</p>"""),
+        ("timeline", "When would the changes apply?", f"""          <p>Section 51 of the bill staggers the start dates. Under <a href="{S8_INTERP}" rel="noopener">subsection 5(4) of the Interpretation Act</a>, provisions without a later date take effect on royal assent.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">When</th><th scope="col">What starts</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Royal assent</th><td>New ineligibility grounds, ministerial powers, denial for false information</td></tr>
+              <tr><th scope="row">90 days after</th><td>Start-up filings, 30-day notice, 5% threshold, licence numbers, crypto ATM records, identity checks and $1,000 limit</td></tr>
+              <tr><th scope="row">180 days after</th><td>Crypto ATM transaction reports and machine details</td></tr>
+              <tr><th scope="row">18 months after</th><td>Unlicensed crypto ATM offence</td></tr>
+              <tr><th scope="row">Order in council</th><td>$10,000 cash offence and third-party cash deposit ban</td></tr>
+            </tbody>
+          </table></div>"""),
+        ("prepare", "What can MSBs do now?", """          <p>These steps are AML Canada's reading of the bill as introduced, which may still be amended.</p>
+          <ul>
+            <li>Map your ownership chain down to 5% and identify who would need a criminal record document.</li>
+            <li>Check that your FINTRAC registration details are complete and current, since an omission could become a ground for revocation.</li>
+            <li>If you are registering, plan to start a registered activity and have your MSB account details ready within 90 days.</li>
+            <li>If you accept cash of $10,000 or more, watch for the regulations under section 77.5.</li>
+          </ul>
+          <p>Our <a href="msb-registration.html">MSB registration service</a> covers FINTRAC applications and change filings.</p>"""),
+    ],
+    faqs=[("Is Bill S-8 law yet?", "No. As of 1 December 2026, Bill S-8 has passed second reading in the Senate and is before the Standing Senate Committee on Banking, Commerce and the Economy. It still needs report stage and third reading in the Senate, all stages in the House of Commons, and royal assent."),
+          ("Would Bill S-8 ban MSBs from accepting $10,000 or more in cash?", "The bill makes it an offence for a person or entity engaged in a business to accept a cash payment, donation or deposit of $10,000 or more. The exceptions name banks, credit unions, trust and loan companies and certain government entities, not MSBs, but regulations can exempt other persons, entities or classes of payment. The offence starts on a date set by order in council."),
+          ("Who would need a criminal record check under Bill S-8?", "For an MSB entity, the chief executive officer, the president, the directors and each person who owns or controls, directly or indirectly, 5% or more of the entity or its shares. The current threshold is 20%."),
+          ("What happens if a new MSB does not start operating within 90 days?", "Under proposed section 11.191, an MSB that has not started any registered activity, or has not given FINTRAC the details of the accounts it uses for MSB services, within 90 days after registration is deemed to have ceased all registered activities. FINTRAC can extend the deadline if the business is making substantial progress."),
+          ("Could the Minister of Finance cancel an MSB's registration?", "Not directly. The Minister could issue a directive that makes a person or entity ineligible for registration for reasons related to national security or the integrity of Canada's financial system, for failing to comply with an information request, undertaking, condition or order, or for giving the Minister false or misleading information. FINTRAC would then deny the application or revoke the registration, and the business could ask the Minister for a review within 30 days.")],
+    sources=[("Department of Finance Canada, news release on Bill S-8 (3 November 2026)", S8_NR),
+             ("Department of Finance Canada, Backgrounder: Protecting Canadians from financial crimes (3 November 2026)", S8_BG),
+             ("Parliament of Canada, LEGISinfo: Bill S-8 (45th Parliament, 1st session)", S8_LEGIS),
+             ("Bill S-8, first reading text (3 November 2026)", S8_TEXT),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act", L_PCMLTFA),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations", L_PCMLTFR),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations", S8_REGREG),
+             ("Interpretation Act, section 5", S8_INTERP)],
+    related=["msb-registration-refused-revoked.html", "fintrac-msb-change-of-ownership.html", "fintrac-travel-rule-ministerial-directives.html"],
+)
+
 # ------------------------------------------------------------------ 2026-11-29 Consumer-driven banking accreditation (Bank of Canada drafts)
 # Update post. Facts checked 29 November 2026 against the Bank of Canada news item of 2 November 2026, its consultation
 # page, the two draft accreditation guidelines (October 2026 PDFs), the proposed Consumer-Driven Banking Regulations
