@@ -27,7 +27,7 @@ F_F2R = "https://fintrac-canafe.canada.ca/reporting-declaration/info/f2r-eng"
 F_API = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng"
 F_DIR = "https://fintrac-canafe.canada.ca/obligations/directives-eng"
 F_RBA = "https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/rba/rba-eng"
-B_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+B_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 B_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
 B_RPT = "https://www.bankofcanada.ca/2026/06/reminder-psp-reporting-obligations-under-rpaa/"
 B_ACQ = "https://www.bankofcanada.ca/2024/08/acquisitions-of-control-and-prescribed-changes/"
@@ -1293,7 +1293,7 @@ RP_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText
 RP_PCMLTFA = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html"
 RP_AMP = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html"
 RP_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
-RP_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+RP_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 RP_FW = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/"
 RP_FEE = "https://www.bankofcanada.ca/2024/10/registration-application-fee/"
 RP_REFUSE = "https://www.bankofcanada.ca/2025/08/refusal-or-revocation-of-registration-under-the-rpaa/"
@@ -1873,7 +1873,7 @@ GUIDES["fintrac-revocation-response-plan.html"] = dict(
 FW_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
 FW_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
 FW_SUP = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/"
-FW_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+FW_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 FW_ORIR = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/operational-risk-and-incident-response.pdf"
 FW_ORIR_GLANCE = ("https://www.bankofcanada.ca/wp-content/uploads/2025/02/"
                   "Operational-risk-and-incident-response-At-a-glance.pdf")
@@ -2238,7 +2238,7 @@ GUIDES["psp-connect-guide.html"] = dict(
 # ------------------------------------------------------------------ RPAA trust account legal opinion (BoC session 2 Nov 2026)
 # Official sources checked 3 November 2026: Bank of Canada FAQ (page dated August 14, 2026), safeguarding
 # self-assessment tool (version October 2026), safeguarding guideline (December 2024), RPAA and RPAR on Justice Laws.
-LO3_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+LO3_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 LO3_SAT = "https://www.bankofcanada.ca/wp-content/uploads/2026/10/safeguarding-end-user-funds_self-assessment-tool.pdf"
 LO3_SG = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/safeguarding-end-user-funds.pdf"
 LO3_RPAA = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
@@ -2442,7 +2442,7 @@ CR5_REVIEWS = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/
 CR5_NOTICE = "https://www.bankofcanada.ca/2024/06/issuing-public-notice-of-decisions/"
 CR5_NOV = "https://www.bankofcanada.ca/2026/06/bank-canada-begin-publishing-notices-violation-payment-service-providers/"
 CR5_REFUSE_POL = "https://www.bankofcanada.ca/2025/08/refusal-or-revocation-of-registration-under-the-rpaa/"
-CR5_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+CR5_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 CR5_RPS = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
 CR5_INQ = "https://www.bankofcanada.ca/about/contact-information/general-inquiries/"
 CR5_MSB_REGISTRY = "https://fintrac-canafe.canada.ca/msb-esm/reg-eng"
@@ -2464,7 +2464,7 @@ GUIDES["check-bank-of-canada-psp-registration.html"] = dict(
     sections=[
         ("registry", "How do I check if a payment company is registered with the Bank of Canada?", f"""          <p>Search the company's legal name or main trade name in the Bank of Canada's <a href="{CR5_REGISTRY}" rel="noopener">Registry of payment service providers</a>, then open its entry. Section 26 of the <a href="{CR5_ACT}" rel="noopener">Retail Payment Activities Act</a> (RPAA) requires the Bank to keep this registry and publish each registered PSP's name, address and prescribed information. As of 3 November 2026, it listed 1,789 registered PSPs.</p>
           <p>The search table shows legal name, main trade name, head office country and a violations flag. Section 23 of the <a href="{CR5_REGS}" rel="noopener">Retail Payment Activities Regulations</a> adds the trade names, registration date, addresses, phone, email, website, payment functions performed and the names of all agents and mandataries.</p>
-          <p>Contact and PSP details can change, so the Bank asks users to check back periodically. Its <a href="{CR5_FAQ}" rel="noopener">retail payments supervision FAQ</a>, dated 14 August 2026, says a registration does not expire and the registry stays public indefinitely, although the Bank can revoke a registration.</p>"""),
+          <p>Contact and PSP details can change, so the Bank asks users to check back periodically. Its <a href="{CR5_FAQ}" rel="noopener">retail payments supervision FAQ</a>, dated 17 November 2026, says a registration does not expire and the registry stays public indefinitely, although the Bank can revoke a registration.</p>"""),
         ("applicants", "What does \"In Review\" mean on the list of applicants?", f"""          <p>"In Review" is the status the Bank's registry data gives a business that has applied to register and has no decision yet. As of 3 November 2026, all 419 entries on the Bank's <a href="{CR5_APPLICANTS}" rel="noopener">list of applicants</a> had that status. An applicant is not a registered PSP.</p>
           <p>The list shows legal name, main trade name, head office country and date of application. The date decides what the applicant may do:</p>
           <ul>
@@ -2650,7 +2650,7 @@ RT7_FES_ACT = "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2024_15/FullTe
 RT7_BIA_ACT = "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html"
 RT7_C15 = "https://www.parl.ca/legisinfo/en/bill/45-1/c-15"
 RT7_C59 = "https://www.parl.ca/legisinfo/en/bill/44-1/c-59"
-RT7_LOP_C15 = "https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/45-1/45-1-C15-E.pdf"
+RT7_LOP_C15 = "https://lop.parl.ca/sites/default/files/researchpublications/legislativesummaries/pdf/45-1/45-1-c15-e.pdf"
 RT7_BUDGET_CH1 = "https://budget.canada.ca/2025/report-rapport/chap1-en.html"
 RT7_PC_MEMBER = "https://www.payments.ca/connect/membership"
 RT7_PC_PSP = "https://www.payments.ca/connect/membership/payment-service-provider-participation"
@@ -3129,7 +3129,7 @@ GUIDES["fintrac-risk-assessment-msb.html"] = dict(
 # ------------------------------------------------------------------ psp-licence-canada.html (2026-11-08)
 # Official sources for this guide (checked 11 November 2026).
 SR5_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
-SR5_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+SR5_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 SR5_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
 SR5_FEE = "https://www.bankofcanada.ca/2024/10/registration-application-fee/"
 SR5_REGISTRY = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/"
@@ -3153,7 +3153,7 @@ GUIDES["psp-licence-canada.html"] = dict(
                "A PSP that also remits or transmits funds usually needs FINTRAC MSB registration, and a funds transfer business in Quebec needs a Revenu Québec licence.",
                "A Bank of Canada registration doesn't expire, but it can be revoked, and a change of control needs a new application first."],
     sections=[
-        ("answer", "Is there a PSP licence in Canada?", f"""          <p>No. The Bank of Canada's <a href="{SR5_FAQ}" rel="noopener">retail payments supervision FAQ</a> (14 August 2026) answers the question \"Do I need a licence to operate in Canada?\" by saying PSPs must register with the Bank, which keeps a public registry \"but does not provide PSPs with a licence\". The <a href="{SR5_REGISTRY}" rel="noopener">registry page</a> adds that the Bank \"does not endorse or license registered PSPs\".</p>
+        ("answer", "Is there a PSP licence in Canada?", f"""          <p>No. The Bank of Canada's <a href="{SR5_FAQ}" rel="noopener">retail payments supervision FAQ</a> (17 November 2026) answers the question \"Do I need a licence to operate in Canada?\" by saying PSPs must register with the Bank, which keeps a public registry \"but does not provide PSPs with a licence\". The <a href="{SR5_REGISTRY}" rel="noopener">registry page</a> adds that the Bank \"does not endorse or license registered PSPs\".</p>
           <p>Many people still search for a \"PSP licence\". In practice they usually mean a Bank of Canada registration under the <a href="{SR5_ACT}" rel="noopener">Retail Payment Activities Act</a> (RPAA). It works the same way as the <a href="msb-licence-canada.html">so-called MSB licence</a>, which is a FINTRAC registration.</p>
           <p>Registered PSPs have met the legal requirements to register, paid the required fees and cleared a national security screening coordinated by the Department of Finance, according to the registry page. They are then subject to the Bank's risk supervision and enforcement.</p>"""),
         ("who", "Who needs to register as a PSP with the Bank of Canada?", f"""          <p>You must register if all four parts of the Bank's test apply. The test is set out in its supervisory policy <a href="{SR5_CRIT}" rel="noopener">Criteria for registering payment service providers</a> (last updated 29 June 2026):</p>
@@ -3182,7 +3182,7 @@ GUIDES["psp-licence-canada.html"] = dict(
           <p>The two registrations are linked. Section 29(1)(l) of the RPAA asks applicants to declare whether they are registered with FINTRAC, and section 31 requires the Bank to send FINTRAC the applicant's details once the application is complete. FINTRAC charges no registration fee, and it says that a provincial MSB registration or licence doesn't replace FINTRAC registration. See <a href="rpaa-vs-fintrac-msb-registration.html">RPAA vs FINTRAC MSB registration</a> for which business models need both.</p>"""),
         ("process", "How does Bank of Canada PSP registration work?", f"""          <p>You apply online through PSP Connect, the Bank's web application for PSPs, and pay a one-time, non-refundable fee. Section 29(1) of the RPAA lists what the application must contain, including your names, address, structure, owners and directors, agents, a description of your retail payment activities, your risk management and incident response framework, how you safeguard end-user funds, and your material third-party service providers.</p>
           <ul>
-            <li><strong>Fee.</strong> The Bank's <a href="{SR5_FEE}" rel="noopener">registration application fee</a> page set the fee at $2,500 as of 1 November 2024, indexed to the September CPI each year, with the new amount announced every 1 December. Its FAQ (14 August 2026) still describes a flat $2,500 fee. As of 11 November 2026, confirm the current amount on the Bank's site before you pay. The Bank evaluates an application only after the fee is paid in full.</li>
+            <li><strong>Fee.</strong> The Bank's <a href="{SR5_FEE}" rel="noopener">registration application fee</a> page set the fee at $2,500 as of 1 November 2024, indexed to the September CPI each year, with the new amount announced every 1 December. Its FAQ (17 November 2026) still describes a flat $2,500 fee. As of 11 November 2026, confirm the current amount on the Bank's site before you pay. The Bank evaluates an application only after the fee is paid in full.</li>
             <li><strong>Questions from the Bank.</strong> Section 29(3) gives you 30 days to answer the Bank's requests for additional information.</li>
             <li><strong>National security review.</strong> The Minister of Finance can review an application for national security reasons. The Bank's FAQ says the regulations prescribe 180 days for that review, which the Minister can extend, and section 37 bars the Bank from registering you while it is open.</li>
             <li><strong>Decision.</strong> Section 25 requires the Bank to register an applicant unless a refusal ground or a ministerial review applies, and to notify the applicant in writing.</li>
@@ -3193,7 +3193,7 @@ GUIDES["psp-licence-canada.html"] = dict(
         ("describe", "How should you describe your registration?", f"""          <p>Say that the business is registered with the Bank of Canada as a payment service provider under the Retail Payment Activities Act, and point readers to its entry on the Bank's registry. Avoid \"licensed by the Bank of Canada\" or \"approved by the Bank of Canada\", since the Bank says it does not license or endorse registered PSPs. Our guide on <a href="check-bank-of-canada-psp-registration.html">checking Bank of Canada PSP registration</a> shows how.</p>"""),
     ],
     faqs=[("Do I need a licence to process payments in Canada?", "No licence exists for this. If your business performs payment functions that bring it within the Retail Payment Activities Act, you must register with the Bank of Canada before you perform any retail payment activities. The Bank says it does not provide PSPs with a licence."),
-          ("How much does Bank of Canada PSP registration cost?", "The Bank charges a one-time, non-refundable application fee. Its FAQ dated 14 August 2026 gives a flat $2,500 for all applicants, and its fee page says the amount is indexed to inflation each January. Confirm the current figure on the Bank's site before you apply."),
+          ("How much does Bank of Canada PSP registration cost?", "The Bank charges a one-time, non-refundable application fee. Its FAQ dated 17 November 2026 gives a flat $2,500 for all applicants, and its fee page says the amount is indexed to inflation each January. Confirm the current figure on the Bank's site before you apply."),
           ("Does a Bank of Canada PSP registration expire?", "No. The Bank's FAQ says registration does not expire, but the Bank can revoke it. A registered PSP must also submit a new application before a planned acquisition of control or a prescribed change."),
           ("Is FINTRAC MSB registration the same as PSP registration?", "No. They are separate registrations under separate laws. FINTRAC registers money services businesses under the PCMLTFA, and the Bank of Canada registers PSPs under the RPAA. Many payment businesses need both, and the Bank's application asks whether you are registered with FINTRAC."),
           ("Can a foreign PSP register without an office in Canada?", "Yes. The RPAA covers foreign PSPs that direct retail payment activities at people in Canada and perform them for end users here. An applicant without a place of business in Canada must name an agent or mandatary in Canada to accept notices and orders.")],
@@ -3914,7 +3914,7 @@ GUIDES["choosing-outsourced-compliance-officer-canada.html"] = dict(
 ORO_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
 ORO_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
 ORO_ORIR = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/operational-risk-and-incident-response.pdf"
-ORO_FAQ = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+ORO_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 
 GUIDES["rpaa-outsourcing-risk-management-psp.html"] = dict(
     checked="19 November 2026",
@@ -4347,7 +4347,7 @@ AO_ON_NOTARY = "https://www.ontario.ca/page/information-notaries-public-ontario"
 AO_PORTAL = "https://www.officialdocuments.mgcs.gov.on.ca/en-US/authentication-landingpage/"
 AO_VERIFY = "https://www.officialdocuments.mgcs.gov.on.ca/en-US/validity-check/"
 AO_FORM = "https://forms.mgcs.gov.on.ca/en/dataset/002-35-5118"
-AO_BOOK = "https://cxp.mgcs.gov.on.ca/eab-web/home"
+AO_BOOK = "https://services.ontario.ca/appointment-booking/home"
 AO_GAC_REQ = "https://international.canada.ca/en/global-affairs/services/document-authentication/requirements"
 AO_HCCH = "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41"
 AO_CTTIC = "https://www.cttic.org/member-societies/"

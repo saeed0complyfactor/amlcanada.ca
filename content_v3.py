@@ -5,7 +5,7 @@ Fees come from the owner (11 October 2026). Regulatory statements were checked o
 and Ontario pages listed in each page's sources; re-check them before each update.
 """
 
-CHECKED = "11 October 2026"
+CHECKED = "1 December 2026"
 
 F_MSB = "https://fintrac-canafe.canada.ca/msb-esm/msb-eng"
 F_REG = "https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/reg-ins-eng"
@@ -22,7 +22,7 @@ F_CHANGES = "https://fintrac-canafe.canada.ca/businesses-entreprises/changes-cha
 L_PCMLTFA = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/"
 B_RPS = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
 B_FW = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/"
-B_REG = "https://www.bankofcanada.ca/2026/08/frequently-asked-questions-about-retail-payments-supervision/"
+B_REG = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 B_FEE = "https://www.bankofcanada.ca/2024/10/registration-application-fee/"
 B_REGISTRY = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/"
 B_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
