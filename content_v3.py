@@ -214,7 +214,8 @@ DEEP["outsourced-compliance-officer.html"] = dict(
           ("Which FINTRAC reports do you handle?", "Suspicious transaction reports, electronic funds transfer reports, large virtual currency transaction reports, large cash transaction reports, and listed person or entity property reports, whichever apply to your business."),
           ("Do you work with foreign money services businesses?", "Yes. We work with businesses based outside Canada that serve people in Canada."),
           ("Can we start small?", "Yes. Start with 10 hours a month, and add further 10-hour blocks when your volumes grow."),
-          ("Is a fractional compliance officer the same as an outsourced one?", "In practice, yes. \"Fractional\" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow.")],
+          ("Is a fractional compliance officer the same as an outsourced one?", "In practice, yes. \"Fractional\" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow."),
+          ("Can we outsource all of our AML compliance?", "You can outsource the compliance officer role and most of the day-to-day work, such as onboarding reviews, FINTRAC reporting, policies and risk assessments. Your business stays the reporting entity, and your senior management remains accountable for the program. At the start we agree in writing who signs off on reports, policy changes and client decisions.")],
     related=["compliance-programs.html", "msb-registration.html", "effectiveness-reviews.html"],
 )
 
