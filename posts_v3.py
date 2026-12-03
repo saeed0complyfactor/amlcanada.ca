@@ -23,6 +23,106 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-03 RPAA digital wallet payment function in force
+# Update post. Facts checked 3 December 2026 against the Bank of Canada regulatory news item of 2 December 2026,
+# Orders in Council P.C. 2026-1165 to 2026-1168 (27 November 2026), the Bank's supervisory policy "Mobile wallets under
+# the RPAA" (2 December 2026), "Criteria for registering payment service providers" (updated 2 December 2026), the RPAA
+# and RPAR on Justice Laws, the Bank's enforcement decisions list and the Canada Gazette, Part II index of 2 December 2026.
+DW_NEWS = "https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/"
+DW_WALLET = "https://www.bankofcanada.ca/2026/12/mobile-wallets-under-the-retail-payment-activities-act/"
+DW_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
+DW_NOTICE = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/Notice-of-significant-change-or-new-activity.pdf"
+DW_OIC1165 = "https://orders-in-council.canada.ca/attachment.php?attach=49376&lang=en&pc-number=2026-1165"
+DW_OIC1166 = "https://orders-in-council.canada.ca/attachment.php?attach=49377&lang=en&pc-number=2026-1166"
+DW_OIC1167 = "https://orders-in-council.canada.ca/attachment.php?attach=49378&lang=en&pc-number=2026-1167"
+DW_OIC1168 = "https://orders-in-council.canada.ca/attachment.php?attach=49379&lang=en&pc-number=2026-1168"
+DW_RPAA = "https://laws-lois.justice.gc.ca/eng/acts/r-7.36/FullText.html"
+DW_RPAR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
+DW_ENF = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/enforcement-decisions/"
+DW_HUB = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
+DW_GAZ = "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/index-eng.html"
+
+POSTS["rpaa-digital-wallet-payment-function-in-force.html"] = dict(
+    checked="3 December 2026",
+    title="RPAA Digital Wallet Rule in Force: What PSPs Should Check | AML Canada",
+    desc="The RPAA's sixth payment function, covering encrypted or tokenized payment instruments and private keys, took effect 1 December 2026. Fees start 1 January 2027.",
+    crumb="RPAA digital wallet rule in force",
+    h1="RPAA digital wallet payment function in force from 1 December 2026: what PSPs should check",
+    lede="Since 1 December 2026, the Retail Payment Activities Act (RPAA) has a sixth payment function: the transmission or maintenance of an end user's encrypted or tokenized payment instrument or private key. The Bank of Canada says this covers activities commonly performed by mobile and digital wallets, and its new policy says mobile wallet providers are payment service providers (PSPs) when they receive, transmit or store information that lets end users make electronic funds transfers. The Bank may take enforcement action against PSPs that fail to apply for registration. Separately, the RPAA assessment fee provisions come into force on 1 January 2027.",
+    label="Update · RPAA",
+    service="rpaa-registration.html",
+    also=["rpaa-compliance-program.html"],
+    kind="update",
+    date="2026-12-03",
+    takeaways=["Order in Council P.C. 2026-1165 brought section 604 of the Budget 2025 Implementation Act, No. 1 into force on 1 December 2026, adding the tokenized instrument and private key payment function to the RPAA.",
+               "The Bank of Canada's 2 December 2026 policy says mobile wallet providers that receive, transmit or store payment information for end users are PSPs, and that it may take enforcement action against PSPs that fail to apply for registration.",
+               "The Bank's updated registration criteria list four yes-or-no questions on tokens and encryption. One yes means you are likely performing the new function.",
+               "Annual assessment fee provisions start on 1 January 2027 and the Bank will collect fees in 2027. The fee regulations were not in the 2 December 2026 issue of the Canada Gazette, Part II."],
+    sections=[
+        ("what-changed", "What changed on 1 December 2026?", f"""          <p>On 27 November 2026, the Governor in Council made four orders on the RPAA and Bank of Canada fees. The Bank of Canada <a href="{DW_NEWS}" rel="noopener">announced them on 2 December 2026</a>. The table sets out each one.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Order</th><th scope="col">What it does</th><th scope="col">Date</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="{DW_OIC1165}" rel="noopener">P.C. 2026-1165</a></th><td>Brings into force section 604 of the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3), which adds the sixth payment function</td><td>1 December 2026</td></tr>
+              <tr><th scope="row"><a href="{DW_OIC1166}" rel="noopener">P.C. 2026-1166</a></th><td>Brings into force subsection 20(1) and sections 21 and 23 to 25 of the Spring Economic Update 2026 Implementation Act (S.C. 2026, c. 22)</td><td>1 January 2027</td></tr>
+              <tr><th scope="row"><a href="{DW_OIC1167}" rel="noopener">P.C. 2026-1167</a></th><td>Makes Regulations Amending the Retail Payment Activities Regulations</td><td>Made 27 November 2026</td></tr>
+              <tr><th scope="row"><a href="{DW_OIC1168}" rel="noopener">P.C. 2026-1168</a></th><td>Makes the Bank of Canada Assessment of Fees Regulations</td><td>Made 27 November 2026</td></tr>
+            </tbody>
+          </table></div>
+          <p>The text of the two sets of regulations was not in the <a href="{DW_GAZ}" rel="noopener">2 December 2026 issue of the Canada Gazette, Part II</a>. The Bank says it will explain the fee requirements once the amendments are published there. As of 3 December 2026, the Justice Laws <a href="{DW_RPAA}" rel="noopener">consolidation of the RPAA</a> still lists five payment functions and shows the new paragraph among amendments not yet in force, so read the order together with the Act until the consolidation catches up.</p>"""),
+        ("new-function", "What is the sixth RPAA payment function?", f"""          <p>Section 604 adds paragraph (f) to the definition of "payment function" in section 2 of the RPAA: "the transmission or maintenance of an end user's encrypted or tokenized payment instrument or an end user's private key, whether or not the private key is encrypted or tokenized."</p>
+          <p>The Bank's <a href="{DW_CRIT}" rel="noopener">registration criteria</a>, updated on 2 December 2026, split it into two elements: tokenized or encrypted payment instruments, and private keys. You transmit or maintain a tokenized or encrypted payment instrument if you send, receive, store or otherwise facilitate the use of payment credentials and related payment information in an encrypted or tokenized format. The Bank says it may address private keys in future guidance.</p>
+          <p>Order P.C. 2026-1165 names section 604 only. Section 605 of the same Act, which would add prescribed recipients for some incident notices, was not brought into force by it.</p>
+          <p>The RPAA still applies only to a business that performs a payment function as a service that is not incidental to another business, for an electronic funds transfer in Canadian dollars, another fiat currency or a prescribed unit, within the Act's geographic scope. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through those other tests.</p>"""),
+        ("four-questions", "How do you know if you perform the new payment function?", f"""          <p>The Bank's criteria give four assessment questions. If you answer yes to any of them, the Bank says you are likely maintaining or transmitting tokenized or encrypted payment instruments.</p>
+          <ol>
+            <li>Do you store information or perform activities that support the use of a tokenized payment credential? Examples include generating a token, vaulting the credentials, keeping a table of correspondence, token resolution, detokenizing, and managing keys or cryptograms for the token.</li>
+            <li>Do you send, receive or otherwise facilitate the transmission of a token or related information, such as a cryptogram or decryption key, through APIs, iframes, mobile SDKs, a network or another interface?</li>
+            <li>Do you encrypt or decrypt payment credentials, or store encrypted credentials or related information to enable future electronic funds transfers?</li>
+            <li>Do you send, receive or otherwise facilitate the transmission of encrypted payment credentials or related information, including through the encrypted channel where payment data is first captured?</li>
+          </ol>
+          <p>The Bank adds that a business maintaining tokenized instruments likely also maintains an account for end users, and one transmitting them likely also facilitates instructions for electronic funds transfers. Your scoping memo may therefore need to cover more than one function.</p>"""),
+        ("mobile-wallets", "What does the Bank of Canada say about mobile wallets?", f"""          <p>The Bank's supervisory policy <a href="{DW_WALLET}" rel="noopener">Mobile wallets under the Retail Payment Activities Act</a> (2 December 2026) states its position that mobile wallet providers are PSPs when they receive, transmit or store information that enables end users to make electronic funds transfers, including in tokenized or encrypted form. This applies even when a third-party PSP initiates the transaction.</p>
+          <p>The policy describes two stages:</p>
+          <ul>
+            <li>When a user adds a card, the provider takes part in getting the token issued and delivered, which is the new sixth function. If it keeps an ongoing role in storing the token, it may also maintain an account for the end user.</li>
+            <li>When a user pays online or a merchant charges a stored token, the provider makes the credential available and passes payment data, which the Bank treats as the authorization or transmission of an electronic funds transfer instruction as well as the sixth function.</li>
+          </ul>
+          <p>The Bank's view is that a mobile wallet is not incidental to another service. It says the wallet is a distinct payment service, marketed as a payment method, and not needed to run a phone or device. The policy asks providers of smartphones and other connected devices to assess their payment offerings, says the Bank intends to monitor this segment, and warns that it may take enforcement action against PSPs that fail to apply for registration.</p>"""),
+        ("what-to-do", "What should PSPs and fintechs do now?", f"""          <p>Section 23 of the <a href="{DW_RPAA}" rel="noopener">RPAA</a> requires a PSP to be registered before it performs any retail payment activities. The Bank's <a href="{DW_ENF}" rel="noopener">enforcement decisions list</a> includes a recent section 23 case. On 1 December 2026 it published a notice of violation issued to Sentvia Services Ltd. on 23 October 2026, under section 23, with a total penalty of $0 because the company had applied for registration. Every notice on the list as of 3 December 2026 is for section 23.</p>
+          <p>A practical order of work:</p>
+          <ol>
+            <li>List every product feature that creates, stores, resolves or passes tokens or encrypted card data for end users, including SDKs, iframes and APIs you supply to merchants.</li>
+            <li>Run each feature through the four questions and the incidental test. Record the result, the date and the Bank documents you relied on.</li>
+            <li>If you are not registered and the answer is yes, prepare an application in <a href="{DW_HUB}" rel="noopener">PSP Connect</a>, the Bank's online portal. Our <a href="rpaa-registration-guide.html">RPAA registration guide</a> covers the steps.</li>
+            <li>If you are already registered, check whether you are adding a new retail payment activity. RPAA subsection 22(1) requires notice before you perform one, and section 20 of the <a href="{DW_RPAR}" rel="noopener">Retail Payment Activities Regulations</a> requires it at least five business days ahead through the Bank's electronic system. The Bank's announcement links its <a href="{DW_NOTICE}" rel="noopener">notice of significant change or new activity</a> form.</li>
+            <li>Bring token vaults, key management and the third parties behind them into your <a href="rpaa-compliance-frameworks.html">risk management and incident response framework</a>.</li>
+          </ol>
+          <p>Wallet features and Real-Time Rail access are covered together in our earlier guide on <a href="real-time-rail-rpaa-digital-wallets.html">RTR access and the digital wallet amendment</a>, written before this order was made.</p>"""),
+        ("fees", "When will PSPs pay RPAA assessment fees?", f"""          <p>The Bank's 2 December 2026 announcement says provisions on annual assessment fees for registered PSPs come into force on 1 January 2027, with consequential amendments to the Bank of Canada Act and the Bank of Canada Assessment of Fees Regulations, and that the Bank will collect assessment fees in 2027.</p>
+          <p>The fee regulations were made by P.C. 2026-1168 on 27 November 2026 and were not in the 2 December 2026 issue of the Canada Gazette, Part II. Registered PSPs should plan for assessment fees in 2027. The next <a href="rpaa-annual-report.html">RPAA annual report</a> is due by 31 March 2027, under section 18 of the regulations.</p>"""),
+    ],
+    faqs=[("Is the RPAA digital wallet amendment in force?", "Yes. Order in Council P.C. 2026-1165 fixed 1 December 2026 as the day section 604 of the Budget 2025 Implementation Act, No. 1 came into force. It adds the transmission or maintenance of an end user's encrypted or tokenized payment instrument or private key as a sixth payment function."),
+          ("Do mobile wallet providers need to register with the Bank of Canada?", "The Bank's 2 December 2026 policy says mobile wallet providers are PSPs when they receive, transmit or store information that enables end users to make electronic funds transfers, and that it may take enforcement action against PSPs that fail to apply for registration. Each provider still has to apply the Act's tests to its own services."),
+          ("Does a payment gateway that tokenizes card data now need RPAA registration?", "It may. Under the Bank's updated criteria, generating, vaulting or passing tokens or encrypted credentials for end users points to the new function. Registration also depends on the incidental test and the RPAA's geographic scope."),
+          ("We are already a registered PSP. Do we need to tell the Bank about the new function?", "If you will perform a new retail payment activity, RPAA subsection 22(1) requires notice before you start, and the regulations set at least five business days through the Bank's electronic system. The Bank's 2 December 2026 announcement links its notice of significant change or new activity form."),
+          ("When do RPAA assessment fees start?", "The fee provisions come into force on 1 January 2027 and the Bank says it will collect assessment fees in 2027. The fee regulations were not in the 2 December 2026 issue of the Canada Gazette, Part II.")],
+    sources=[("Bank of Canada, Orders in Council bringing into force amendments related to the RPAA (2 December 2026)", DW_NEWS),
+             ("Bank of Canada, Mobile wallets under the Retail Payment Activities Act", DW_WALLET),
+             ("Bank of Canada, Criteria for registering payment service providers (updated 2 December 2026)", DW_CRIT),
+             ("Bank of Canada, Notice of significant change or new activity (form)", DW_NOTICE),
+             ("Order in Council P.C. 2026-1165", DW_OIC1165),
+             ("Order in Council P.C. 2026-1166", DW_OIC1166),
+             ("Order in Council P.C. 2026-1167", DW_OIC1167),
+             ("Order in Council P.C. 2026-1168", DW_OIC1168),
+             ("Retail Payment Activities Act", DW_RPAA),
+             ("Retail Payment Activities Regulations", DW_RPAR),
+             ("Bank of Canada, Enforcement decisions", DW_ENF),
+             ("Bank of Canada, Retail payments supervision (PSP Connect)", DW_HUB),
+             ("Canada Gazette, Part II, 2 December 2026 index", DW_GAZ)],
+    related=["who-must-register-psp-rpaa.html", "real-time-rail-rpaa-digital-wallets.html", "rpaa-registration-guide.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-01 Bill S-8 (Combatting Financial Crimes and Drug Trafficking Act)
 # Update post. Facts checked 1 December 2026 against the Department of Finance news release and backgrounder of
 # 3 November 2026, LEGISinfo for Bill S-8 (45-1), the first reading text of Bill S-8, the PCMLTFA (current to
