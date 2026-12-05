@@ -23,6 +23,104 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-05 Bank of Canada RPAA review decisions
+# Update post. Facts checked 5 December 2026 against the Bank of Canada enforcement decisions list and prescribed review
+# decisions list (both read 5 December 2026), review decisions GRF0001000 (Equals Money PLC, 11 August 2026) and
+# GRF-0001002 (Canada Xchange Group Inc., 25 November 2026), the Bank's supervisory policies "Reviews and appeals" and
+# "Issuing public notice of decisions", its 12 June 2026 regulatory news item, and the RPAA and RPAR on Justice Laws
+# (current to 2026-11-12).
+RD_ENF = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/enforcement-decisions/"
+RD_REVIEWS = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/enforcement-decisions/prescribed-review-decisions/"
+RD_CX = "https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/RD0001014/grf-0001002--canada-xchange-group-inc.--decision-for-publication--en.pdf"
+RD_EQ = "https://www.bankofcanada.ca/rps-api/cif2/registry-decisions/RD0001003/grf0001000--decision--equals--for-web-publication.pdf"
+RD_POLICY = "https://www.bankofcanada.ca/2025/01/reviews-and-appeals/"
+RD_NOTICE = "https://www.bankofcanada.ca/2024/06/issuing-public-notice-of-decisions/"
+RD_NEWS = "https://www.bankofcanada.ca/2026/06/bank-canada-begin-publishing-notices-violation-payment-service-providers/"
+RD_RPAA = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
+RD_RPAR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
+
+POSTS["bank-of-canada-rpaa-review-decisions-notice-of-violation.html"] = dict(
+    checked="5 December 2026",
+    title="Bank of Canada RPAA Review Decisions: Lessons for PSPs | AML Canada",
+    desc="Two Bank of Canada RPAA review decisions refused to replace a $0 notice of violation with a warning letter or to skip publication in return for undertakings.",
+    crumb="RPAA review decisions",
+    h1="Bank of Canada RPAA review decisions: why $0 notices of violation still get published",
+    lede="The Bank of Canada has published two review decisions on Retail Payment Activities Act (RPAA) notices of violation, and both reach the same result. A payment service provider (PSP) that admits it operated before registering cannot use a review to swap its notice for a warning letter, or to keep it off the Bank's website in return for undertakings.",
+    label="Update · RPAA",
+    service="rpaa-registration.html",
+    also=["rpaa-compliance-program.html"],
+    kind="update",
+    date="2026-12-05",
+    takeaways=["On review, the Governor's delegate can only decide whether the violation happened and whether to impose the penalty in the notice, a lesser one or none (RPAA subsection 78(2)).",
+               "Section 93 of the RPAA requires the Bank to make public the nature of the violation, the PSP's name and the penalty amount, even when the penalty is $0.",
+               "Not knowing the law, holding no end-user funds and stopping activity later did not change the outcome. The delegate said the mitigating factors were already reflected in the $0 amount, which is also published.",
+               "As of 5 December 2026, the Bank's list shows 15 notices of violation, all under section 23 for operating before registration and all with a $0 penalty."],
+    sections=[
+        ("decisions", "What did the two Bank of Canada review decisions decide?", f"""          <p>Both cases started with a notice of violation (NOV) under section 23 of the <a href="{RD_RPAA}" rel="noopener">RPAA</a>, which says a PSP must be registered with the Bank before it performs any retail payment activities. Each NOV carried an administrative monetary penalty (AMP) of $0. Each PSP made representations, which triggered a review by the Governor under subsection 78(2). Ron Morrow, the Bank's Executive Director of Payments and Regulatory Oversight, decided both as the Governor's delegate. Neither PSP disputed the violation or the $0 amount.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Point</th><th scope="col">Equals Money PLC</th><th scope="col">Canada Xchange Group Inc.</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Location</th><td>United Kingdom</td><td>Coquitlam, British Columbia</td></tr>
+              <tr><th scope="row">Applied for registration</th><td>13 January 2026</td><td>27 March 2026</td></tr>
+              <tr><th scope="row">NOV issued</th><td>13 May 2026, AMP $0</td><td>30 July 2026, AMP $0</td></tr>
+              <tr><th scope="row">What it asked for</th><td>Withdraw the NOV and issue a warning letter</td><td>Do not publish the NOV; accept undertakings</td></tr>
+              <tr><th scope="row">Decision</th><td><a href="{RD_EQ}" rel="noopener">GRF0001000</a>, 11 August 2026: no authority, and would refuse anyway</td><td><a href="{RD_CX}" rel="noopener">GRF-0001002</a>, 25 November 2026: no authority, and would refuse anyway</td></tr>
+              <tr><th scope="row">Posted by the Bank</th><td>18 August 2026 (updated 29 September 2026)</td><td>4 December 2026</td></tr>
+            </tbody>
+          </table></div>
+          <p>Both are posted on the Bank's <a href="{RD_REVIEWS}" rel="noopener">prescribed review decisions</a> page and linked from its <a href="{RD_ENF}" rel="noopener">enforcement decisions</a> list.</p>"""),
+        ("authority", "What can a PSP ask for when it makes representations?", f"""          <p>Once a PSP makes representations under paragraph 77(1)(b), subsection 78(2) says the Governor must decide, on a balance of probabilities, whether the violation was committed and, if so, may impose the penalty set out in the notice, a lesser penalty or no penalty.</p>
+          <p>The delegate read that wording as limiting his authority to those two questions. In the Equals decision, he added that the Bank is not required to issue an NOV for every violation, and that it is best placed to choose the enforcement tool at the enforcement stage. Subsection 76(2) lets the Bank issue an NOV, or an NOV with an offer to halve the penalty under a compliance agreement, and the RPAA also provides for revocation of registration.</p>
+          <p>The Canada Xchange decision applied the same reasoning to publication: nothing in subsection 78(2) lets the reviewer stop it in return for undertakings. On the reasoning in both decisions, a review can change the finding or the penalty, and it cannot stop publication of a violation that stands.</p>"""),
+        ("publication", "Why is a $0 notice of violation still published?", f"""          <p>Subsection 93(1) of the RPAA requires the Bank, as soon as feasible after a violation is deemed or decided, to make public the nature of the violation, the name of the PSP and the amount of any penalty. Subsection 93(2) lets it add the reasons. In the Canada Xchange decision, the delegate said the word "must" imposes an obligation on the Bank.</p>
+          <p>The Bank's <a href="{RD_NOTICE}" rel="noopener">public notice policy</a> lists what it publishes after an NOV: the PSP's name, the nature of the violation, the AMP amount, a brief description of the reasons and any compliance agreement. Its <a href="{RD_NEWS}" rel="noopener">12 June 2026 announcement</a> says an NOV is published once the period for making representations has expired, and that the violation is also noted on the PSP's entry in the Registry of PSPs. The enforcement page says decisions stay online for five years. Our guide on <a href="check-bank-of-canada-psp-registration.html">checking a PSP's Bank of Canada registration</a> shows where those entries appear.</p>
+          <p>Canada Xchange argued that being publicly named was disproportionate, and Equals argued that the NOV would cause serious and lasting reputational harm out of proportion to the violation. In both decisions, the delegate said the mitigating factors the PSP raised are reflected in the AMP amount, which is also published.</p>"""),
+        ("arguments", "Which arguments did the Bank reject, and why?", f"""          <p>Both decisions note that from 8 September 2025, performing retail payment activities without being registered became a designated violation. The delegate found his lack of authority enough to decide each case, but addressed the arguments in case he was wrong.</p>
+          <ul>
+            <li>Equals said it did not know the RPAA applied until it engaged a law firm in July 2025, and that technical difficulties delayed its application. The decision says ignorance of the law is not a defence, and that Equals, a sophisticated entity that chose the Canadian market, had to understand its obligations. Even accepting that it would have applied by 20 November 2025 without those difficulties, it gave no satisfactory reason for not applying between July and 8 September 2025.</li>
+            <li>Both PSPs said no end users were harmed, and Canada Xchange said it held no end-user funds. The delegate said performing retail payment activities before registering has the potential to cause harm, and that the <a href="{RD_RPAR}" rel="noopener">Retail Payment Activities Regulations</a> classify it as a very serious violation. The Equals decision says that classification reflects the fact that consumers cannot benefit from many RPAA protections if a PSP is not registered. Under RPAR paragraph 48(1)(b), a very serious violation carries a penalty of up to $10,000,000.</li>
+            <li>Canada Xchange said it stopped retail payment activities on 6 March 2026, though its application of 27 March 2026 said it was in operation, and it gave no evidence for the stop date. Even accepting the date, later compliance did not reduce its responsibility for the period from 8 September 2025 to 6 March 2026.</li>
+            <li>Canada Xchange offered undertakings, such as not performing retail payment activities until registered. The delegate said those were promises to do what the law already requires, and could not excuse past non-compliance.</li>
+            <li>The Bank had already issued Equals a warning letter, and Canada Xchange a warning, for violating section 104, which required PSPs performing or planning to perform retail payment activities during the transition period to apply within the prescribed period. The delegate called the section 23 violation distinct and more serious, so an NOV was appropriate for that separate violation.</li>
+          </ul>"""),
+        ("deadlines", "What are the deadlines after an RPAA notice of violation?", f"""          <p>The Bank's <a href="{RD_POLICY}" rel="noopener">reviews and appeals policy</a> says review requests are made through forms in PSP Connect, and that a PSP that has paid the full AMP for a violation can't get a review of that violation.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Step</th><th scope="col">Rule</th><th scope="col">RPAA</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Pay or make representations</th><td>Within 30 days after service, or a longer period the Bank specifies</td><td>77(1)(b)</td></tr>
+              <tr><th scope="row">Pay the penalty</th><td>Deemed to have committed the violation; proceedings end</td><td>78(1)</td></tr>
+              <tr><th scope="row">Do nothing</th><td>Deemed to have committed the violation and liable for the penalty</td><td>78(3)</td></tr>
+              <tr><th scope="row">Appeal a review decision</th><td>To the Federal Court within 30 days after the decision is served, or a longer period the Court allows</td><td>84(1)</td></tr>
+              <tr><th scope="row">No decision served within 90 days after representations</th><td>Appeal the penalty to the Federal Court within the following 30 days</td><td>84(2)</td></tr>
+            </tbody>
+          </table></div>
+          <p>Our guide to <a href="fintrac-penalties-amps.html">FINTRAC penalties</a> covers FINTRAC's penalty process under the PCMLTFA. Our <a href="psp-connect-guide.html">PSP Connect guide</a> explains the portal where Bank of Canada notices and review forms are handled.</p>"""),
+        ("lessons", "What should PSPs and applicants do now?", f"""          <p>Both decisions come from performing retail payment activities before registration, so the main lesson is about timing. Points for any business offering payment services in Canada:</p>
+          <ul>
+            <li>Confirm whether the RPAA applies, including if you are outside Canada and direct retail payment activities at end users here. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> walks through the tests.</li>
+            <li>Section 23 bars retail payment activities until the Bank registers a PSP, and both NOVs covered periods of activity before registration. If you are in scope and not yet registered, get advice on your own facts about whether any activity can continue while an application is pending. Our <a href="rpaa-registration-guide.html">RPAA registration guide</a> covers the application.</li>
+            <li>Keep dated evidence of when you stopped, such as offboarding records and the last payment instruction accepted. Canada Xchange's stop date was not backed by evidence, and it acknowledged its website and apps still described its services, though it said those platforms had since largely been removed.</li>
+            <li>If you receive an NOV, the 30-day window for paying or making representations starts on service, unless the Bank specifies a longer period. The delegate found that requests for a warning letter or for no publication fall outside subsection 78(2).</li>
+            <li>Equals told the Bank it would have to disclose the NOV to the UK Financial Conduct Authority and in future regulatory applications, so check what your other regulators and banking partners require.</li>
+          </ul>"""),
+    ],
+    faqs=[("Can a PSP stop the Bank of Canada from publishing an RPAA notice of violation?", "Not by offering undertakings. Once a PSP is deemed to have committed a violation, or a review decides it did, section 93 of the RPAA requires the Bank to make public the nature of the violation, the PSP's name and the penalty amount. In the Canada Xchange decision, the Governor's delegate found that a review under subsection 78(2) gives no power to prevent that in return for undertakings."),
+          ("Can the Bank of Canada replace a notice of violation with a warning letter on review?", "Not according to the Equals Money decision of 11 August 2026, in which the delegate found that subsection 78(2) only allows a decision on whether the violation was committed and on the penalty: the amount in the notice, a lesser amount or none."),
+          ("What happens if a PSP pays the penalty in an RPAA notice of violation?", "Under subsection 78(1) of the RPAA, the PSP is deemed to have committed the violation and the proceedings end. The Bank's reviews and appeals policy says a PSP that has paid the full penalty for a violation is not eligible for a review of it."),
+          ("Can a PSP appeal a Bank of Canada review decision?", "Yes. Subsection 84(1) of the RPAA allows an appeal to the Federal Court within 30 days after the notice of decision is served, or within a longer period the Court allows."),
+          ("How many RPAA notices of violation has the Bank of Canada published?", "As of 5 December 2026, its enforcement decisions page lists 15 notices of violation. Each is for performing retail payment activities before registration under section 23, and each carries a $0 penalty.")],
+    sources=[("Bank of Canada, Enforcement decisions", RD_ENF),
+             ("Bank of Canada, Prescribed review decisions", RD_REVIEWS),
+             ("Bank of Canada, Review decision GRF-0001002, Canada Xchange Group Inc. (25 November 2026)", RD_CX),
+             ("Bank of Canada, Review decision GRF0001000, Equals Money PLC (11 August 2026)", RD_EQ),
+             ("Bank of Canada, Reviews and appeals (supervisory policy)", RD_POLICY),
+             ("Bank of Canada, Issuing public notice of decisions (supervisory policy)", RD_NOTICE),
+             ("Bank of Canada, Bank of Canada to begin publishing Notices of Violation by Payment Service Providers (12 June 2026)", RD_NEWS),
+             ("Retail Payment Activities Act", RD_RPAA),
+             ("Retail Payment Activities Regulations", RD_RPAR)],
+    related=["rpaa-registration-guide.html", "who-must-register-psp-rpaa.html", "check-bank-of-canada-psp-registration.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-03 RPAA digital wallet payment function in force
 # Update post. Facts checked 3 December 2026 against the Bank of Canada regulatory news item of 2 December 2026,
 # Orders in Council P.C. 2026-1165 to 2026-1168 (27 November 2026), the Bank's supervisory policy "Mobile wallets under
