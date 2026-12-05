@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>持有资金还是在途？7 种 RPAA 支付流程 | AML Canada</title>
+<meta content="RPAA 下的在途资金与静止资金：PSP 常错误分类的七种支付流程、每种流程对应的加拿大银行情景，以及改变结论的因素。" name="description"/>
+<link href="https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html" rel="canonical"/>
+<meta content="持有资金还是在途？7 种 RPAA 支付流程 | AML Canada" property="og:title"/>
+<meta content="RPAA 下的在途资金与静止资金：PSP 常错误分类的七种支付流程、每种流程对应的加拿大银行情景，以及改变结论的因素。" property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="2026-12-04" property="article:modified_time"/>
+<meta content="https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html" property="og:url"/>
+<meta content="AML Canada" property="og:site_name"/>
+<meta content="zh_Hans" property="og:locale"/>
+<meta content="https://amlcanada.ca/og-default.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AML Canada: AML compliance for businesses FINTRAC regulates" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="#06080C" name="theme-color"/>
+<link as="font" crossorigin="" href="../fonts/geist-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="../fonts/geist-mono-latin-wght.woff2" rel="preload" type="font/woff2"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" sizes="48x48"/>
+<link href="../icon-96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="../icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html#article","headline":"持有资金还是在途？PSP 常错误分类的七种支付流程","description":"RPAA 下的在途资金与静止资金：PSP 常错误分类的七种支付流程、每种流程对应的加拿大银行情景，以及改变结论的因素。","url":"https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html","mainEntityOfPage":"https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html","image":"https://amlcanada.ca/og-default.png","inLanguage":"zh-Hans","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@id":"https://amlcanada.ca/#organization"},"publisher":{"@id":"https://amlcanada.ca/#organization"},"about":{"@id":"https://amlcanada.ca/zh-hans/rpaa-registration.html#service"}},{"@type":"BreadcrumbList","@id":"https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://amlcanada.ca/zh-hans/"},{"@type":"ListItem","position":2,"name":"指南","item":"https://amlcanada.ca/zh-hans/guides.html"},{"@type":"ListItem","position":3,"name":"持有资金与在途资金","item":"https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html"}]}]}</script>
+  <!--i18n:alt-->
+  <link rel="alternate" hreflang="en-CA" href="https://amlcanada.ca/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://amlcanada.ca/fr/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="de" href="https://amlcanada.ca/de/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="ar" href="https://amlcanada.ca/ar/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://amlcanada.ca/zh-hans/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://amlcanada.ca/zh-hant/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="es" href="https://amlcanada.ca/es/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://amlcanada.ca/pt-br/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="it" href="https://amlcanada.ca/it/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="pl" href="https://amlcanada.ca/pl/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="ru" href="https://amlcanada.ca/ru/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="uk" href="https://amlcanada.ca/uk/rpaa-holding-funds-vs-in-transit.html">
+  <link rel="alternate" hreflang="x-default" href="https://amlcanada.ca/rpaa-holding-funds-vs-in-transit.html">
+  <!--/i18n:alt-->
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<svg aria-hidden="true" class="sprite" focusable="false">
+<symbol id="i-mark" viewbox="0 0 24 24"><path d="M2 8V2h6M16 2h6v6M22 16v6h-6M8 22H2v-6" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="12" cy="12" fill="var(--amber)" r="3.2"></circle></symbol>
+<symbol id="i-arrow" viewbox="0 0 16 16"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-down" viewbox="0 0 16 16"><path d="M8 2.5v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-check" viewbox="0 0 16 16"><path d="m3 8.5 3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-gap" viewbox="0 0 16 16"><circle cx="8" cy="8" fill="none" r="5.5" stroke="currentColor" stroke-width="1.5"></circle><path d="M8 5v3.6" stroke="currentColor" stroke-width="1.5"></path><circle cx="8" cy="11" fill="currentColor" r=".9"></circle></symbol>
+<symbol id="i-plus" viewbox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 20 20"><path d="M2 7h16M2 13h16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-close" viewbox="0 0 20 20"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-chev" viewbox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+<symbol id="i-chev-r" viewbox="0 0 16 16"><path d="m6 4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"></path></symbol>
+<symbol id="i-out" viewbox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"></path></symbol>
+</svg>
+<header class="nav" data-nav="">
+<div class="nav-pill">
+<a aria-label="AML Canada 首页" class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<nav aria-label="主导航" class="mega" data-mega="">
+<ul class="mega-bar">
+<li class="mega-item">
+<button aria-controls="mega-services" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">服务<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-services">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="FINTRAC 和加拿大银行注册、合规计划、外包合规官、审查与培训。" data-title="全部服务" href="services.html">全部服务<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="加拿大反洗钱合规官（MLRO）：客户准入审查、FINTRAC 报告、政策和风险评估。" data-title="外包合规官" href="outsourced-compliance-officer.html">外包合规官<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为货币服务企业、外国 MSB 和虚拟货币交易商办理 FINTRAC 注册。" data-title="MSB 注册" href="msb-registration.html">MSB 注册<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="获得 FINTRAC 注册 MSB 的两种途径：收购现成公司或自行注册。" data-title="收购或注册 MSB" href="buy-or-register-msb-canada.html">收购或注册 MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="根据您的业务编制 14 份 PCMLTFA 合规计划文件。" data-title="合规计划" href="compliance-programs.html">合规计划<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="根据 RPAA 向加拿大银行办理支付服务提供商注册。" data-title="RPAA 注册" href="rpaa-registration.html">RPAA 注册<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为 PSP 提供治理、风险、事件响应、资金保障和业务连续性框架。" data-title="RPAA 合规计划" href="rpaa-compliance-program.html">RPAA 合规计划<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一家已在 FINTRAC 注册为货币服务企业的加拿大公司。" data-title="待售 MSB" href="msb-for-sale.html">待售 MSB<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一家加拿大公司（联邦或安大略省），通常在几小时至 24 小时内注册成立。" data-title="公司注册成立" href="incorporation-canada.html">公司注册成立<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="通过持牌的安大略省公证人合作伙伴，为在境外使用的加拿大公司文件办理公证和海牙认证。" data-title="海牙认证与公证" href="apostille-notarization-canada.html">海牙认证与公证<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="一个通过FINTRAC API 报告提交（FINTRAC API report submission）方式检查、批准并提交 STR、LCTR、EFTR 和 LVCTR 的平台。" data-title="FINTRAC 报告软件" href="fintrac-reporting-software.html">FINTRAC 报告软件<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="为外国 MSB 和进入加拿大的公司提供加拿大营业地址。" data-title="加拿大地址" href="canadian-address.html">加拿大地址<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="FINTRAC 要求的两年一次审查，以及合规检查准备。" data-title="有效性审查" href="effectiveness-reviews.html">有效性审查<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="面向一线员工、合规团队和管理层的反洗钱培训。" data-title="培训" href="training.html">培训<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">全部服务</p>
+<p class="mega-desc" data-mega-desc="">FINTRAC 和加拿大银行注册、合规计划、外包合规官、审查与培训。</p>
+<a class="mega-more" data-mega-more="" href="services.html" tabindex="-1">阅读更多<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li class="mega-item">
+<button aria-controls="mega-who" aria-expanded="false" class="mega-trigger" data-mega-trigger="" type="button">服务对象<svg aria-hidden="true"><use href="#i-chev"></use></svg></button>
+<div class="mega-panel" data-mega-panel="" hidden="" id="mega-who">
+<ul class="mega-list">
+<li><a class="mega-link" data-desc="外汇交易商、汇款企业以及其他需要在 FINTRAC 注册、保持合规并按时报告的企业。" data-title="货币服务企业" href="who-we-help.html#msb">货币服务企业<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="加密货币交易所和虚拟货币交易商，它们在 FINTRAC 注册为货币服务企业，并报告大额虚拟货币交易。" data-title="虚拟货币交易商" href="who-we-help.html#vc">虚拟货币交易商<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="支付处理商、钱包及其他根据 RPAA 在加拿大银行注册的 PSP，它们通常也需在 FINTRAC 注册。" data-title="支付服务提供商" href="who-we-help.html#psp">支付服务提供商<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="在加拿大境外、为加拿大客户提供服务的公司，需要加拿大公司、注册、加拿大地址、合规官或一家可收购的已注册公司。" data-title="进入加拿大的外国企业" href="who-we-help.html#foreign">进入加拿大的外国企业<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="需要了解自身义务并在发展过程中履行这些义务的初创企业和成长型公司。" data-title="支付与金融科技公司" href="who-we-help.html#fintech">支付与金融科技公司<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+<li><a class="mega-link" data-desc="报告实体中需要额外人手、审查或团队培训的合规官。" data-title="合规官" href="who-we-help.html#officers">合规官<svg aria-hidden="true"><use href="#i-chev-r"></use></svg></a></li>
+</ul>
+<div aria-hidden="true" class="mega-preview">
+<p class="mega-title" data-mega-title="">货币服务企业</p>
+<p class="mega-desc" data-mega-desc="">外汇交易商、汇款企业以及其他需要在 FINTRAC 注册、保持合规并按时报告的企业。</p>
+<a class="mega-more" data-mega-more="" href="who-we-help.html#msb" tabindex="-1">阅读更多<svg><use href="#i-out"></use></svg></a>
+</div>
+</div>
+</li>
+<li><a class="mega-plain" href="how-we-work.html">工作方式</a></li>
+<li><a class="mega-plain" href="pricing.html">收费标准</a></li>
+<li><a class="mega-plain" href="guides.html">指南</a></li>
+<li><a class="mega-plain" href="about.html">关于我们</a></li>
+</ul>
+</nav>
+<div class="nav-end">
+        <!--i18n:switch--><details class="lang-switch" data-lang-switch><summary aria-label="语言: 简体中文"><svg aria-hidden="true" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 8h12.4M8 1.8c2 2 2 10.4 0 12.4M8 1.8c-2 2-2 10.4 0 12.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>简</span></summary><ul><li><a href="/rpaa-holding-funds-vs-in-transit.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/rpaa-holding-funds-vs-in-transit.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/rpaa-holding-funds-vs-in-transit.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/rpaa-holding-funds-vs-in-transit.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/rpaa-holding-funds-vs-in-transit.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/zh-hant/rpaa-holding-funds-vs-in-transit.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/rpaa-holding-funds-vs-in-transit.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/rpaa-holding-funds-vs-in-transit.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/rpaa-holding-funds-vs-in-transit.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/rpaa-holding-funds-vs-in-transit.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/rpaa-holding-funds-vs-in-transit.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/rpaa-holding-funds-vs-in-transit.html" hreflang="uk" lang="uk">Українська</a></li></ul></details><!--/i18n:switch-->
+<a class="nbtn nbtn-amber" data-track="nav-book" href="contact.html"><span>预约</span><span>咨询</span></a>
+<a class="nbtn nbtn-white" data-track="nav-gap-check" href="./#checker"><span>差距</span><span>检查</span></a>
+<a class="nbtn nbtn-grey" href="mailto:info@amlcanada.ca"><span>联系</span><span>我们</span></a>
+<button aria-controls="menu" aria-expanded="false" class="nav-menu" data-menu-open="" type="button">
+<svg aria-hidden="true"><use href="#i-menu"></use></svg>
+<span class="sr">菜单</span>
+</button>
+</div>
+</div>
+</header>
+<div aria-label="菜单" aria-modal="true" class="menu" data-menu="" hidden="" id="menu" role="dialog">
+<div class="menu-top">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<button class="nav-menu" data-menu-close="" type="button">
+<svg aria-hidden="true"><use href="#i-close"></use></svg>
+<span class="sr">关闭菜单</span>
+</button>
+</div>
+<nav aria-label="菜单" class="menu-links">
+<a data-menu-link="" href="./">首页</a>
+<a data-menu-link="" href="services.html">服务</a>
+<a data-menu-link="" href="who-we-help.html">服务对象</a>
+<a data-menu-link="" href="how-we-work.html">工作方式</a>
+<a data-menu-link="" href="pricing.html">收费标准</a>
+<a data-menu-link="" href="guides.html">指南</a>
+<a data-menu-link="" href="about.html">关于我们</a>
+<a data-menu-link="" href="contact.html">预约咨询</a>
+</nav>
+<div class="menu-sub">
+<a data-menu-link="" href="outsourced-compliance-officer.html">外包合规官</a><a data-menu-link="" href="msb-registration.html">MSB 注册</a><a data-menu-link="" href="buy-or-register-msb-canada.html">收购或注册 MSB</a><a data-menu-link="" href="compliance-programs.html">合规计划</a><a data-menu-link="" href="rpaa-registration.html">RPAA 注册</a><a data-menu-link="" href="rpaa-compliance-program.html">RPAA 合规计划</a><a data-menu-link="" href="msb-for-sale.html">待售 MSB</a><a data-menu-link="" href="incorporation-canada.html">公司注册成立</a><a data-menu-link="" href="apostille-notarization-canada.html">海牙认证与公证</a><a data-menu-link="" href="fintrac-reporting-software.html">FINTRAC 报告软件</a><a data-menu-link="" href="canadian-address.html">加拿大地址</a><a data-menu-link="" href="effectiveness-reviews.html">有效性审查</a><a data-menu-link="" href="training.html">培训</a>
+</div>
+<!--i18n:switch--><nav class="lang-menu" aria-label="语言"><ul><li><a href="/rpaa-holding-funds-vs-in-transit.html" hreflang="en-CA" lang="en-CA">English</a></li><li><a href="/fr/rpaa-holding-funds-vs-in-transit.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="/de/rpaa-holding-funds-vs-in-transit.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/ar/rpaa-holding-funds-vs-in-transit.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh-hans/rpaa-holding-funds-vs-in-transit.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/zh-hant/rpaa-holding-funds-vs-in-transit.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/es/rpaa-holding-funds-vs-in-transit.html" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/rpaa-holding-funds-vs-in-transit.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/it/rpaa-holding-funds-vs-in-transit.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/rpaa-holding-funds-vs-in-transit.html" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/rpaa-holding-funds-vs-in-transit.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/uk/rpaa-holding-funds-vs-in-transit.html" hreflang="uk" lang="uk">Українська</a></li></ul></nav><!--/i18n:switch-->
+    <p class="menu-note"><a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a></p>
+</div>
+<main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-theme="dark">
+<canvas aria-hidden="true" class="page-canvas" data-label="指南 · RPAA" data-page-canvas=""></canvas>
+<div aria-hidden="true" class="page-boxes" data-page-boxes=""></div>
+<div aria-hidden="true" class="page-shade"></div>
+<div class="wrap page-hero-inner">
+<nav aria-label="面包屑导航" class="crumbs"><a href="./">首页</a><span aria-hidden="true">/</span><a href="guides.html">指南</a><span aria-hidden="true">/</span><span aria-current="page">持有资金与在途资金</span></nav>
+<h1 id="page-title">持有资金还是在途？PSP 常错误分类的七种支付流程</h1>
+<p class="guide-meta">指南 · 发布于 2026 年 12 月 4 日 · 阅读时长 6 分钟 · AML Canada</p>
+<p class="page-lede">根据加拿大银行的标准，终端用户资金自支付服务提供商（PSP）收到立即转账或提取指令之时起处于在途状态，直至转账完成。没有此类指令的资金处于静止状态，而对终端用户负有该款项债务的 PSP 即属于《零售支付活动法》（RPAA）下的持有资金。以下七种流程正是这一界线常被误读之处。</p>
+</div>
+</section>
+<section aria-labelledby="tk-title" class="takeaways" data-theme="light" id="start">
+<div class="wrap">
+<div class="tk-card">
+<h2 class="fee-label" id="tk-title">要点</h2>
+<ul class="tk-list">
+<li>静止状态测试看的是：在资金由您掌握期间，是否适用立即转账指令；而处于静止状态的资金，只有在您对终端用户负有该款项债务时才属于持有。处理延迟本身（即使持续数天）并不会使资金处于静止状态。</li>
+<li>预先确定的出款日期、已存储的余额以及尚未领取款项的收款人，都会使资金处于静止状态。</li>
+<li>在终端用户资金到账之前先垫付您自己的资金，不属于持有资金。</li>
+<li>对每个流程分别进行分类。一家企业可能同时拥有位于界线两侧的流程。</li>
+</ul>
+</div>
+</div>
+</section>
+<section aria-label="指南" class="guide" data-theme="light">
+<div class="wrap legal-grid">
+<nav aria-label="本页内容" class="legal-toc">
+<p class="legal-toc-h">本页内容</p>
+<ol>
+<li><a href="#rule">在途资金与静止资金：规则</a></li>
+<li><a href="#flows">七种流程一览</a></li>
+<li><a href="#remittance">1. 即时汇款</a></li>
+<li><a href="#scheduled">2. 远期和定期转账</a></li>
+<li><a href="#unclaimed">3. 收款人未领取的资金</a></li>
+<li><a href="#wallet">4. 预充值钱包</a></li>
+<li><a href="#float">5. 出款备付金（payout float）及在外国合作伙伴处的预付资金</a></li>
+<li><a href="#payout">6. 交易平台和商户按计划出款</a></li>
+<li><a href="#refunds">7. 退款和退回的付款</a></li>
+</ol>
+</nav>
+<article class="legal-body guide-body">
+<section class="legal-sec guide-sec" id="rule">
+<h2>在途资金与静止资金：规则</h2>
+<p>当您没有立即转账指令时，资金处于静止状态；从您收到此类指令之时起直至转账或提取完成，资金处于在途状态。这是加拿大银行最近于 2026 年 12 月 2 日更新的<a href="https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/" rel="noopener">PSP 注册标准</a>对这两种状态的定义。该标准将因处理而延迟的即时转账排除在外，包括隔夜或跨日的延迟（例如针对欺诈或洗钱风险的筛查），并指出附带同步立即转账指令到账的资金不属于持有。</p>
+<p>静止状态只是测试的一半。您还必须对终端用户负有债务。我们的 <a href="rpaa-holding-funds.html">RPAA 持有资金</a>指南涵盖这两个条件以及加拿大银行的六个情景。本指南将其适用于七种流程。</p>
+</section>
+<section class="legal-sec guide-sec" id="flows">
+<h2>七种流程一览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">流程</th><th scope="col">可能的结论</th><th scope="col">最接近的加拿大银行情景</th><th scope="col">改变结论的因素</th></tr></thead>
+<tbody>
+<tr><th scope="row">1. 即时汇款</th><td>在途</td><td>持有资金情景 2；汇款情景</td><td>有余额、客户自行选择的延迟，或等待领取的资金</td></tr>
+<tr><th scope="row">2. 远期或定期转账</th><td>自收到之时起持有，直至转账日期</td><td>持有资金情景 3</td><td>仅在转账日期到来时才收取资金，或仅在附带立即指令时才接受资金</td></tr>
+<tr><th scope="row">3. 收款人未领取的资金</th><td>为收款人持有</td><td>持有资金情景 4</td><td>直接付入收款人在其他机构的自有账户</td></tr>
+<tr><th scope="row">4. 预充值钱包</th><td>持有</td><td>持有资金情景 1；汇款钱包</td><td>不对客户负有余额债务，例如客户根据其自己的合同在合作伙伴处以本人名义开立的账户（情景 6）</td></tr>
+<tr><th scope="row">5. 在外国合作伙伴处的出款备付金</th><td>备付金不属于持有（您自己的资金）；客户资金取决于指令</td><td>类比收单机构情景（自有营运资金）；就合作伙伴而言参照持有资金情景 5</td><td>客户资金留在您的账户中而无立即指令，或出款等待您对其负有债务的收款方领取</td></tr>
+<tr><th scope="row">6. 交易平台或商户按计划出款</th><td>持有至出款</td><td>C 交易平台；收单机构情景</td><td>收到后立即出款，或从不将卖家资金收入您自己的账户（A 交易平台和 B 交易平台）</td></tr>
+<tr><th scope="row">7. 退款和退回的付款</th><td>等待期间很可能属于持有</td><td>无直接对应情景</td><td>立即退回款项的指令</td></tr>
+</tbody>
+</table></div>
+<p>流程 5 和流程 7 是我们对标准的解读。加拿大银行尚未就其中任何一种发布情景，每家 PSP 都必须评估自身情况。您的答案会影响申请中所持资金的数据，因此请在提交前对每个流程进行分类。请参阅我们的 <a href="rpaa-registration.html">RPAA 注册</a>服务。</p>
+</section>
+<section class="legal-sec guide-sec" id="remittance">
+<h2>1. 即时汇款</h2>
+<p>附带立即转账指令发送的资金处于在途状态，即使需要数天才能到账。在加拿大银行的持有资金情景 2 中，由于欺诈和反洗钱检查以及境外合作伙伴的原因，转账需要 48 至 72 小时，B 公司并不持有资金。加拿大银行的<a href="https://www.bankofcanada.ca/2024/08/case-scenarios-about-remittance-service-providers/" rel="noopener">汇款情景</a>对立即汇出资金的汇款运营商也得出了相同结论。标准中的处理延迟排除条款提到了合规筛查以及隔夜或跨日的延迟，而加拿大银行的情景最长涉及 72 小时。两者都没有直接涉及更长时间的暂扣，例如在等待客户回复信息请求期间冻结的资金，因此请根据具体情况评估每一次长时间暂扣。如果立即转账指令仍然适用，且在您等待期间客户无法提取或改变资金去向，则这些资金看起来属于在途资金，如情景 2 所示。如果客户可以取回资金或将其转往别处，则这些资金很可能看起来属于静止资金，而如果您对客户负有该款项债务，即属于持有。请记录您的推理。</p>
+</section>
+<section class="legal-sec guide-sec" id="scheduled">
+<h2>2. 远期和定期转账</h2>
+<p>安排在日后进行的转账会使资金在转账日期之前处于静止状态。在持有资金情景 3 中，B 公司自收到资金之时起持有资金，直至预定日期，因为在此之前客户可以更改转账或取回资金。标准指出，对于远期转账，您在转账日期到来时停止持有资金。</p>
+</section>
+<section class="legal-sec guide-sec" id="unclaimed">
+<h2>3. 收款人未领取的资金</h2>
+<p>等待收款人领取的资金，在处理结束后即为收款人持有。在持有资金情景 4 中，收款人选择一周后领取现金，B 公司代表收款人持有资金。<a href="https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/" rel="noopener">标准</a>还涵盖等待收款人采取行动的资金，包括付款人仍可撤销或取消转账的情形。</p>
+</section>
+<section class="legal-sec guide-sec" id="wallet">
+<h2>4. 预充值钱包</h2>
+<p>客户充值后日后再使用的余额属于持有。这就是持有资金情景 1，A 公司的电子钱包资金存放在以其名义开立的银行账户中。在<a href="https://www.bankofcanada.ca/2024/08/case-scenarios-about-remittance-service-providers/" rel="noopener">汇款情景</a>中，增设多币种钱包的提供商同样持有资金。如果您不对客户负有余额债务，结论就会改变，例如在持有资金情景 6 中，账户以客户本人名义开立于合作机构，且客户与该机构订有自己的合同。我们关于<a href="rpaa-psp-emi-baas-holding-funds.html">使用英国和欧盟 EMI 的 PSP</a> 的指南将此适用于 virtual IBAN 和主账户（master account）安排。</p>
+</section>
+<section class="legal-sec guide-sec" id="float">
+<h2>5. 出款备付金（payout float）及在外国合作伙伴处的预付资金</h2>
+<p>您用自有资金预先汇给出款合作伙伴的款项不是终端用户资金，因此并非为终端用户持有。标准指出，持有始于您在自己拥有的账户中收到终端用户资金之时。在加拿大银行的<a href="https://www.bankofcanada.ca/2024/10/case-scenarios-about-acquirers/" rel="noopener">收单机构情景</a>中，在银行卡资金到账之前用自有营运资金每日向商户付款的收单机构不属于持有资金。加拿大银行的<a href="https://www.bankofcanada.ca/wp-content/uploads/2024/02/safeguarding-end-user-funds.pdf" rel="noopener">资金保障指引</a>对结算前垫付给商户的自有资金也作同样处理。</p>
+<p>看看接下来会发生什么。如果您已经用备付金向收款方付款，之后到账的客户资金用于偿还您的垫款，这与加拿大银行情景中收单机构在结算时收回垫款类似，您对客户并不负有该款项债务。如果客户资金在出款之前到账，且适用立即指令，则属于在途资金。如果资金留在您的账户中且没有指令，则适用流程 4。如果出款等待收款方领取，则流程 3 适用于对收款方负有该款项债务的 PSP。在持有资金情景 5 中，根据立即指令将资金转交给合作伙伴的 PSP 不属于持有资金。如果资金经过中介机构，标准指出只有最初和最终的 PSP 才可能持有资金。</p>
+</section>
+<section class="legal-sec guide-sec" id="payout">
+<h2>6. 交易平台和商户按计划出款</h2>
+<p>预先确定的出款日期不是立即转账指令，因此等待出款的资金处于静止状态。在加拿大银行的<a href="https://www.bankofcanada.ca/2025/12/case-scenarios-about-marketplaces/" rel="noopener">交易平台情景</a>中，C 交易平台将销售款项收入其银行账户，并按固定的每周计划向卖家付款，属于持有资金。在<a href="https://www.bankofcanada.ca/2024/10/case-scenarios-about-acquirers/" rel="noopener">收单机构情景</a>中，在固定日期、每周或每月出款的收单机构自收到资金起持有资金，直至出款日；而收到资金后立即出款的支付便利商则不持有。加拿大银行尚未发布关于次日出款的情景。只有当资金自您收到之时起就受立即转账指令约束、且延迟源于处理时，次日出款才可能属于在途，因此请记录造成延迟的处理步骤。</p>
+</section>
+<section class="legal-sec guide-sec" id="refunds">
+<h2>7. 退款和退回的付款</h2>
+<p>加拿大银行尚未发布关于退款或退回付款的情景，因此请适用标准。退回并重新记入您账户、应付给客户、但尚无关于汇往何处指令的付款，看起来属于您负有债务的静止资金，在您退还之前很可能属于持有。根据将款项退回原处的立即指令处理的退款，看起来属于在途资金。加拿大银行的<a href="https://www.bankofcanada.ca/wp-content/uploads/2024/02/safeguarding-end-user-funds.pdf" rel="noopener">资金保障指引</a>指出，商户处理商专门为弥补拒付（chargeback）或欺诈而预留的资金不属于持有，因此请将准备金与客户退款分开分类。该排除仅涵盖为上述目的预留的资金。您保留至日后出款日期的商户款项属于持有，如收单机构情景所示。如果您在上述任何流程中持有资金，我们关于 <a href="rpaa-safeguarding-end-user-funds.html">RPAA 终端用户资金保障</a>的指南将说明随之而来的要求。</p>
+</section>
+<p class="sources">资料来源：<a href="https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/" rel="noopener">加拿大银行，支付服务提供商注册标准</a>；<a href="https://www.bankofcanada.ca/2024/10/case-scenarios-about-holding-funds/" rel="noopener">加拿大银行，关于持有资金的案例情景</a>；<a href="https://www.bankofcanada.ca/2024/10/case-scenarios-about-acquirers/" rel="noopener">加拿大银行，关于收单机构的案例情景</a>；<a href="https://www.bankofcanada.ca/2025/12/case-scenarios-about-marketplaces/" rel="noopener">加拿大银行，关于交易平台的案例情景</a>；<a href="https://www.bankofcanada.ca/2024/08/case-scenarios-about-remittance-service-providers/" rel="noopener">加拿大银行，关于汇款服务提供商的案例情景</a>；<a href="https://www.bankofcanada.ca/wp-content/uploads/2024/02/safeguarding-end-user-funds.pdf" rel="noopener">加拿大银行，终端用户资金保障指引</a>。核查日期：2026 年 12 月 4 日。一般性信息，不构成法律意见。</p>
+</article>
+</div>
+</section>
+<section aria-label="相关服务" class="gcta" data-theme="light">
+<div class="wrap">
+<a class="gcta-card" data-theme="dark" data-track="guide-service" href="rpaa-registration.html">
+<span class="fee-label">需要帮助吗？</span>
+<span class="gcta-name">RPAA 注册</span>
+<span class="gcta-desc">根据 RPAA 向加拿大银行办理支付服务提供商注册。</span>
+<span class="gcta-price">3,500美元 + 加拿大银行费用</span>
+<span aria-hidden="true" class="gcta-go"><svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="faq faq-inner" data-theme="light">
+<div class="wrap faq-grid">
+<div class="faq-head">
+<h2 id="faq-title">持有资金与在途资金：常见问题</h2>
+<p>仍不确定？<a href="contact.html">预约咨询</a>或发送邮件至 <a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>。</p>
+</div>
+<div class="faq-panel">
+<details><summary>在途资金与静止资金有什么区别？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>根据加拿大银行的标准，资金自 PSP 收到立即转账或提取指令之时起处于在途状态，直至转账完成。没有此类指令的资金处于静止状态。</p></details>
+<details><summary>处理延迟是否意味着我在持有资金？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>如果资金附带立即转账指令到账，则不是。标准将因处理而延迟的即时转账排除在外，包括针对欺诈或洗钱风险的隔夜或跨日筛查。</p></details>
+<details><summary>每周向商户出款是否属于持有资金？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>如果资金先进入您自己的账户，则很可能属于。在加拿大银行的交易平台和收单机构情景中，在提供商账户中等待按固定每周日期或其他既定日期出款的资金，在出款日之前属于持有。卖家资金直接进入另一家 PSP 的交易平台（如 B 交易平台）则不持有这些资金。</p></details>
+<details><summary>拒付准备金是否属于持有资金？<svg aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>加拿大银行的资金保障指引指出，商户处理商专门为弥补拒付或欺诈而预留的资金不属于持有。</p></details>
+</div>
+</div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在途资金与静止资金有什么区别？","acceptedAnswer":{"@type":"Answer","text":"根据加拿大银行的标准，资金自 PSP 收到立即转账或提取指令之时起处于在途状态，直至转账完成。没有此类指令的资金处于静止状态。"}},{"@type":"Question","name":"处理延迟是否意味着我在持有资金？","acceptedAnswer":{"@type":"Answer","text":"如果资金附带立即转账指令到账，则不是。标准将因处理而延迟的即时转账排除在外，包括针对欺诈或洗钱风险的隔夜或跨日筛查。"}},{"@type":"Question","name":"每周向商户出款是否属于持有资金？","acceptedAnswer":{"@type":"Answer","text":"如果资金先进入您自己的账户，则很可能属于。在加拿大银行的交易平台和收单机构情景中，在提供商账户中等待按固定每周日期或其他既定日期出款的资金，在出款日之前属于持有。卖家资金直接进入另一家 PSP 的交易平台（如 B 交易平台）则不持有这些资金。"}},{"@type":"Question","name":"拒付准备金是否属于持有资金？","acceptedAnswer":{"@type":"Answer","text":"加拿大银行的资金保障指引指出，商户处理商专门为弥补拒付或欺诈而预留的资金不属于持有。"}}]}</script>
+<section aria-labelledby="gm-title" class="guides-more" data-theme="light">
+<div class="wrap">
+<h2 id="gm-title">更多指南</h2>
+<div class="gcard-grid">
+<a class="gcard" data-reveal="" href="rpaa-holding-funds.html">
+<span class="gcard-tag">RPAA</span>
+<h3>RPAA 持有资金：加拿大银行的六个情景</h3>
+<p>持有资金是《零售支付活动法》（RPAA）规定的支付职能之一。根据加拿大银行的标准，当支付服务提供商（PSP）将终端用户的资金保持在静止状态并可供日后提取或转账，且就该款项对终端用户负有债务时，即属于持有资金。加拿大银行的六个案例情景说明了界线所在。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="rpaa-safeguarding-end-user-funds.html">
+<span class="gcard-tag">RPAA</span>
+<h3>RPAA 终端用户资金保障</h3>
+<p>自 2025 年 9 月 8 日起，为用户持有资金的支付服务提供商必须对这些资金进行保障，方式可以是以信托形式存放于信托账户，也可以是存放于有保险或担保支持的独立账户。它还需要一套书面的资金保障框架，并至少每三年进行一次独立审查。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+<a class="gcard" data-reveal="" href="who-must-register-psp-rpaa.html">
+<span class="gcard-tag">RPAA</span>
+<h3>谁必须根据 RPAA 注册为 PSP？</h3>
+<p>如果您作为一项独立业务，为以加元或外币进行的电子转账执行支付功能，与加拿大存在关联，且不适用任何豁免，就必须在加拿大银行注册。本指南展示了加拿大银行如何将这一测试的每个部分应用于实际的商业模式。</p>
+<span class="link-ink">阅读指南 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="close-title" class="close" data-theme="dark">
+<canvas aria-hidden="true" class="close-canvas" data-close-canvas=""></canvas>
+<div class="wrap close-inner">
+<h2 id="close-title">告诉我们您需要哪方面的帮助。</h2>
+<a class="btn btn-amber" data-track="close-book" href="contact.html?need=rpaa">预约咨询 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
+</section>
+<p class="i18n-note wrap">本页译自英文。如有出入，以英文版本为准。 <a href="https://amlcanada.ca/rpaa-holding-funds-vs-in-transit.html" hreflang="en-CA" lang="en-CA">阅读英文版</a></p></main>
+<footer class="footer" data-theme="dark">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="./">
+<svg aria-hidden="true" class="brand-mark"><use href="#i-mark"></use></svg>
+<span>AML Canada</span>
+</a>
+<p>加拿大反洗钱与监管合规服务。私营咨询公司，与 FINTRAC 或加拿大银行没有关联。</p>
+</div>
+<nav aria-label="服务" class="footer-col">
+<p class="footer-h">服务</p>
+<a href="outsourced-compliance-officer.html">外包合规官</a>
+<a href="msb-registration.html">MSB 注册</a>
+<a href="buy-or-register-msb-canada.html">收购或注册 MSB</a>
+<a href="compliance-programs.html">合规计划</a>
+<a href="rpaa-registration.html">RPAA 注册</a>
+<a href="rpaa-compliance-program.html">RPAA 合规计划</a>
+<a href="msb-for-sale.html">待售 MSB</a>
+<a href="incorporation-canada.html">公司注册成立</a>
+<a href="apostille-notarization-canada.html">海牙认证与公证</a>
+<a href="fintrac-reporting-software.html">FINTRAC 报告软件</a>
+<a href="canadian-address.html">加拿大地址</a>
+<a href="effectiveness-reviews.html">有效性审查</a>
+<a href="training.html">培训</a>
+</nav>
+<nav aria-label="公司" class="footer-col">
+<p class="footer-h">公司</p>
+<a href="who-we-help.html">服务对象</a>
+<a href="how-we-work.html">工作方式</a>
+<a href="pricing.html">收费标准</a>
+<a href="guides.html">指南</a>
+<a href="about.html">关于我们</a>
+<a href="../careers.html">招聘</a>
+<a href="contact.html">预约咨询</a>
+</nav>
+<div class="footer-col">
+<p class="footer-h">联系方式</p>
+<a href="mailto:info@amlcanada.ca">info@amlcanada.ca</a>
+<a href="tel:+18078060444">+1 807-806-0444</a>
+<a href="https://wa.me/18078060444" rel="noopener">WhatsApp</a>
+<a href="https://t.me/sabbasi_1" rel="noopener">Telegram</a>
+<a href="https://www.linkedin.com/company/amlcanada/" rel="noopener">LinkedIn</a>
+<address>Suite 211, 320 Matheson Blvd West<br/>Mississauga, ON L5R 3R1</address>
+</div>
+</div>
+<div class="wrap footer-base">
+<p>© <span data-year="">2026</span> ComplyFactor Limited。AML Canada 由 <a href="https://complyfactor.com" rel="noopener">ComplyFactor Limited</a> 运营。</p>
+<p class="footer-legal"><a href="../privacy.html">隐私</a><a href="../terms.html">条款</a><button class="footer-cookie" data-consent-open="" hidden="" type="button">Cookie 设置</button></p>
+</div>
+<div class="wrap footer-note"><p>本网站信息仅为一般性信息，不构成法律意见。</p></div>
+</footer>
+<div aria-label="Cookie 设置" class="consent" data-consent="" hidden="" role="region">
+<p>我们希望使用 Google Analytics 和 Microsoft Clarity 的 Cookie 来了解本网站的使用情况。只有在您同意后才会加载。<a href="../privacy.html#cookies">我们如何使用数据</a></p>
+<div class="consent-actions">
+<button class="nbtn nbtn-grey" data-consent-no="" type="button"><span>拒绝</span></button>
+<button class="nbtn nbtn-amber" data-consent-yes="" type="button"><span>接受</span></button>
+</div>
+</div>
+<script defer="" src="../site-config.js"></script>
+<script defer="" src="../analytics.js"></script>
+<script>window.I18N={"Client · ID verified": "客户 · 身份已核实", "4 cash deposits · 24h · $9,600 avg": "4笔现金存款 · 24小时 · 平均9,600加元", "Intl EFT · $14,500 · Reportable": "国际电子资金转账 · 14,500加元 · 须报告", "Name screen · Clear": "姓名筛查 · 无匹配", "FINTRAC registration": "FINTRAC 注册", "MSB registration": "MSB 注册", "A representative for service in Canada": "一名在加拿大的送达代表", "A named compliance officer": "一名指定的合规官", "Compliance programs": "合规计划", "Written policies and procedures": "书面政策和程序", "A documented risk assessment": "一份书面风险评估", "An ongoing training program": "持续的培训计划", "Training": "培训", "An effectiveness review in the last two years": "过去两年内进行过有效性审查", "Effectiveness reviews": "有效性审查", "FINTRAC registration, in progress": "FINTRAC 注册，进行中", "In place": "已到位", "of {total}": "/ {total}", "{have} of {total} in place.": "已具备 {have}/{total} 项。", "Gaps: {list}.": "缺口：{list}。", "No gaps flagged. We'd like a second opinion.": "未发现缺口。我们希望听取第二意见。", "and": "和", "That email address doesn't look complete. Please check it.": "该电子邮件地址似乎不完整。请检查。", "Please add your {list}.": "请填写您的{list}。", "Sending…": "正在发送…", "Thank you. We'll be in touch to find a time.": "谢谢。我们会与您联系约定时间。", "Online requests aren't switched on yet. Please email info@amlcanada.ca and we'll find a time.": "在线申请尚未开通。请发送电子邮件至 info@amlcanada.ca，我们会与您约定时间。", "That didn't go through. Please check your connection and try again.": "提交未成功。请检查您的网络连接后重试。", "Showing {n} of {total}": "显示 {n} / {total}"}</script><script defer="" src="../main.js"></script>
+</body>
+</html>
