@@ -2758,7 +2758,7 @@ SR1_REGREGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-121/Full
 
 GUIDES["msb-compliance-officer-requirements-canada.html"] = dict(
     checked="11 November 2026",
-    modified="2026-11-23",
+    modified="2026-12-05",
     title="FINTRAC Compliance Officer Requirements, With MSB Specifics | AML Canada",
     desc="FINTRAC compliance officer requirements: who can be the AML compliance officer, what the law requires versus what FINTRAC expects, MSB specifics and outsourcing.",
     crumb="FINTRAC compliance officer requirements",
@@ -2773,6 +2773,7 @@ GUIDES["msb-compliance-officer-requirements-canada.html"] = dict(
                "Delegating or outsourcing the work doesn't move responsibility. The officer stays responsible for implementing the program, and your business stays responsible for meeting the requirements."],
     sections=[
         ("requirements", "What are FINTRAC's compliance officer requirements?", f"""          <p>Every money services business and foreign money services business, like every other business FINTRAC regulates, must appoint a person who is responsible for implementing its compliance program. That is the legal requirement, in paragraph 156(1)(a) of the <a href="{SR1_S156}" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations</a>. FINTRAC's guidance then describes what the person needs to do the job.</p>
+          <p>The role goes by several names. Job ads and providers call the same person the AML officer, AML compliance officer, money laundering reporting officer (MLRO) or chief anti-money laundering officer (CAMLO). FINTRAC's term is compliance officer, and the requirements in this guide apply whatever title you give the role.</p>
           <p>The duty to have a compliance program comes from subsection 9.6(1) of the <a href="{SR1_S96}" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Act</a> (PCMLTFA), which applies to every person or entity referred to in section 5 of the Act. MSBs and foreign MSBs are both in section 5. Appointing a compliance officer is the first of the program's elements; the others are covered in our guide to <a href="fintrac-compliance-program-requirements.html">FINTRAC compliance program requirements</a>.</p>
           <p>FINTRAC says that appointing someone isn't enough on its own. In its <a href="{F_G4}" rel="noopener">compliance program guidance</a>, the appointed officer is responsible for implementing every element of the program.</p>"""),
         ("required-expected", "Required by law, expected by FINTRAC, or best practice", f"""          <p>As of 11 November 2026, the rules on compliance officers fall into three groups: what the Act and regulations require, what FINTRAC's guidance says the officer needs and its examiners check, and what FINTRAC calls best practice. This table sorts each point and names the source.</p>
@@ -3243,7 +3244,8 @@ GUIDES["fintrac-training-requirements.html"] = dict(
             <li>the compliance officer, senior management, information technology staff and internal auditors.</li>
           </ul>
           <p>FINTRAC's glossary defines a mandatary as a person who acts for another person or entity under a mandate or agreement. If someone acts for you under a contract, check whether they belong in the plan.</p>
-          <p>The compliance officer needs training too. <a href="{F_CAM}" rel="noopener">FINTRAC's assessment manual</a> says examiners look at the officer's background and experience, and at the training you have given them. They check that the officer knows your business's functions and structure and your sector's money laundering and terrorist financing risks.</p>"""),
+          <p>The compliance officer needs training too. <a href="{F_CAM}" rel="noopener">FINTRAC's assessment manual</a> says examiners look at the officer's background and experience, and at the training you have given them. They check that the officer knows your business's functions and structure and your sector's money laundering and terrorist financing risks.</p>
+          <p>Who can hold the role, and what FINTRAC expects of them, is covered in our guide to <a href="msb-compliance-officer-requirements-canada.html">FINTRAC compliance officer requirements</a>.</p>"""),
         ("topics", "What should FINTRAC compliance training cover?", f"""          <p>FINTRAC says your training program should explain five things to the people who act for you. Those are your obligations under the Act and Regulations, background on money laundering and terrorist financing, how your business could be vulnerable, your own policies and procedures, and each person's role in detecting and deterring suspicious activity.</p>
           <ol>
             <li><strong>Your requirements</strong> under the PCMLTFA and its Regulations.</li>

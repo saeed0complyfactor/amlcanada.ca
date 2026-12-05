@@ -974,7 +974,8 @@ DEEP["training.html"] = dict(
             <li><strong>How often.</strong> At regular intervals, when certain events happen, or both. Our guide explains <a href="fintrac-training-requirements.html#frequency">how often AML training is required</a>.</li>
           </ul>
           <p>The program should also keep a record of the training delivered, such as the date, the attendees and the topics covered. The program and plan should fit your size, structure and complexity, and your exposure to money laundering, terrorist financing and sanctions evasion risk.</p>"""),
-        ("roles", "Training for each role", """          <p>Front-line staff learn to recognize unusual activity, identify clients and know when and how to escalate. Compliance teams cover reviews, reporting, the 24-hour rule and deadlines, and how to document decisions. Senior management covers their responsibilities for the program and how to oversee it.</p>"""),
+        ("roles", "Training for each role", """          <p>Front-line staff learn to recognize unusual activity, identify clients and know when and how to escalate. Compliance teams cover reviews, reporting, the 24-hour rule and deadlines, and how to document decisions. Senior management covers their responsibilities for the program and how to oversee it.</p>
+          <p>Your compliance officer needs training too. Who can hold the role, and what FINTRAC expects of them, is covered in our guide to <a href="msb-compliance-officer-requirements-canada.html">FINTRAC compliance officer requirements</a>.</p>"""),
         ("records", "Training records", """          <p>Being able to show who was trained, on what and when is part of showing your program works. We help you keep those records, ready for your effectiveness review or a FINTRAC examination.</p>"""),
     ],
     sources=[("FINTRAC, Compliance program requirements", F_G4), ("FINTRAC, Videos: learning resources", F_VIDEOS)],
