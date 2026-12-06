@@ -28,7 +28,7 @@ F_API = "https://fintrac-canafe.canada.ca/reporting-declaration/info/api/api-eng
 F_DIR = "https://fintrac-canafe.canada.ca/obligations/directives-eng"
 F_RBA = "https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/rba/rba-eng"
 B_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
-B_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
+B_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
 B_RPT = "https://www.bankofcanada.ca/2026/06/reminder-psp-reporting-obligations-under-rpaa/"
 B_ACQ = "https://www.bankofcanada.ca/2024/08/acquisitions-of-control-and-prescribed-changes/"
 B_SG = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/safeguarding-end-user-funds.pdf"
@@ -252,8 +252,8 @@ GUIDES["fintrac-reporting-requirements.html"] = dict(
 
 # ------------------------------------------------------------------ 5. RPAA
 GUIDES["rpaa-registration-guide.html"] = dict(
-    modified="2026-11-23",
-    checked="23 November 2026",
+    modified="2026-12-05",
+    checked="5 December 2026",
     title="RPAA Registration: How to Apply to the Bank of Canada | AML Canada",
     desc="How to apply for RPAA registration as a payment service provider: scope, PSP Connect, the application, the Bank's fee, its questions and the decision.",
     crumb="How to apply for RPAA registration",
@@ -268,7 +268,7 @@ GUIDES["rpaa-registration-guide.html"] = dict(
                "Applicants from 8 September 2025 onward can't operate until they are registered."],
     sections=[
         ("apply", "How to apply for RPAA registration: 6 steps", f"""          <ol>
-            <li><strong>Check that the RPAA applies.</strong> You must register if you perform one of the five payment functions as a service that isn't incidental to another service or business activity, in relation to an electronic funds transfer in a fiat currency or a prescribed unit, with a place of business in Canada or by directing services at, and performing them for, individuals or entities in Canada, and neither you nor the activity is excluded. The Bank's <a href="{B_CRIT}" rel="noopener">registration criteria</a> set out the test, and our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through it with examples.</li>
+            <li><strong>Check that the RPAA applies.</strong> You must register if you perform one of the six payment functions as a service that isn't incidental to another service or business activity, in relation to an electronic funds transfer in a fiat currency or a prescribed unit, with a place of business in Canada or by directing services at, and performing them for, individuals or entities in Canada, and neither you nor the activity is excluded. The Bank's <a href="{B_CRIT}" rel="noopener">registration criteria</a> set out the test, and our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through it with examples.</li>
             <li><strong>Create a PSP Connect account.</strong> You apply through <a href="{B_PSPC}" rel="noopener">PSP Connect</a>, the Bank's online portal. The Bank's <a href="{B_REG_GUIDE}" rel="noopener">step-by-step guide</a> says the email address you sign up with can be linked to only one application or entity, and the person who creates the account becomes the organization's administrator, who can add other representatives later. Our <a href="psp-connect-guide.html">PSP Connect guide</a> explains users and roles.</li>
             <li><strong>Prepare the application.</strong> Section 29 of the RPAA sets out what the application must contain. The Bank's form asks about your contact details, business structure and ownership, payment functions, transfers and currencies, where you operate, transaction values and volumes, end users, your risk management and incident response framework, personal and financial information, third-party service providers, agents and mandataries, affiliated entities, FINTRAC registration and any provincial registration. You can save the form and finish it later.</li>
             <li><strong>Pay the fee and submit.</strong> The Bank charges a one-time, non-refundable application fee and evaluates an application only once the fee is paid in full. It was $2,500 when registration opened in November 2024 and is indexed to inflation, so confirm the current amount on the Bank's <a href="{B_FEE}" rel="noopener">fee page</a> before you pay. The step-by-step guide lists Visa, Mastercard, Discover, UnionPay, Visa Debit and Mastercard Debit as accepted cards. After you submit, PSP Connect confirms receipt and shows the application under "Registration Details".</li>
@@ -284,14 +284,16 @@ GUIDES["rpaa-registration-guide.html"] = dict(
           <p>Applicants still being processed appear on the Bank's list of applicants, with their date of application. Our guide on <a href="check-bank-of-canada-psp-registration.html">checking Bank of Canada PSP registration</a> explains the lists.</p>"""),
         ("what-is", "What the RPAA is", f"""          <p>The <a href="{L_RPAA}" rel="noopener">Retail Payment Activities Act</a> (RPAA) brought payment service providers (PSPs) under federal supervision for the first time. Payment processors, digital wallets and money transfer apps are typical examples. The Bank of Canada supervises them, with a focus on three things: managing operational risk, responding to incidents, and protecting the funds PSPs hold for their users.</p>
           <p>The Act defines a PSP as an individual or entity that performs payment functions as a service or business activity that isn't incidental to another service or business activity. A retail payment activity is a payment function performed in relation to an electronic funds transfer in Canadian or another currency.</p>"""),
-        ("payment-functions", "The five payment functions", """          <p>The Act lists five payment functions. A PSP performs one or more of them for end users:</p>
+        ("payment-functions", "The six payment functions", f"""          <p>The Act lists six payment functions. A PSP performs one or more of them for end users:</p>
           <ul>
             <li>keeping an account for one or more end users that's used for electronic funds transfers;</li>
             <li>holding funds for an end user until they're withdrawn or sent to someone else;</li>
             <li>starting an electronic funds transfer when an end user asks for it;</li>
             <li>authorizing an electronic funds transfer, or transmitting, receiving or facilitating the instruction for one;</li>
-            <li>clearing or settlement services.</li>
-          </ul>"""),
+            <li>clearing or settlement services;</li>
+            <li>transmitting or maintaining an end user's encrypted or tokenized payment instrument, or an end user's private key, whether or not the key is encrypted or tokenized.</li>
+          </ul>
+          <p>The sixth function came into force on 1 December 2026. The Bank's <a href="{B_CRIT}" rel="noopener">registration criteria</a>, updated on 2 December 2026, explain it, and our <a href="rpaa-digital-wallet-payment-function-in-force.html">post on the change</a> covers what it means for wallets and tokenization services.</p>"""),
         ("scope", "Who the Act covers", f"""          <p>The RPAA applies to retail payment activities performed by a PSP with a place of business in Canada. It also applies to a PSP outside Canada that directs retail payment activities at individuals or entities in Canada and performs them for end users in Canada (RPAA section 5).</p>
           <p>A new PSP must register with the Bank before it performs any retail payment activities, according to the <a href="{B_CRIT}" rel="noopener">Bank's registration criteria</a>. Registered PSPs are listed on the Bank's public registry.</p>"""),
         ("exclusions", "What's excluded", """          <p>Sections 6 to 10 of the Act set out exclusions. Some institutions are outside the RPAA, including banks, authorized foreign banks, provincially regulated credit unions and caisses populaires, insurance companies, federal trust and loan companies, and provincially regulated trust companies.</p>
@@ -1292,7 +1294,7 @@ RP_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
 RP_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
 RP_PCMLTFA = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html"
 RP_AMP = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html"
-RP_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
+RP_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
 RP_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
 RP_FW = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/"
 RP_FEE = "https://www.bankofcanada.ca/2024/10/registration-application-fee/"
@@ -1318,7 +1320,8 @@ RP_INC_GUIDE = "https://www.bankofcanada.ca/wp-content/uploads/2025/05/how-compl
 
 # ------------------------------------------------------------------ RPAA 1. who must register as a PSP
 GUIDES["who-must-register-psp-rpaa.html"] = dict(
-    checked="21 October 2026",
+    modified="2026-12-05",
+    checked="5 December 2026",
     title="Who Must Register as a PSP Under the RPAA? | AML Canada",
     desc="Who must register as a payment service provider under the RPAA: the Bank of Canada's four-part test, the incidental test, exclusions and examples.",
     crumb="Who must register as a PSP",
@@ -1332,21 +1335,22 @@ GUIDES["who-must-register-psp-rpaa.html"] = dict(
                "Payments are incidental only when they exist to support another business. Separate fees, user expectations and payment marketing point the other way.",
                "Agents of a registered PSP are covered by it. Third-party providers and agents of excluded banks are not."],
     sections=[
-        ("test", "The four-part test", f"""          <p>The Bank of Canada's supervisory policy, <a href="{RP_CRIT}" rel="noopener">Criteria for registering payment service providers</a> (last updated June 29, 2026), sets out a four-part test. You must register if all four parts are true:</p>
+        ("test", "The four-part test", f"""          <p>The Bank of Canada's supervisory policy, <a href="{RP_CRIT}" rel="noopener">Criteria for registering payment service providers</a> (last updated December 2, 2026), sets out a four-part test. You must register if all four parts are true:</p>
           <ol>
-            <li>You perform at least one of the five payment functions as a service or business activity that isn't incidental to another service or business activity. That makes you a payment service provider (PSP).</li>
+            <li>You perform at least one of the six payment functions as a service or business activity that isn't incidental to another service or business activity. That makes you a payment service provider (PSP).</li>
             <li>The payment function relates to an electronic funds transfer (EFT) in Canadian dollars, a foreign currency or a unit that meets prescribed criteria. That makes it a retail payment activity. Cash isn't an EFT.</li>
             <li>You have a place of business in Canada, or you direct retail payment activities at people or entities in Canada and perform them for end users here.</li>
             <li>Neither you nor the activity is excluded.</li>
           </ol>
           <p>Registration must be in place before you perform any retail payment activities (<a href="{RP_ACT}" rel="noopener">RPAA</a> section 23). The Bank's <a href="{RP_FAQ}" rel="noopener">FAQ</a> says every PSP in scope must register for itself, regardless of size or revenue.</p>"""),
-        ("functions", "How the Bank reads the five payment functions", """          <p>Section 2 of the Act lists the payment functions. The Bank's policy explains how it reads each one, and some reach further than businesses expect:</p>
+        ("functions", "How the Bank reads the six payment functions", f"""          <p>Section 2 of the Act lists the payment functions. The Bank's policy explains how it reads each one, and some reach further than businesses expect:</p>
           <ul>
             <li><strong>Providing or maintaining an account.</strong> Storing personal or financial information about an identifiable end user for future EFTs counts. You don't need to hold any funds. Collecting data for a single transaction usually doesn't count.</li>
             <li><strong>Holding funds.</strong> Funds are held when they're at rest, available for later withdrawal or transfer, and owed to the end user. Funds in transit aren't held. If you do hold funds, our <a href="rpaa-safeguarding-end-user-funds.html">safeguarding guide</a> explains what follows.</li>
             <li><strong>Initiating an EFT.</strong> You initiate a transfer when you create the first payment instruction by capturing and packaging the payer's or payee's data. This covers push and pull payments.</li>
             <li><strong>Authorizing or transmitting instructions.</strong> This includes enabling consent, confirming funds are available, and providing the platforms or interfaces that carry payment instructions.</li>
             <li><strong>Clearing or settlement.</strong> Clearing includes netting and calculating positions before settlement. Settlement includes posting debits and credits. Software used only for a merchant's accounting or reporting usually doesn't count.</li>
+            <li><strong>Transmitting or maintaining a tokenized instrument or private key.</strong> This function came into force on 1 December 2026. You perform it if you send, receive, store or otherwise facilitate the use of an end user's payment credentials in an encrypted or tokenized format, or transmit or maintain an end user's private key. The Bank says it may address private keys in future guidance. Our <a href="rpaa-digital-wallet-payment-function-in-force.html">post on the change</a> has the Bank's assessment questions.</li>
           </ul>
           <p>An end user is the payer or payee, who may not be your direct customer when several PSPs are involved.</p>"""),
         ("incidental", "The incidental test", f"""          <p>A business that performs payment functions only to support another business isn't a PSP. The Act builds this into the PSP definition, and section 3 of the <a href="{RP_REGS}" rel="noopener">Retail Payment Activities Regulations</a> excludes an incidental retail payment activity unless the other business itself consists of performing a payment function.</p>
@@ -1388,7 +1392,7 @@ GUIDES["who-must-register-psp-rpaa.html"] = dict(
           <p>Third-party service providers, which supply a PSP with a payment-related service under contract, aren't excluded. The PSP discloses them and stays responsible for them. Each affiliated PSP in a group also registers separately, even when its parent is registered.</p>"""),
         ("next", "Before you apply", f"""          <p>Run the four parts for each product line and keep a written record. The Bank's <a href="{RP_REFUSE}" rel="noopener">refusal policy</a> lists, among its grounds, that the RPAA doesn't apply to the applicant. Many businesses that register with the Bank also need FINTRAC registration. Our guide to <a href="rpaa-vs-fintrac-msb-registration.html">RPAA vs FINTRAC MSB registration</a> explains how the two fit together, and our <a href="rpaa-registration.html">RPAA registration service</a> starts with this scoping work before preparing the application.</p>"""),
     ],
-    faqs=[("Do I need to register with the Bank of Canada if I don't hold customer funds?", "Possibly. Holding funds is only one of the five payment functions. A payment gateway that captures card data and relays it to a processor is a PSP in the Bank's own example, even though it never handles funds."),
+    faqs=[("Do I need to register with the Bank of Canada if I don't hold customer funds?", "Possibly. Holding funds is only one of the six payment functions. A payment gateway that captures card data and relays it to a processor is a PSP in the Bank's own example, even though it never handles funds."),
           ("Do crypto exchanges need to register under the RPAA?", "It depends on the model. In the Bank's examples, an exchange dealing only in cryptocurrency doesn't register, and neither does one whose fiat functions are incidental to trading and covered by the securities exclusions. A crypto-backed prepaid card that earns interchange fees is a PSP."),
           ("Does an online marketplace need to register as a PSP?", "Under the Bank's December 2025 policy, a marketplace that receives sale proceeds in an account it owns or controls is a PSP, even if it uses another PSP for part of the process. A marketplace whose funds never pass through its own account generally isn't."),
           ("Do foreign payment companies have to register with the Bank of Canada?", "Yes, if they perform retail payment activities for end users in Canada and direct those activities at Canada. Marketing only to test demand doesn't trigger registration, but serving Canadian end users does."),
@@ -2662,33 +2666,35 @@ RT7_PC_BYLAW = "https://www.payments.ca/critical-milestone-achieved-law-and-rule
 RT7_GAZ_BYLAW10 = "https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors133-eng.html"
 RT7_PC_Q3 = "https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q3"
 RT7_BOC_SA = "https://www.bankofcanada.ca/core-functions/financial-system/bank-canadas-settlement-account-policies-for-payments-canada-payment-systems/"
-RT7_BOC_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
+RT7_BOC_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
+RT7_OIC1165 = "https://orders-in-council.canada.ca/attachment.php?attach=49376&lang=en&pc-number=2026-1165"
 
 GUIDES["real-time-rail-rpaa-digital-wallets.html"] = dict(
     checked="3 November 2026",
     title="PSP Real-Time Rail Access and RPAA Digital Wallets | AML Canada",
-    desc="Can PSPs join the Real-Time Rail, and is the RPAA digital wallet amendment in force? Sources, status as of 3 November 2026 and what PSPs should do now.",
+    desc="Can PSPs join the Real-Time Rail, and is the RPAA digital wallet amendment in force? Sources, status and what PSPs should do now.",
     crumb="Real-Time Rail and digital wallets",
     h1="Real-Time Rail access for PSPs and the RPAA digital wallet amendment",
-    lede="Real-Time Rail access is now open to payment service providers (PSPs) registered under the RPAA, through Payments Canada membership, and Payments Canada targets the system's launch for Q4 2026. Separately, Bill C-15 adds a payment function for tokenized payment instruments and private keys, which, as of 3 November 2026, isn't in force.",
+    lede="Real-Time Rail access is now open to payment service providers (PSPs) registered under the RPAA, through Payments Canada membership, and Payments Canada targets the system's launch for Q4 2026. Separately, Bill C-15 added a payment function for tokenized payment instruments and private keys, which came into force on 1 December 2026.",
     label="Guide · RPAA",
     service="rpaa-registration.html",
     date="2026-11-03",
+    modified="2026-12-05",
     takeaways=["Since September 2025, the Canadian Payments Act lets RPAA-registered PSPs apply to become members of Payments Canada.",
                "RTR participation needs RPAA registration, Payments Canada membership and a settlement route, in that order.",
                "Payments Canada targets an RTR launch in Q4 2026, with onboarding phases running to Q3 2027.",
-               "The new tokenized-instrument and private-key payment function awaits an order in council, and the Bank's guidance on it is still pending."],
+               "The new tokenized-instrument and private-key payment function has been in force since 1 December 2026, and the Bank's criteria now explain it."],
     sections=[
-        ("at-a-glance", "Which two changes affect PSPs, and where do they stand?", f"""          <p>The first change lets registered PSPs connect to Canada's national payment systems, including the Real-Time Rail (RTR). The second widens the RPAA's list of payment functions to cover wallet-style services. As of 3 November 2026, the first is in force, and the second is law but not in force.</p>
+        ("at-a-glance", "Which two changes affect PSPs, and where do they stand?", f"""          <p>The first change lets registered PSPs connect to Canada's national payment systems, including the Real-Time Rail (RTR). The second widens the RPAA's list of payment functions to cover wallet-style services. Both are now in force. The Real-Time Rail details are as of 3 November 2026, and the wallet rows were updated on 5 December 2026.</p>
           <div class="table-wrap"><table>
-            <thead><tr><th scope="col">Change</th><th scope="col">Source</th><th scope="col">Status as of 3 November 2026</th><th scope="col">What PSPs should do now</th></tr></thead>
+            <thead><tr><th scope="col">Change</th><th scope="col">Source</th><th scope="col">Status</th><th scope="col">What PSPs should do now</th></tr></thead>
             <tbody>
               <tr><th scope="row">RPAA-registered PSPs can become Payments Canada members</th><td><a href="{RT7_CPA}" rel="noopener">Canadian Payments Act</a> paragraph 4(2)(i), added by S.C. 2024, c. 15, s. 220</td><td>In force since September 25, 2025. Payments Canada reported 22 new members in the first year</td><td>Confirm your RPAA registration is current, then contact Payments Canada about membership</td></tr>
               <tr><th scope="row">PSP participation in the RTR</th><td>Payments Canada's <a href="{RT7_PC_PSP}" rel="noopener">PSP participation page</a> and the RTR By-law and Rules</td><td>By-law and Rules in force since August 24, 2026. Launch targeted for Q4 2026</td><td>Choose a participation model and a connection method</td></tr>
               <tr><th scope="row">Bank of Canada settlement accounts for RTR participants</th><td>Bank of Canada <a href="{RT7_BOC_SA}" rel="noopener">settlement account policies</a>, last updated July 31, 2026</td><td>Open to members, or entities eligible for membership, that meet Payments Canada's requirements</td><td>Decide between your own settlement account and a settlement agent</td></tr>
-              <tr><th scope="row">New payment function for tokenized payment instruments and private keys</th><td>Bill C-15, S.C. 2026, c. 3, s. 604</td><td>Royal Assent March 26, 2026. Not in force. Waits for an order in council (s. 606)</td><td>List any feature that stores or transmits tokens or keys for end users</td></tr>
-              <tr><th scope="row">Incident notices to prescribed recipients for prescribed units</th><td>S.C. 2026, c. 3, s. 605</td><td>Not in force. It depends on future regulations</td><td>Note it in your incident response plan's change log</td></tr>
-              <tr><th scope="row">Bank of Canada guidance on the wallet amendment</th><td>Bank staff at the 2 November 2026 supervision update</td><td>Being finalized. Not published</td><td>Watch bankofcanada.ca and reassess your scoping when it's out</td></tr>
+              <tr><th scope="row">New payment function for tokenized payment instruments and private keys</th><td>Bill C-15, S.C. 2026, c. 3, s. 604</td><td>Royal Assent March 26, 2026. In force since December 1, 2026 under <a href="{RT7_OIC1165}" rel="noopener">P.C. 2026-1165</a></td><td>List any feature that stores or transmits tokens or keys for end users</td></tr>
+              <tr><th scope="row">Incident notices to prescribed recipients for prescribed units</th><td>S.C. 2026, c. 3, s. 605</td><td>Not in force. P.C. 2026-1165 didn't bring it into force, and it depends on future regulations</td><td>Note it in your incident response plan's change log</td></tr>
+              <tr><th scope="row">Bank of Canada guidance on the wallet amendment</th><td>Bank of Canada <a href="{RT7_BOC_CRIT}" rel="noopener">registration criteria</a></td><td>Updated December 2, 2026 to explain the new function. Private keys may be addressed in future guidance</td><td>Reassess your scoping against the updated criteria</td></tr>
             </tbody>
           </table></div>"""),
         ("membership", "Can non-bank PSPs join Payments Canada?", f"""          <p>Yes. Paragraph 4(2)(i) of the <a href="{RT7_CPA}" rel="noopener">Canadian Payments Act</a> has entitled a payment service provider, as defined in the RPAA, that performs retail payment activities to Payments Canada membership since September 25, 2025, if it meets the requirements in the regulations and by-laws.</p>
@@ -2715,13 +2721,13 @@ GUIDES["real-time-rail-rpaa-digital-wallets.html"] = dict(
         ("wallet-amendment", "What is the RPAA digital wallet amendment?", f"""          <p>Section 604 of the <a href="{RT7_BIA_ACT}" rel="noopener">Budget 2025 Implementation Act, No. 1</a> (S.C. 2026, c. 3) adds a sixth payment function to section 2 of the <a href="{RT7_RPAA}" rel="noopener">RPAA</a>: "the transmission or maintenance of an end user's encrypted or tokenized payment instrument or an end user's private key, whether or not the private key is encrypted or tokenized." The Act was <a href="{RT7_C15}" rel="noopener">Bill C-15</a> in the 45th Parliament and received Royal Assent on March 26, 2026.</p>
           <p>The amendment itself doesn't use the words "digital wallet." The Library of Parliament's <a href="{RT7_LOP_C15}" rel="noopener">legislative summary of Bill C-15</a> (January 19, 2026) reads it as aimed at digital wallet providers and notes that this could include stablecoins. Bank staff at the 2 November 2026 update described it the same way. They said the fall 2025 budget clarified the scope of digital wallets, which have been "separated out into a distinct payment function."</p>
           <p>The change sits in Division 45 of the Act, which enacts the Stablecoin Act. <a href="{RT7_BUDGET_CH1}" rel="noopener">Budget 2025</a> said related RPAA amendments would let the government regulate PSPs that perform payment functions using prescribed stablecoins. Section 605 makes a second RPAA change: it adds any prescribed individual or entity to those a PSP must notify of a material incident under subsection 18(1), for incidents involving a unit that meets prescribed criteria.</p>"""),
-        ("in-force", "Is the RPAA digital wallet amendment in force?", f"""          <p>No. Section 606 of S.C. 2026, c. 3 says sections 601 to 605 come into force on a day or days fixed by order of the Governor in Council. The consolidated RPAA on the Justice Laws website, current to October 19, 2026, still lists sections 604 and 605 under "Amendments not in force." Until an order is made, the five existing payment functions remain the full list.</p>
-          <p>The Bank of Canada hasn't yet published guidance on the new function. Its <a href="{RT7_BOC_CRIT}" rel="noopener">registration criteria</a>, last updated June 29, 2026, still explain the five existing functions. Bank staff said at the 2 November session that the Bank is finalizing updates to its guidance materials so they reflect the fall 2025 budget changes before those changes come into force. They added that the Department of Finance leads on the legislation and decides the timing. No in-force date had been announced as of 3 November 2026.</p>"""),
-        ("who-affected", "Which wallet businesses could the new payment function reach?", f"""          <p>Any business that stores or passes on an end user's tokenized card, encrypted credential or private key should test its model against paragraph (f). Many wallet providers are already PSPs. The Bank's current criteria treat storing an end user's details for future transfers as providing or maintaining an account, and they treat encrypting or tokenizing a payment instruction as part of transmitting it. Our guide to <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> covers the five existing functions and the four-part test.</p>
-          <p>Two limits still apply after the change. A payment function only makes an activity a retail payment activity when it relates to an electronic funds transfer in Canadian dollars, a foreign currency or a unit that meets prescribed criteria. And a business whose payment functions are incidental to another business still isn't a PSP. The Bank's updated guidance should show how far paragraph (f) reaches beyond today's functions, so record your analysis now and revisit it then.</p>"""),
-        ("next", "What should PSPs do now?", f"""          <p>Map your wallet features, plan any RPAA notices, choose an RTR route, confirm the RTR prerequisites and update your framework. None of these steps has to wait for either date:</p>
+        ("in-force", "Is the RPAA digital wallet amendment in force?", f"""          <p>Yes. Section 606 of S.C. 2026, c. 3 says sections 601 to 605 come into force on a day or days fixed by order of the Governor in Council. Order in Council <a href="{RT7_OIC1165}" rel="noopener">P.C. 2026-1165</a> brought section 604 into force on December 1, 2026, so the RPAA now lists six payment functions. Section 605 isn't in force. Our <a href="rpaa-digital-wallet-payment-function-in-force.html">post on the change</a> sets out the orders.</p>
+          <p>The Bank of Canada updated its <a href="{RT7_BOC_CRIT}" rel="noopener">registration criteria</a> on December 2, 2026 to explain the new function. They split it into two elements: an end user's encrypted or tokenized payment instrument, and an end user's private key. You transmit or maintain a tokenized or encrypted payment instrument if you send, receive, store or otherwise facilitate the use of payment credentials and related payment information in an encrypted or tokenized format. The Bank says it may address private keys in future guidance.</p>"""),
+        ("who-affected", "Which wallet businesses could the new payment function reach?", f"""          <p>Any business that stores or passes on an end user's tokenized card, encrypted credential or private key should test its model against paragraph (f). Many wallet providers were already PSPs, because the Bank treats storing an end user's details for future transfers as providing or maintaining an account. The updated criteria add that a business maintaining an end user's tokenized or encrypted payment instruments likely also maintains an account, and one transmitting them likely also transmits payment instructions. Our guide to <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> covers all six functions and the four-part test.</p>
+          <p>Two limits still apply after the change. A payment function only makes an activity a retail payment activity when it relates to an electronic funds transfer in Canadian dollars, a foreign currency or a unit that meets prescribed criteria. And a business whose payment functions are incidental to another business still isn't a PSP. Record your analysis against the Bank's assessment questions for the new function, and revisit it if the Bank publishes guidance on private keys.</p>"""),
+        ("next", "What should PSPs do now?", f"""          <p>Map your wallet features, plan any RPAA notices, choose an RTR route, confirm the RTR prerequisites and update your framework. None of these steps has to wait for the RTR launch:</p>
           <ul>
-            <li><strong>Map wallet features.</strong> List each feature that transmits or maintains a token, encrypted credential or private key for an end user, and the existing payment function that covers it today.</li>
+            <li><strong>Map wallet features.</strong> List each feature that transmits or maintains a token, encrypted credential or private key for an end user, and each payment function that covers it, including the new one.</li>
             <li><strong>Plan any filings.</strong> Before you perform a new retail payment activity, or make a change that could materially affect operational risk or safeguarding, RPAA section 22 requires notice to the Bank. Under section 20 of the <a href="{RT7_RPAR}" rel="noopener">Retail Payment Activities Regulations</a>, the notice must reach the Bank at least five business days ahead.</li>
             <li><strong>Pick an RTR route.</strong> Decide whether to connect directly, through a third-party provider or through a participant, and whether to settle through your own Bank of Canada account or a settlement agent.</li>
             <li><strong>Check the RTR prerequisites.</strong> Confirm your RPAA registration, FINTRAC registration and external complaints body membership before you apply.</li>
@@ -2731,8 +2737,8 @@ GUIDES["real-time-rail-rpaa-digital-wallets.html"] = dict(
     ],
     faqs=[("Can PSPs join the Real-Time Rail?", "Yes, a non-bank PSP can if it's registered with the Bank of Canada under the RPAA. It must then become a Payments Canada member, apply separately for RTR participation and arrange settlement through its own Bank of Canada account or a settlement agent."),
           ("When is the Real-Time Rail launching?", "Payments Canada's testing and launch page, checked 3 November 2026, targets a Q4 2026 launch. Participants then join in phases, with all initial-phase participants at full volumes targeted for Q3 2027."),
-          ("Is the RPAA digital wallet amendment in force?", "No. Section 604 of the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3) takes effect only once the Governor in Council makes an order, and none had been made as of 3 November 2026."),
-          ("Do digital wallet providers need to register under the RPAA?", "Many already do, because storing an end user's details for future transfers counts as maintaining an account. Once in force, the new payment function will expressly cover transmitting or maintaining tokenized payment instruments and private keys.")],
+          ("Is the RPAA digital wallet amendment in force?", "Yes. Order in Council P.C. 2026-1165 brought section 604 of the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3) into force on December 1, 2026."),
+          ("Do digital wallet providers need to register under the RPAA?", "Many already do, because storing an end user's details for future transfers counts as maintaining an account. Since December 1, 2026, the new payment function also expressly covers transmitting or maintaining tokenized payment instruments and private keys.")],
     sources=[("Canadian Payments Act", RT7_CPA), ("Fall Economic Statement Implementation Act, 2023, S.C. 2024, c. 15", RT7_FES_ACT),
              ("LEGISinfo, Bill C-59 (44th Parliament, 1st Session)", RT7_C59), ("Budget 2025 Implementation Act, No. 1, S.C. 2026, c. 3", RT7_BIA_ACT),
              ("LEGISinfo, Bill C-15 (45th Parliament, 1st Session)", RT7_C15), ("Library of Parliament, Legislative Summary of Bill C-15", RT7_LOP_C15),
@@ -2744,7 +2750,7 @@ GUIDES["real-time-rail-rpaa-digital-wallets.html"] = dict(
              ("Canada Gazette, Part II, SOR/2026-133 (By-law No. 10, RTR)", RT7_GAZ_BYLAW10),
              ("Payments Canada, RTR quarterly update 2026 Q3 (July 9, 2026)", RT7_PC_Q3),
              ("Bank of Canada, Settlement account policies for Payments Canada payment systems", RT7_BOC_SA),
-             ("Bank of Canada, Criteria for registering payment service providers", RT7_BOC_CRIT)],
+             ("Bank of Canada, Criteria for registering payment service providers", RT7_BOC_CRIT), ("Order in Council P.C. 2026-1165", RT7_OIC1165)],
     related=["who-must-register-psp-rpaa.html", "rpaa-compliance-frameworks.html", "rpaa-vs-fintrac-msb-registration.html"],
 )
 
@@ -3131,7 +3137,7 @@ GUIDES["fintrac-risk-assessment-msb.html"] = dict(
 # Official sources for this guide (checked 11 November 2026).
 SR5_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
 SR5_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/"
-SR5_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
+SR5_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
 SR5_FEE = "https://www.bankofcanada.ca/2024/10/registration-application-fee/"
 SR5_REGISTRY = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/"
 SR5_F_MSB = "https://fintrac-canafe.canada.ca/msb-esm/msb-eng"
@@ -3140,7 +3146,8 @@ SR5_CPA = "https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html"
 SR5_PC_PSP = "https://www.payments.ca/connect/membership/payment-service-provider-participation"
 
 GUIDES["psp-licence-canada.html"] = dict(
-    checked="11 November 2026",
+    modified="2026-12-05",
+    checked="5 December 2026",
     title="Payment Service Provider Licence in Canada? | AML Canada",
     desc="Is there a payment service provider licence in Canada? The Bank of Canada registers PSPs under the RPAA. What applies, who issues it and what else you may need.",
     crumb="PSP licence vs registration",
@@ -3157,14 +3164,14 @@ GUIDES["psp-licence-canada.html"] = dict(
         ("answer", "Is there a PSP licence in Canada?", f"""          <p>No. The Bank of Canada's <a href="{SR5_FAQ}" rel="noopener">retail payments supervision FAQ</a> (17 November 2026) answers the question \"Do I need a licence to operate in Canada?\" by saying PSPs must register with the Bank, which keeps a public registry \"but does not provide PSPs with a licence\". The <a href="{SR5_REGISTRY}" rel="noopener">registry page</a> adds that the Bank \"does not endorse or license registered PSPs\".</p>
           <p>Many people still search for a \"PSP licence\". In practice they usually mean a Bank of Canada registration under the <a href="{SR5_ACT}" rel="noopener">Retail Payment Activities Act</a> (RPAA). It works the same way as the <a href="msb-licence-canada.html">so-called MSB licence</a>, which is a FINTRAC registration.</p>
           <p>Registered PSPs have met the legal requirements to register, paid the required fees and cleared a national security screening coordinated by the Department of Finance, according to the registry page. They are then subject to the Bank's risk supervision and enforcement.</p>"""),
-        ("who", "Who needs to register as a PSP with the Bank of Canada?", f"""          <p>You must register if all four parts of the Bank's test apply. The test is set out in its supervisory policy <a href="{SR5_CRIT}" rel="noopener">Criteria for registering payment service providers</a> (last updated 29 June 2026):</p>
+        ("who", "Who needs to register as a PSP with the Bank of Canada?", f"""          <p>You must register if all four parts of the Bank's test apply. The test is set out in its supervisory policy <a href="{SR5_CRIT}" rel="noopener">Criteria for registering payment service providers</a> (last updated 2 December 2026):</p>
           <ol>
-            <li>You perform one or more of the five payment functions as a service that isn't incidental to another business activity.</li>
+            <li>You perform one or more of the six payment functions as a service that isn't incidental to another business activity.</li>
             <li>The function relates to an electronic funds transfer in a fiat currency or a prescribed unit.</li>
             <li>You have a place of business in Canada, or you both direct services at, and perform services for, individuals or entities in Canada.</li>
             <li>Neither you nor the activity is excluded.</li>
           </ol>
-          <p>The five payment functions in section 2 of the RPAA are providing or maintaining an account, holding funds, initiating a transfer at an end user's request, authorizing or transmitting transfer instructions, and providing clearing or settlement services. Section 9 excludes banks, authorized foreign banks, provincially regulated credit unions and caisses populaires, insurance companies and trust and loan companies, among others.</p>
+          <p>The six payment functions in section 2 of the RPAA are providing or maintaining an account, holding funds, initiating a transfer at an end user's request, authorizing or transmitting transfer instructions, providing clearing or settlement services, and transmitting or maintaining an end user's encrypted or tokenized payment instrument or private key. The sixth came into force on 1 December 2026. Section 9 excludes banks, authorized foreign banks, provincially regulated credit unions and caisses populaires, insurance companies and trust and loan companies, among others.</p>
           <p>Section 23 of the RPAA says a PSP \"must be registered with the Bank before it performs any retail payment activities\". The Bank's FAQ says anyone applying after 8 September 2025 must receive a registration decision before operating. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through the test with examples.</p>"""),
         ("permissions", "Which registrations, licences and memberships can apply to a PSP?", f"""          <p>Four different registrations, licences or memberships can come up when people ask about a \"PSP licence\". They are issued by different bodies under different laws, and one business can need more than one. Only the first is required for every in-scope PSP.</p>
           <div class="table-wrap"><table>

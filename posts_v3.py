@@ -1006,7 +1006,7 @@ BU1_NOV = "https://www.bankofcanada.ca/2026/06/bank-canada-begin-publishing-noti
 BU1_REVIEW = "https://www.bankofcanada.ca/2025/01/reviews-and-appeals/"
 BU1_AR = "https://www.bankofcanada.ca/2024/10/annual-reporting/"
 BU1_METRICS = "https://www.bankofcanada.ca/2024/10/annual-reporting-of-retail-payment-activity-metrics/"
-BU1_CRIT = "https://www.bankofcanada.ca/2026/06/criteria-for-registering-payment-service-providers/"
+BU1_CRIT = "https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/"
 BU1_ACQ = "https://www.bankofcanada.ca/2024/08/acquisitions-of-control-and-prescribed-changes/"
 BU1_CHG = "https://www.bankofcanada.ca/2026/06/reporting-changes-to-registration-information/"
 BU1_C3 = "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html"
@@ -1073,7 +1073,7 @@ POSTS["bank-of-canada-psp-supervision-update-november-2026.html"] = dict(
           <p>On staff's timeline, a first invoice in spring 2027 would use the 2026 annual report figures, and its amount would come off the spring 2028 invoice. Staff did not say which figures will set the bill.</p>"""),
         ("policy", "Which policy changes affect PSPs next?", f"""          <p>Bank staff said the Department of Finance leads legislation and timing. Status as of 3 November 2026:</p>
           <ul>
-            <li><strong>Digital wallets.</strong> The <a href="{BU1_C3}" rel="noopener">Budget 2025 Implementation Act, No. 1</a> (S.C. 2026, c. 3, s. 604) would add a payment function for maintaining an end user's tokenized payment instrument or private key. It is not yet in force.</li>
+            <li><strong>Digital wallets.</strong> The <a href="{BU1_C3}" rel="noopener">Budget 2025 Implementation Act, No. 1</a> (S.C. 2026, c. 3, s. 604) would add a payment function for maintaining an end user's tokenized payment instrument or private key. It was not in force then. It came into force on 1 December 2026, as our <a href="rpaa-digital-wallet-payment-function-in-force.html">post on the change</a> explains.</li>
             <li><strong>Stablecoins.</strong> Proposed <a href="{BU1_STABLE}" rel="noopener">Stablecoin Regulations</a> appeared in the Canada Gazette, Part I, on October 24, 2026.</li>
             <li><strong>Consumer-driven banking.</strong> Proposed <a href="{BU1_CDB}" rel="noopener">regulations</a> appeared on June 27, 2026, for a framework overseen by the Bank.</li>
             <li><strong>Real-Time Rail.</strong> Payments Canada requires RPAA registration for <a href="{BU1_PC}" rel="noopener">PSP membership</a>. Staff said the rail should launch soon, phased through 2027.</li>
