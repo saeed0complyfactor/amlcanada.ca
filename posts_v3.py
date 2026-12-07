@@ -23,6 +23,112 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-07 Real-Time Rail launch and Bank of Canada designation
+# Update post. Facts checked 7 December 2026 against the Bank of Canada news release of 9 November 2026 (RTR designated a
+# prominent payment system), the Canada Gazette, Part I notice of 21 November 2026, the Bank's page on oversight of designated
+# clearing and settlement systems, Payments Canada's launch release of 9 November 2026, its RTR testing and launch page and PSP
+# participation page (all read 7 December 2026), the Payment Clearing and Settlement Act and Canadian Payments Act on Justice
+# Laws (current to 2026-11-12), the RPAA and PCMLTFA on Justice Laws, PCMLTFR s. 156(2), FINTRAC's STR guidance and the Bank's retail payments page.
+RTR_BOC_NEWS = "https://www.bankofcanada.ca/2026/11/bank-of-canada-designates-rtr-as-a-prominent-payment-system/"
+RTR_GAZ = "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/notice-avis-eng.html"
+RTR_BOC_FMI = "https://www.bankofcanada.ca/regulatory-oversight/financial-market-infrastructures/oversight-designated-clearing-settlement-systems/"
+RTR_PC_NEWS = "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"
+RTR_PC_LAUNCH = "https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch"
+RTR_PC_PSP = "https://www.payments.ca/connect/membership/payment-service-provider-participation"
+RTR_PCSA = "https://laws-lois.justice.gc.ca/eng/acts/P-4.4/FullText.html"
+RTR_CPA = "https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html"
+RTR_RPAA = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
+RTR_PCMLTFR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/FullText.html"
+RTR_BOC_RP = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
+
+POSTS["real-time-rail-launch-prominent-payment-system-psp.html"] = dict(
+    checked="7 December 2026",
+    title="Real-Time Rail Launch: What PSPs and MSBs Should Know | AML Canada",
+    desc="Canada's Real-Time Rail went live on 9 November 2026 as a Bank of Canada prominent payment system. What it means for PSPs, MSBs, fraud controls and FINTRAC.",
+    crumb="Real-Time Rail launch",
+    h1="Real-Time Rail launch and Bank of Canada designation: what PSPs and MSBs should know",
+    lede="Payments Canada launched the Real-Time Rail (RTR) on 9 November 2026, a day after the Bank of Canada designated it a prominent payment system under the Payment Clearing and Settlement Act. For payment service providers (PSPs) and money services businesses (MSBs), the rail moves payments in real time, 24 hours a day, with mandatory centralized fraud services.",
+    label="Update · Bank of Canada",
+    service="rpaa-compliance-program.html",
+    also=["rpaa-registration.html", "compliance-programs.html"],
+    kind="update",
+    date="2026-12-07",
+    takeaways=["The Bank of Canada designated the RTR a prominent payment system effective 8 November 2026, and Payments Canada launched it on 9 November 2026, listing eight participants in its initial cohort.",
+               "Designation brings the RTR under Bank oversight, its risk-management standards and its resolution regime. The Bank's oversight role does not extend to consumer protection.",
+               "Four centralized fraud services are mandatory at launch, including confirmation of payee for consumer accounts. Payments Canada says they work alongside each participant's own controls.",
+               "RPAA registration is the prerequisite for a PSP's Payments Canada membership, and a FINTRAC reporting entity must assess and document the risk of a new development or technology that may affect its products, services or delivery channels before introducing it."],
+    sections=[
+        ("what-happened", "What happened on 8 and 9 November 2026?", f"""          <p>Governor Tiff Macklem designated the RTR, which Payments Canada operates, as a prominent payment system effective 8 November 2026, according to the <a href="{RTR_BOC_NEWS}" rel="noopener">Bank of Canada's news release</a>. Payments Canada <a href="{RTR_PC_NEWS}" rel="noopener">announced the launch</a> the next day. It says the RTR lets participating financial institutions, credit unions and PSPs exchange, clear and settle payments in real time, 24 hours a day, every day of the year.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">8 November 2026</th><td>RTR designated under subsection 4(1) of the Payment Clearing and Settlement Act</td><td><a href="{RTR_GAZ}" rel="noopener">Canada Gazette, Part I notice</a></td></tr>
+              <tr><th scope="row">9 November 2026</th><td>Payments Canada announced the launch, with an initial cohort of active participants</td><td><a href="{RTR_PC_NEWS}" rel="noopener">Payments Canada release</a></td></tr>
+              <tr><th scope="row">21 November 2026</th><td>Designation notice published in the Canada Gazette, Part I</td><td><a href="{RTR_GAZ}" rel="noopener">Canada Gazette</a></td></tr>
+              <tr><th scope="row">Q1 2027 (target)</th><td>Initial Interac e-Transfer clearing and settlement migration participants</td><td><a href="{RTR_PC_LAUNCH}" rel="noopener">Payments Canada launch page</a></td></tr>
+              <tr><th scope="row">Q2 2027 (target)</th><td>Additional e-Transfer migration participants</td><td><a href="{RTR_PC_LAUNCH}" rel="noopener">Payments Canada launch page</a></td></tr>
+              <tr><th scope="row">Q3 2027 (target)</th><td>All participants in the initial launch phases at full transaction volumes</td><td><a href="{RTR_PC_LAUNCH}" rel="noopener">Payments Canada launch page</a></td></tr>
+            </tbody>
+          </table></div>
+          <p>Payments Canada listed eight active participants in its initial cohort: Wealthsimple, Questbank, Peoples Trust Company, Paramount Commerce, KOHO, DoBusiness.com, Digital Commerce Bank and Bank of America. In the same release, Paramount Commerce described itself as one of Payments Canada's first PSP members. Payments Canada expects the RTR to be available to more than nine in 10 Canadians within the first year after launch.</p>"""),
+        ("designation", "What does a prominent payment system designation mean?", f"""          <p>Subsection 4(1) of the <a href="{RTR_PCSA}" rel="noopener">Payment Clearing and Settlement Act</a> (PCSA) lets the Governor designate a clearing and settlement system that could be operated in a manner that poses systemic risk or payments system risk, if the Minister of Finance considers designation to be in the public interest. The Act defines payments system risk as the risk that a disruption or failure of a system could cause a significant adverse effect on economic activity in Canada, either by impairing the ability to make payments or by producing a general loss of confidence in the Canadian payments system.</p>
+          <p>In the <a href="{RTR_GAZ}" rel="noopener">Gazette notice</a>, the Governor pointed to the RTR's future role as the clearing and settlement system for Interac e-Transfer, itself a prominent payment system. A disruption or failure of the RTR, the notice says, could impair the ability of individuals and businesses to make payments and could adversely affect confidence in the Canadian payments system.</p>
+          <p>The Bank's release lists three effects of the designation:</p>
+          <ul>
+            <li>The RTR comes under formal Bank of Canada oversight.</li>
+            <li>Payments Canada must ensure the RTR adheres to the Bank's risk-management standards, including controls that support its safety and resilience.</li>
+            <li>The RTR falls within the Bank's resolution regime, which supports the continuity of critical services if the system ever becomes non-viable.</li>
+          </ul>
+          <p>The RTR now sits on the Bank's <a href="{RTR_BOC_FMI}" rel="noopener">list of prominent payment systems</a> with Payments Canada's ACSS, Interac e-Transfer, Interac's Inter-Member Network, VisaNet and Mastercard's GCMS and SMS. The Bank says these systems are critical for economic activity in Canada. It does not class them as systemically important.</p>"""),
+        ("psps", "Does Bank of Canada oversight under the PCSA reach PSPs?", f"""          <p>The PCSA's tools are aimed at the system and its operator first. Under section 6, the Governor can direct the clearing house of a designated system, here Payments Canada, to take corrective measures and to have participants take them. A directive can go straight to a participant only in three cases: the clearing house fails to comply with a directive, there is no clearing house located in Canada, or the risk comes from a participant's act that the system's by-laws and rules do not cover.</p>
+          <p>Subsection 6(3) also sets limits. A directive cannot be made about capital adequacy, investments, corporate governance, ownership structure, relations with customers who are not participants, or any matter not directly related to participation in the system.</p>
+          <p>A PSP's own conduct is supervised under other laws. The Bank supervises PSPs under the <a href="{RTR_RPAA}" rel="noopener">Retail Payment Activities Act</a> (RPAA), which requires them to <a href="{RTR_BOC_RP}" rel="noopener">manage operational risks, respond to incidents and protect end-user funds</a>. MSBs and other reporting entities have separate obligations under the <a href="{L_PCMLTFA}" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Act</a> (PCMLTFA), which FINTRAC supervises. The Bank's release adds that its oversight role does not extend to consumer protection. It expects designated systems to take appropriate measures to prevent fraud, and it tells fraud victims to report to their financial institution and alert the Canadian Anti-Fraud Centre.</p>"""),
+        ("fraud", "Which fraud controls are mandatory on the RTR?", f"""          <p>Payments Canada says Canada is the first G7 country to deploy a real-time payment system with mandatory centralized fraud services for use at launch. Its <a href="{RTR_PC_NEWS}" rel="noopener">launch release</a> lists four controls that work alongside participants' existing fraud controls. Confirmation of payee is available for consumer accounts from day one.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Centralized control at launch</th><th scope="col">Questions for your own program</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Confirmation of payee</th><td>Do your customer records hold account names in a form that will match? Who decides what happens when a name doesn't match?</td></tr>
+              <tr><th scope="row">A fraud transaction "safety" score</th><td>Who reviews payments with a poor score, and is the decision to release or stop each one recorded?</td></tr>
+              <tr><th scope="row">A risk list or repository of fraud risks and indicators</th><td>Does a match lead to a review under your suspicious transaction procedures, as well as a fraud check?</td></tr>
+              <tr><th scope="row">A fraud reporting and intelligence platform</th><td>Who reports confirmed fraud, and does what you learn feed your risk assessment?</td></tr>
+            </tbody>
+          </table></div>
+          <p>Payments Canada's <a href="{RTR_PC_PSP}" rel="noopener">PSP participation page</a> says RTR payments are final and irrevocable, except in circumstances set out in the RTR rules, and that there are no chargebacks or reversals.</p>
+          <p>A payment can pass every centralized fraud check and still give you reasonable grounds to suspect money laundering or terrorist financing. FINTRAC's <a href="{F_STR}" rel="noopener">suspicious transaction report guidance</a> says there is no monetary threshold, and the report is due as soon as practicable after you complete the measures that establish reasonable grounds to suspect.</p>"""),
+        ("checklist", "What should PSPs and MSBs check now?", f"""          <ol>
+            <li>Confirm your RPAA registration. Payments Canada lists it as the prerequisite for a PSP's membership application, and paragraph 4(2)(i) of the <a href="{RTR_CPA}" rel="noopener">Canadian Payments Act</a> entitles a PSP that performs retail payment activities to membership if it meets the requirements in the regulations and by-laws. Our <a href="rpaa-registration-guide.html">RPAA registration guide</a> covers the application, and our <a href="real-time-rail-rpaa-digital-wallets.html">guide to Real-Time Rail access</a> sets out the membership, participation and settlement steps that follow.</li>
+            <li>If you are a FINTRAC reporting entity, subsection 156(2) of the <a href="{RTR_PCMLTFR}" rel="noopener">PCMLTFR</a> requires you to assess and document the risk of a new development or technology that may affect your clients, business relationships, products, services or delivery channels before you introduce it. Offering RTR payments to your customers is the kind of change this provision addresses, so document the assessment before go-live.</li>
+            <li>Check that your <a href="fintrac-ongoing-monitoring-transaction-monitoring.html">ongoing and transaction monitoring</a> works on weekends and overnight, because the rail keeps moving money when your office is closed.</li>
+            <li>Review your <a href="rpaa-incident-reporting.html">incident response plan</a> and <a href="rpaa-business-continuity-testing.html">business continuity testing</a> for 24/7 operation, and check that your <a href="rpaa-safeguarding-end-user-funds.html">safeguarding of end-user funds</a> still matches how quickly money now arrives and leaves.</li>
+          </ol>
+          <p>Our pages on the <a href="rpaa-compliance-program.html">RPAA compliance program</a> and the <a href="compliance-programs.html">FINTRAC compliance program</a> cover the elements each program includes.</p>"""),
+    ],
+    faqs=[
+        ("Is the Real-Time Rail the same as Interac e-Transfer?",
+         "No. The RTR is a clearing and settlement system owned and operated by Payments Canada. Interac e-Transfer is a separate system that the Bank of Canada lists as a prominent payment system. The Bank of Canada says the RTR will also clear and settle payments exchanged through Interac e-Transfer, and Payments Canada targets the first e-Transfer migration participants for Q1 2027."),
+        ("Can a Real-Time Rail payment be reversed?",
+         "Payments Canada's PSP participation page says RTR payments are final and irrevocable, except in circumstances specified in the RTR rules, and that there are no chargebacks or reversals."),
+        ("Does the designation mean the Bank of Canada oversees my business under the PCSA?",
+         "Generally no. The designation applies to the RTR and to Payments Canada as its clearing house. The Governor can direct a participant only in the cases set out in subsection 6(2) of the PCSA, and subsection 6(3) rules out matters such as a participant's relations with customers who are not participants. Registered PSPs remain supervised by the Bank under the RPAA."),
+        ("Do the RTR's fraud services replace FINTRAC suspicious transaction reporting?",
+         "No. Payments Canada says its centralized fraud services work alongside participants' own fraud controls. A reporting entity must still submit a suspicious transaction report to FINTRAC as soon as practicable once it has reasonable grounds to suspect, and there is no monetary threshold for that report."),
+    ],
+    sources=[("Bank of Canada: Bank of Canada designates RTR as a prominent payment system (9 November 2026)", RTR_BOC_NEWS),
+             ("Canada Gazette, Part I: Notice of designation to the Canadian Payments Association (21 November 2026)", RTR_GAZ),
+             ("Bank of Canada: Regulatory oversight of designated clearing and settlement systems", RTR_BOC_FMI),
+             ("Payments Canada: Canada launches the Real-Time Rail (9 November 2026)", RTR_PC_NEWS),
+             ("Payments Canada: RTR testing and launch", RTR_PC_LAUNCH),
+             ("Payments Canada: Payment service provider participation", RTR_PC_PSP),
+             ("Payment Clearing and Settlement Act", RTR_PCSA),
+             ("Canadian Payments Act", RTR_CPA),
+             ("Retail Payment Activities Act", RTR_RPAA),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act", L_PCMLTFA),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, s. 156(2)", RTR_PCMLTFR),
+             ("FINTRAC: Reporting suspicious transactions to FINTRAC", F_STR),
+             ("Bank of Canada: Retail payments supervision", RTR_BOC_RP)],
+    related=["real-time-rail-rpaa-digital-wallets.html", "rpaa-incident-reporting.html", "rpaa-registration-guide.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-05 Bank of Canada RPAA review decisions
 # Update post. Facts checked 5 December 2026 against the Bank of Canada enforcement decisions list and prescribed review
 # decisions list (both read 5 December 2026), review decisions GRF0001000 (Equals Money PLC, 11 August 2026) and
