@@ -1758,53 +1758,62 @@ Sources: [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/act
 
 URL: https://amlcanada.ca/fintrac-not-accepting-new-msb-applications.html
 
-FINTRAC is not accepting new money services business (MSB) registration applications at the moment. As of 9 December 2026, its registration page still lists the pre-registration form as the first step but no longer links to it, and FINTRAC has not published a notice saying why or when applications will reopen.
+FINTRAC has temporarily stopped adding new money services businesses (MSBs) to its registry. On 7 December 2026, the Minister of Finance and National Revenue instructed FINTRAC to do so and to focus its supervisory resources on the risks in the registry and on identifying non-compliant MSBs and revoking their registrations. Registered MSBs can still renew and update their registrations. Updated 11 December 2026.
 
 **Key points:**
-- FINTRAC's registration page, last updated on 1 December 2026, names the pre-registration form as step 1 but does not link to it.
-- The forms for businesses that are already registered, to update, renew or cancel a registration, are still linked on FINTRAC's site.
-- FINTRAC has not explained the change. A pause like this can come before an update to the registration process, but we don't know what, if anything, will change.
+- On 7 December 2026, the Minister of Finance and National Revenue instructed FINTRAC to temporarily stop adding new MSBs to the registry.
+- FINTRAC is to focus on the risks in the registry and on identifying non-compliant MSBs and revoking their registrations.
+- MSBs that are already registered can still renew their registrations and update their information.
+- Neither the Department of Finance nor FINTRAC has said when new registrations will resume.
 - An MSB must be registered before it starts operating. Buying a company that is already registered is one way to start without waiting for new applications to reopen.
 
 ### What has changed?
 
-FINTRAC's registration page sets out three steps for new MSBs. Step 1 is a pre-registration form, after which a FINTRAC compliance officer contacts you with the registration form itself. On FINTRAC's [registration page](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/reg-ins-eng), dated 1 December 2026, step 1 still names the pre-registration form but no longer links to it.
+On 7 December 2026, the Minister of Finance and National Revenue, Fran&ccedil;ois-Philippe Champagne, instructed FINTRAC to temporarily cease adding new MSB registrations to the registry. The [Department of Finance notice](https://www.canada.ca/en/department-finance/programs/financial-sector-policy/action-minister-finance-national-revenue-combat-financial-crime.html) calls it an immediate and temporary measure.
 
-Registered businesses are treated differently. FINTRAC's page for [updating, renewing or cancelling a registration](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng) still links to its change, renewal and cessation forms.
+FINTRAC's [registration page](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/reg-ins-eng) now opens with a notice that it has temporarily ceased adding new MSBs to the registry in line with the Minister's direction. The page still describes the pre-registration form as step 1, but no longer links to it.
 
-As of 9 December 2026, FINTRAC's [news page](https://fintrac-canafe.canada.ca/new-neuf/1-eng) has no notice about registration applications.
+Registered businesses are treated differently. FINTRAC says MSBs with existing registrations may continue to renew their registrations or modify their information, and its page for [updating, renewing or cancelling a registration](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng) still links to its change, renewal and cessation forms.
 
-### Why would FINTRAC stop taking applications?
+### Why has the Minister paused new registrations?
 
-FINTRAC hasn't said. It has changed how applicants send it their documents before, first with Canada Post Connect messages and later with secure links. Its registration page says applicants submit their registration form through a link from FINTRAC's Secure Document Transfer System, which expires within 15 days, or through a Canada Post Connect message, both provided by a FINTRAC compliance officer during registration.
+According to the Department of Finance, the pause frees FINTRAC's supervisory resources to understand the underlying risks and vulnerabilities in the registry, and to identify non-compliant MSBs and revoke their registrations. The notice says recent FINTRAC enforcement has highlighted ongoing compliance concerns in the MSB sector, and that the measure aims to protect Canadians, national security and the integrity of the financial system from the increasing criminal abuse of MSBs.
 
-A pause can come before an update to the registration process, but that is a guess. We'll update this page when FINTRAC publishes anything.
+Renewals continue, the notice says, so that Canadians can still use registered providers.
+
+### How long will the pause last?
+
+Neither the Department of Finance nor FINTRAC has given an end date. Both describe the measure as temporary. We'll update this page when either publishes more.
 
 ### What you can do now
 
-- **If you have already applied,** FINTRAC asks applicants not to submit more than one application for the same business, and says it will contact you if it needs more information. If you receive a Secure Document Transfer System link, submit your documents before it expires.
+- **If you have already applied,** the direction is to stop adding new MSBs to the registry, and neither notice says what happens to applications already in progress. FINTRAC asks applicants not to submit more than one application for the same business, and says it will contact you if it needs more information.
 
 - **If you were about to apply,** keep your documents ready. Criminal record checks must be issued no more than 6 months before the application is submitted, so a long wait can mean ordering new ones.
 
 - **Don't operate while you wait.** MSBs must register with FINTRAC before they begin to operate. In a [statement of 6 November 2026](https://fintrac-canafe.canada.ca/new-neuf/statement-declaration-2026-11-06-eng), FINTRAC said the maximum penalty on conviction on indictment for operating without a valid MSB registration is now a fine of up to $5,000,000, up to five years in prison, or both.
 
-- **If timing matters,** consider buying a company that is already registered. The FINTRAC registration stays with the company when its shares are sold, and the changes are reported to FINTRAC within 30 days. See our [ready-made MSBs for sale](https://amlcanada.ca/msb-for-sale.html) and the [checks to make before you buy](https://amlcanada.ca/buying-an-msb-canada.html).
+- **If timing matters,** consider buying a company that is already registered. The FINTRAC registration stays with the company when its shares are sold, and the changes are reported to FINTRAC within 30 days. With FINTRAC now focused on finding non-compliant MSBs and revoking their registrations, check the company's compliance record closely before you buy. See our [ready-made MSBs for sale](https://amlcanada.ca/msb-for-sale.html) and the [checks to make before you buy](https://amlcanada.ca/buying-an-msb-canada.html).
 
 ### How we can help
 
-We can check your application file for gaps, keep it ready for when applications reopen, or take you through buying a registered MSB, from due diligence to the FINTRAC updates afterwards. [Contact us](https://amlcanada.ca/contact.html) to talk it through.
+We can check your application file for gaps, keep it ready for when new registrations resume, review a registered MSB's compliance program while FINTRAC's focus is on non-compliant businesses, or take you through buying a registered MSB, from due diligence to the FINTRAC updates afterwards. [Contact us](https://amlcanada.ca/contact.html) to talk it through.
 
 ### Questions
 
-**Is FINTRAC accepting MSB registration applications?** Not at the moment. As of 9 December 2026, FINTRAC's registration page names the pre-registration form as the first step but does not link to it, and FINTRAC has not published a notice explaining why.
+**Is FINTRAC accepting MSB registration applications?** Not at the moment. On 7 December 2026, the Minister of Finance and National Revenue instructed FINTRAC to temporarily stop adding new MSBs to the registry, and FINTRAC's registration page now says it has temporarily ceased adding them.
 
-**Can a registered MSB still update or renew its registration?** FINTRAC's page for registered businesses still links to its change, renewal and cessation forms. Changes to registration information must be reported within 30 days.
+**Why did FINTRAC stop adding new MSBs?** The Department of Finance says FINTRAC is to focus on the risks in the registry and on identifying non-compliant MSBs and revoking their registrations, after recent enforcement highlighted ongoing compliance concerns in the MSB sector.
+
+**When will new MSB registrations resume?** No date has been given. The Department of Finance and FINTRAC both describe the measure as temporary.
+
+**Can a registered MSB still update or renew its registration?** Yes. FINTRAC says MSBs with existing registrations may continue to renew their registrations or modify their information. Changes to registration information must be reported within 30 days.
 
 **Can I start operating while new applications are paused?** No. An MSB must be registered with FINTRAC before it begins to operate, and operating without a valid registration is an offence.
 
 **Is buying an existing MSB an alternative?** It can be. The registration belongs to the company, so buying its shares keeps the registration in place, subject to due diligence, the new owners' eligibility and reporting the changes to FINTRAC within 30 days.
 
-Sources: [FINTRAC, Register your money services business or your foreign money services business (modified 1 December 2026)](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/reg-ins-eng); [FINTRAC, Answer clarification requests, update, renew or cancel your registration (modified 1 December 2026)](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng); [FINTRAC, What's new](https://fintrac-canafe.canada.ca/new-neuf/1-eng); [FINTRAC, Public statement: Sanctions on Canadian money services businesses (6 November 2026)](https://fintrac-canafe.canada.ca/new-neuf/statement-declaration-2026-11-06-eng). Checked 9 December 2026.
+Sources: [Department of Finance Canada, Action by the Minister of Finance and National Revenue to combat financial crime (modified 10 December 2026)](https://www.canada.ca/en/department-finance/programs/financial-sector-policy/action-minister-finance-national-revenue-combat-financial-crime.html); [FINTRAC, Register your money services business or your foreign money services business (read 11 December 2026)](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/reg-ins-eng); [FINTRAC, Answer clarification requests, update, renew or cancel your registration (modified 1 December 2026)](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng); [FINTRAC, What's new](https://fintrac-canafe.canada.ca/new-neuf/1-eng); [FINTRAC, Public statement: Sanctions on Canadian money services businesses (6 November 2026)](https://fintrac-canafe.canada.ca/new-neuf/statement-declaration-2026-11-06-eng). Checked 11 December 2026.
 
 ---
 
