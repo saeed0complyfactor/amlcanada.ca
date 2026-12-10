@@ -3928,6 +3928,7 @@ ORO_FAQ = "https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-
 GUIDES["rpaa-outsourcing-risk-management-psp.html"] = dict(
     checked="19 November 2026",
     title="Outsource RPAA Compliance: What a PSP Keeps | AML Canada",
+    modified="2026-12-10",
     desc="Can a PSP outsource RPAA risk management? What an outside risk officer can do, what the RPAA keeps with the PSP, and who may do the independent review.",
     crumb="Outsourcing RPAA risk management",
     h1="Outsourcing RPAA compliance: what a PSP can hand over and what it keeps",
@@ -3954,7 +3955,8 @@ GUIDES["rpaa-outsourcing-risk-management-psp.html"] = dict(
           <p>What each framework must contain is covered in our guide to <a href="rpaa-compliance-frameworks.html">RPAA compliance frameworks</a>.</p>"""),
         ("senior-officer", "Can an outside risk officer be the PSP's senior officer?", f"""          <p>Only if the person meets the definition in section 1 of the RPAR. A senior officer is a board member who is also a full-time employee; the CEO, COO, CFO, chief risk officer or another listed officer, or someone performing similar functions; or any other officer who reports directly to the board, CEO or COO.</p>
           <p>The Bank's FAQ says that, because of that last branch, a senior officer need not be a direct employee of the PSP, provided they report directly to the board, CEO or COO. The PSP should assess whether the person has the capabilities, including seniority and authority, to fulfil the role.</p>
-          <p>Choosing the senior officer is the PSP's decision. Under our risk officer scope, the PSP's team approves the framework at board level.</p>"""),
+          <p>Choosing the senior officer is the PSP's decision. Under our risk officer scope, the PSP's team approves the framework at board level.</p>
+          <p>The 11 duties the RPAR gives the role are listed in our guide to the <a href="rpaa-senior-officer.html">RPAA senior officer</a>.</p>"""),
         ("oversight", "How must a PSP oversee an outside risk officer?", f"""          <p>If the framework gives any role or responsibility to a third party, RPAR s. 5(5) requires it to set out the systems, policies, procedures, processes, controls or other means the PSP uses to oversee how that party carries it out. Paragraph 3.13 of the guideline says this should include who conducts due diligence and who monitors delivery of the services and performance of the roles.</p>
           <p>Whether an outside adviser is also a third-party service provider under section 2 of the Act depends on the contract and the nature of the services, the Bank's FAQ says. Paragraph 12.1.2 of the guideline says each PSP must assess which of its providers are in scope. For those in scope, the yearly and pre-contract assessments in RPAR s. 5(3) apply.</p>
           <p>Paragraph 3.3 also asks PSPs to respect separation of duties where necessary and feasible, so that one individual doesn't control a process from start to end. Our scope splits the work this way: we design the framework, assess the risks, review and advise, and the PSP's team runs the operations.</p>"""),
@@ -5655,5 +5657,81 @@ GUIDES["rpaa-holding-funds-vs-in-transit.html"] = dict(
     related=["rpaa-holding-funds.html", "rpaa-safeguarding-end-user-funds.html", "who-must-register-psp-rpaa.html"],
 )
 
+
+# ------------------------------------------------------------------ 2026-12-10 RPAA senior officer guide (Run 14)
+# Sources read 10 Dec 2026: RPAA and RPAR on Justice Laws (current to 2026-11-12); Bank of Canada
+# operational risk guideline (Oct 2024) paras 2.15-2.16, 3.3, 3.5-3.10; safeguarding guideline (Dec 2024)
+# paras 3.36-3.38, 3.43, 5.6; Bank FAQ (17 Nov 2026) "Who can be the senior officer". Our service scope:
+# seo-run/SCOPE-2026-11-19.md section 2 (no fee stated for the risk officer service).
+GUIDES["rpaa-senior-officer.html"] = dict(
+    checked="10 December 2026",
+    title="RPAA Senior Officer: 11 Duties and Scope | AML Canada",
+    desc="Who can be a PSP's senior officer under the RPAA, the 11 duties the RPAR gives the role, and what its oversight covers for risk and safeguarding.",
+    crumb="RPAA senior officer",
+    h1="RPAA senior officer: 11 duties and the scope of the role",
+    lede="Under the Retail Payment Activities Regulations, a payment service provider's framework must make a senior officer responsible for overseeing its compliance with the operational risk and incident rules and the material decisions it makes about operational risks and incidents. A PSP that holds end-user funds must also name a senior officer for safeguarding. Between them, the two roles carry 11 duties.",
+    label="Guide · RPAA",
+    service="rpaa-compliance-program.html",
+    date="2026-12-10",
+    takeaways=["The senior officer is defined in section 1 of the RPAR: a board member who is also a full-time employee, a listed officer such as the CEO, CFO or chief risk officer, or any other officer who reports directly to the board, CEO or COO.",
+               "The Bank of Canada's FAQ says the senior officer need not be a direct employee if they report directly to the board, CEO or COO, and need not be located in Canada.",
+               "Seven duties come from the risk management and incident response framework (RPAR ss. 5 and 8 to 10) and four from the safeguarding-of-funds framework (RPAR ss. 15 and 17).",
+               "The senior officer approves the framework at least once a year and after each material change, and approves the findings of each review of it, including the review required before any material change."],
+    sections=[
+        ("answer", "What is the senior officer under the RPAA?", f"""          <p>The senior officer is the person a payment service provider (PSP) makes responsible for overseeing its compliance with the operational risk and incident rules of the <a href="{ORO_ACT}" rel="noopener">Retail Payment Activities Act</a> (RPAA). Subparagraph 5(1)(d)(ii) of the <a href="{ORO_REGS}" rel="noopener">Retail Payment Activities Regulations</a> (RPAR) requires the PSP's risk management and incident response framework to give a senior officer that responsibility, together with oversight of material decisions about identifying, mitigating and responding to operational risks and incidents.</p>
+          <p>The RPAR has no separate risk officer role: chief risk officer appears only as one of the positions in the section 1 definition of senior officer. A PSP can call the person its risk officer or chief risk officer, as long as they meet that definition and the framework gives them the role.</p>
+          <p>A PSP that holds end-user funds has a second senior officer role. Subsection 15(4) of the RPAR requires its safeguarding-of-funds framework to identify a senior officer who oversees its safeguarding practices. Neither requirement applies to a PSP that is an individual.</p>"""),
+        ("who", "Who can be the senior officer?", f"""          <p>Section 1 of the RPAR defines a senior officer of an entity as:</p>
+          <ul>
+            <li>a member of its board of directors who is also one of its full-time employees;</li>
+            <li>its chief executive officer, chief operating officer, president, chief risk officer, secretary, treasurer, controller, chief financial officer, chief accountant, chief auditor or chief actuary, or anyone performing similar functions; or</li>
+            <li>any other officer who reports directly to its board of directors, chief executive officer or chief operating officer.</li>
+          </ul>
+          <p>The Bank of Canada's <a href="{ORO_FAQ}" rel="noopener">retail payments supervision FAQ</a> (17 November 2026) says that, because of the last branch, a senior officer need not be a direct employee of the PSP, provided they report directly to the board, CEO or COO. They also don't need to be located in Canada. When appointing one, the PSP should assess whether the person has the capabilities, including seniority and authority, to carry out the responsibilities.</p>"""),
+        ("duties", "The 11 duties of an RPAA senior officer", f"""          <p>The RPAR gives the senior officer these duties. Duties 5, 6, 7 and 11 are things the PSP must give or route to the senior officer. Duties 1 to 7 belong to the senior officer named in the risk management and incident response framework. Duties 8 to 11 apply only if the PSP holds end-user funds.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">#</th><th scope="col">Duty</th><th scope="col">Rule</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>Oversee compliance with RPAA s. 17(1) (the framework), s. 18 (incident notices) and s. 19(3) (follow-up notice orders), and with RPAR ss. 6 to 10</td><td>RPAR s. 5(1)(d)(ii)</td></tr>
+              <tr><th scope="row">2</th><td>Oversee material decisions about identifying, mitigating and responding to operational risks and incidents</td><td>RPAR s. 5(1)(d)(ii)</td></tr>
+              <tr><th scope="row">3</th><td>Approve the risk management and incident response framework at least once a year and after each material change</td><td>RPAR s. 5(6)(a)</td></tr>
+              <tr><th scope="row">4</th><td>Approve the findings of each review of the framework</td><td>RPAR s. 8(4)</td></tr>
+              <tr><th scope="row">5</th><td>Receive the record of each test of the framework</td><td>RPAR s. 9(3)</td></tr>
+              <tr><th scope="row">6</th><td>Receive the gaps and vulnerabilities found by the independent review, and the measures being taken to address them</td><td>RPAR s. 10(3)</td></tr>
+              <tr><th scope="row">7</th><td>Be included in the PSP's procedures for reporting incidents and coordinating the response</td><td>RPAR s. 5(1)(i)(vi)</td></tr>
+              <tr><th scope="row">8</th><td>Oversee the PSP's practices for safeguarding end-user funds and ensure its compliance with RPAA s. 20(1) and RPAR ss. 13 to 17</td><td>RPAR s. 15(4)</td></tr>
+              <tr><th scope="row">9</th><td>Approve the safeguarding-of-funds framework at least once a year and after each material change</td><td>RPAR s. 15(5)(a)</td></tr>
+              <tr><th scope="row">10</th><td>Approve the findings of each review of the safeguarding-of-funds framework</td><td>RPAR s. 15(8)</td></tr>
+              <tr><th scope="row">11</th><td>Receive the gaps and vulnerabilities found by the safeguarding independent review, and the measures being taken to address them</td><td>RPAR s. 17(3)</td></tr>
+            </tbody>
+          </table></div>
+          <p>The board, if there is one, also approves each framework at least once a year (RPAR ss. 5(6)(b) and 15(5)(b)). The senior officer's approval is the one needed after every material change.</p>"""),
+        ("scope", "What does the senior officer's oversight cover?", f"""          <p>The oversight in duty 1 covers the whole operational risk side of the RPAA. Sections 6 to 10 of the RPAR deal with keeping the framework available to the people who use it, training them, reviewing the framework at least once a year and before any material change, testing it and, for PSPs with an internal or external auditor, an independent review at least once every three years. The RPAA sections add the framework itself, notices of incidents that have a material impact, and compliance with any follow-up notice the Bank orders.</p>
+          <p>The Bank's <a href="{ORO_ORIR}" rel="noopener">operational risk and incident response guideline</a> (October 2024) adds detail:</p>
+          <ul>
+            <li>the senior officer and any board should approve the PSP's objectives, reliability targets and indicators, as part of approving the framework (paragraph 2.15);</li>
+            <li>the senior officer should be aware of the PSP's performance against its objectives (paragraph 2.16);</li>
+            <li>the PSP decides whether a decision or change is material, but every significant change, and any major, non-administrative decision or change in how it manages operational risk, should be treated as material (paragraph 3.9).</li>
+          </ul>
+          <p>Paragraph 3.10 lists what the PSP must give the senior officer: review findings for approval, test findings, independent reviews and information about incidents.</p>"""),
+        ("limits", "What the senior officer doesn't do alone", f"""          <p>The PSP itself still carries the duties. It gives incident notices under RPAA s. 18 and submits the annual report under s. 21, and section 87 makes it liable for violations by its employees, agents, mandataries and third-party service providers.</p>
+          <p>The framework must also say who challenges and oversees each role in it (RPAR s. 5(1)(d)(i)). Paragraph 3.3 of the guideline says that can be senior officers, management, an independent function or an external party such as a consultant, and that roles should respect separation of duties where necessary and feasible. Paragraph 3.5 says the Bank expects more ubiquitous and interconnected PSPs to use a three-lines-of-defence model.</p>
+          <p>The independent reviewer must be a sufficiently skilled individual who has had no role in establishing, implementing or maintaining the framework (RPAR s. 10(1)). The safeguarding independent review has a matching condition (s. 17(1)).</p>"""),
+        ("two-roles", "One senior officer or two?", f"""          <p>The RPAR describes the two roles separately: one in the risk management and incident response framework (s. 5(1)(d)(ii)) and one in the safeguarding-of-funds framework (s. 15(4)). The Bank's <a href="{B_SG}" rel="noopener">safeguarding guideline</a> (December 2024) applies the same section 1 definition to the safeguarding role and says that senior officer doesn't have to be located in Canada either (paragraph 3.37).</p>
+          <p>A PSP that doesn't hold end-user funds needs only the first role. What each framework must contain is covered in our guide to <a href="rpaa-compliance-frameworks.html">RPAA compliance frameworks</a>, and the safeguarding rules in our guide to <a href="rpaa-safeguarding-end-user-funds.html">safeguarding end-user funds</a>.</p>"""),
+        ("help", "How we support a PSP's senior officer", f"""          <p>AML Canada acts as a part-time risk officer for PSPs under the RPAA. We write and maintain the risk management and incident response framework, assess operational risks, prepare risk reports for the board, draft the annual report and significant change notices, and prepare the framework documentation for the independent reviewer. The PSP's team approves the framework at board level, sends the notices and files with the Bank of Canada.</p>
+          <p>Choosing the senior officer stays with the PSP. Whether an outside adviser can hold the role is covered in our guide to <a href="rpaa-outsourcing-risk-management-psp.html">outsourcing RPAA compliance</a>. Our <a href="rpaa-compliance-program.html">RPAA compliance program</a> writes the framework documents. <a href="contact.html">Contact us</a> to talk about your PSP.</p>"""),
+    ],
+    faqs=[("Does every PSP need a senior officer under the RPAA?", "Every PSP that isn't an individual must give a senior officer responsibility for overseeing its operational risk and incident compliance (RPAR s. 5(1)(d)(ii)). A PSP that holds end-user funds must also name a senior officer in its safeguarding-of-funds framework (RPAR s. 15(4))."),
+          ("Can the senior officer be outside Canada?", "Yes. The Bank of Canada's FAQ says a senior officer doesn't need to be located in Canada, provided they meet the definition in section 1 of the RPAR."),
+          ("Does the senior officer have to be an employee?", "Not necessarily. The Bank's FAQ says a senior officer need not be a direct employee if they report directly to the PSP's board of directors, CEO or COO."),
+          ("What must the senior officer approve?", "The risk management and incident response framework at least once a year and after each material change (RPAR s. 5(6)), and the findings of each review of the framework, whether the yearly review or one done before a material change (s. 8(4)). For PSPs holding funds, the same applies to the safeguarding-of-funds framework (s. 15(5) and (8))."),
+          ("Is the RPAA senior officer the same as a chief risk officer?", "A chief risk officer is one of the positions listed in the section 1 definition, so a CRO can be the senior officer. The role can also go to another listed officer or to an officer who reports directly to the board, CEO or COO.")],
+    sources=[("Retail Payment Activities Act", ORO_ACT), ("Retail Payment Activities Regulations", ORO_REGS),
+             ("Bank of Canada, Operational risk and incident response guideline", ORO_ORIR),
+             ("Bank of Canada, Safeguarding end-user funds guideline", B_SG),
+             ("Bank of Canada, Retail payments supervision FAQ", ORO_FAQ)],
+    related=["rpaa-outsourcing-risk-management-psp.html", "rpaa-compliance-frameworks.html", "rpaa-safeguarding-end-user-funds.html"],
+)
 
 GUIDES = dict(sorted(GUIDES.items(), key=lambda kv: (kv[1].get("date", PUBLISHED), list(GUIDES).index(kv[0])), reverse=True))
