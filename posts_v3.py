@@ -23,6 +23,101 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-11 Bill C-43 RPAA and PCMLTFA changes
+# Update post (scheduled news task). Facts checked 11 December 2026 against the Department of Finance news release of
+# 26 November 2026, LEGISinfo for C-43 (45-1), the first reading text of Bill C-43 (Part 3, Division 12, ss. 245-259, and
+# Division 43, ss. 546-589), the RPAA on Justice Laws (current to 2026-11-29), RPAR s. 15, PCMLTFA ss. 62 and 63.1
+# (current to 2026-11-29), Interpretation Act s. 5, P.C. 2026-1166 and the Bank of Canada retail payments page.
+# Start dates: s. 259 of the bill gives dates only for its ss. 251, 256 and 257; s. 589 lists the Division 43 provisions
+# that need an order in council, and 556(1) and 558(1) are not on it, so they take effect on royal assent (I-21 s. 5(4)).
+C43_NR = "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-introduces-legislation-to-implement-budget-2026-masters-of-our-destiny.html"
+C43_LEGIS = "https://www.parl.ca/legisinfo/en/bill/45-1/c-43"
+C43_TEXT = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading"
+C43_RPAA = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
+C43_RPAR15 = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/section-15.html"
+C43_P62 = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-62.html"
+C43_P631 = "https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-63.1.html"
+C43_INTERP = "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-5.html"
+C43_OIC1166 = "https://orders-in-council.canada.ca/attachment.php?attach=49377&lang=en&pc-number=2026-1166"
+C43_BOC = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
+
+POSTS["bill-c-43-rpaa-pcmltfa-changes-psp-msb.html"] = dict(
+    checked="11 December 2026",
+    title="Bill C-43: RPAA and FINTRAC Changes for PSPs and MSBs | AML Canada",
+    desc="Bill C-43 would write the RPAA safeguarding framework into the Act, let the Bank of Canada assess it, and let FINTRAC examine or demand records at any time.",
+    crumb="Bill C-43 and PSPs",
+    h1="Bill C-43: what the Budget 2026 Implementation Act changes for PSPs and MSBs",
+    lede="Bill C-43, the Budget 2026 Implementation Act, No. 1, would amend the Retail Payment Activities Act (RPAA) and the Proceeds of Crime (Money Laundering) and Terrorist Financing Act (PCMLTFA). Payment service providers (PSPs) that hold end-user funds would have a safeguarding framework duty in the Act itself, which the Bank of Canada could assess, and FINTRAC could examine records or demand information from MSBs and other reporting entities at any time.",
+    label="Update · Regulation",
+    service="rpaa-compliance-program.html",
+    also=["rpaa-registration.html", "compliance-programs.html"],
+    kind="update",
+    date="2026-12-11",
+    takeaways=["Bill C-43 passed second reading in the House of Commons on 7 December 2026 and is before the Standing Committee on Finance. It is not law yet.",
+               "A PSP that holds end-user funds would need a safeguarding framework under a new section 20.1 of the RPAA. The Bank of Canada could assess it and give the PSP a list of corrective measures.",
+               "The Bank could publish notices of violation that come with a compliance agreement offer, notices of default and compliance orders, and PSPs could not use stablecoins from refused or prohibited issuers.",
+               "FINTRAC could examine records and serve information demands at any time, and an information demand would no longer need to be part of an examination. Entry to premises would still be limited to any reasonable time."],
+    sections=[
+        ("what", "What is Bill C-43?", f"""          <p>Bill C-43 is the first bill to implement Budget 2026. The Minister of Finance and National Revenue, Fran&ccedil;ois-Philippe Champagne, <a href="{C43_NR}" rel="noopener">introduced it on 26 November 2026</a>. The Department of Finance says it would strengthen Canada's ability to combat money laundering and terrorist financing "through measures that strengthen federal oversight and information sharing and broaden anti-money laundering and anti-terrorist financing coverage of the gambling sector."</p>
+          <p>Division 12 of Part 3 of the <a href="{C43_TEXT}" rel="noopener">bill</a> amends the RPAA and the Bank of Canada Act, and Division 43 amends the PCMLTFA.</p>
+          <p>According to <a href="{C43_LEGIS}" rel="noopener">LEGISinfo</a>, the House of Commons agreed to second reading on 7 December 2026 and referred the bill to the Standing Committee on Finance. Committee study, report stage, third reading, every Senate stage and royal assent are still ahead, and the text can change on the way.</p>"""),
+        ("safeguarding", "How would the safeguarding rules change?", f"""          <p>Section 20 of the RPAA already requires a PSP that holds end-user funds to keep them in a trust account, in a prescribed account or manner, or in a dedicated account covered by insurance or a guarantee. The framework itself comes from the regulations. Section 15 of the <a href="{C43_RPAR15}" rel="noopener">Retail Payment Activities Regulations</a> requires a PSP that holds end-user funds to keep a written safeguarding-of-funds framework. It must aim to give end users reliable access to their funds without delay and to pay those funds to end users as soon as feasible after an insolvency event.</p>
+          <p>Clause 245 of the bill adds section 20.1 to the <a href="{C43_RPAA}" rel="noopener">RPAA</a>. It repeats the duty in the Act with the same two objectives, to be met in accordance with the regulations. It then adds an assessment power aimed at safeguarding:</p>
+          <ul>
+            <li>The Bank, or a person it designates, may assess all or part of the framework, or any other measure the PSP uses to safeguard end-user funds. The Bank may then give the PSP a list of corrective measures it considers appropriate.</li>
+            <li>The PSP must give all assistance reasonably required for that assessment and provide any documents, information and access to data that the Bank or its designate specifies. The RPAA already uses the same wording for special audits in subsection 67(2).</li>
+          </ul>
+          <p>Our guide to <a href="rpaa-safeguarding-end-user-funds.html">RPAA safeguarding of end-user funds</a> covers what the framework has to contain today.</p>"""),
+        ("reporting", "What would PSPs report about their finances?", f"""          <p>Two clauses bring a PSP's annual financial statements into the RPAA. Clause 246 adds to section 21 that the annual report must include any prescribed information contained in the PSP's annual financial statements. Clause 248 adds the same item to what an application for registration must include under subsection 29(1).</p>
+          <p>Which information is prescribed will come from regulations. Our guide to the <a href="rpaa-annual-report.html">RPAA annual report</a> covers what the report contains now.</p>"""),
+        ("enforcement", "How would Bank of Canada enforcement and publication change?", f"""          <p>Section 93 of the RPAA already requires the Bank to publish a violation once a PSP is deemed to have committed it or a notice of decision is served. The bill adds two publication powers:</p>
+          <ul>
+            <li>New section 93.1: if a PSP is served with a notice of violation that comes with an offer to halve the penalty under a compliance agreement, or with a notice of default under subsection 82(1), the Bank may make public the nature of the violation, the PSP's name and any penalty. It may include its reasons, facts and analysis.</li>
+            <li>New section 94.1: if the Governor makes a compliance order or a temporary order under section 94, the Bank may make public the act committed, the PSP's name, the remedy or content of the order and, for a temporary order, its duration.</li>
+          </ul>
+          <p>Section 78 would be split so that the notice of the right to appeal to the Federal Court goes only with a notice of decision made after representations. Today subsection 78(4) also attaches it to the notice of a penalty owed when the recipient neither pays nor makes representations. Paragraph 52(f), a ground for a notice of intent to revoke when a section 24 applicant acquires control of the PSP, would be repealed. Our post on <a href="bank-of-canada-rpaa-review-decisions-notice-of-violation.html">the Bank's RPAA review decisions</a> shows how notices of violation are published now.</p>
+          <p>The bill also amends the Bank of Canada Act so the Governor can certify the unpaid amount of a fee assessment or interim assessment, which subsection 30.4(2) of that Act makes a debt due to the Bank. Registering the certificate in the Federal Court has the same effect as a judgment of that Court.</p>"""),
+        ("stablecoins", "Which stablecoins could PSPs not use?", f"""          <p>New section 75.1 says a PSP must not perform a retail payment activity using a stablecoin issued by a person whose application was refused under section 28 of the Stablecoin Act, or by an issuer prohibited from issuing a stablecoin under section 74 of that Act. The prohibition applies only to stablecoins from those two groups of issuers. It would start on the later of royal assent and the day section 28 of the Stablecoin Act comes into force.</p>"""),
+        ("fintrac", "What changes for MSBs and FINTRAC examinations?", f"""          <p>Under subsection 62(1) of the <a href="{C43_P62}" rel="noopener">PCMLTFA</a>, a FINTRAC authorized person may examine records and inquire into the business of a reporting entity "from time to time". Clause 556 changes this to "at any time" and extends the power to any person or entity that the authorized person believes on reasonable grounds is a reporting entity. Paragraph 62(1)(a) would still limit entry to premises to "any reasonable time".</p>
+          <p>Under subsection 63.1(1) of the <a href="{C43_P631}" rel="noopener">PCMLTFA</a>, FINTRAC can serve a notice requiring documents or information only "for an examination under subsection 62(1)". Clause 558 removes that link. FINTRAC could serve an information demand at any time, for the purpose of ensuring compliance with Part 1 or 1.1, on any reporting entity. Unlike the new subsection 62(1), the information demand would not extend to a business FINTRAC only believes is a reporting entity.</p>
+          <p>The rest of Division 43 mostly concerns other sectors. It would bring certain lottery schemes in permanent establishments not held out to be casinos, and certain pari-mutuel betting, under Part 1 of the Act where bets or payments exceed $1,000, subject to prescribed exceptions. It would make the Superintendent of Financial Institutions responsible for ensuring that federal financial institutions comply with Parts 1 and 1.1, and let FINTRAC share information with the Superintendent. Our <a href="fintrac-examination-preparation.html">FINTRAC examination preparation guide</a> covers what an examination involves.</p>"""),
+        ("timeline", "When would the changes apply?", f"""          <p>Under <a href="{C43_INTERP}" rel="noopener">subsection 5(4) of the Interpretation Act</a>, provisions without their own start date come into force on royal assent.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">When</th><th scope="col">What starts</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Royal assent</th><td>RPAA safeguarding framework and Bank assessment (s. 20.1), financial statement information, new publication powers, appeal notice, repeal of s. 52(f); PCMLTFA examinations and information demands at any time; FINTRAC disclosure to the Superintendent (new s. 53.8)</td></tr>
+              <tr><th scope="row">Later of royal assent and s. 28 of the Stablecoin Act</th><td>Ban on stablecoins from refused or prohibited issuers (s. 75.1)</td></tr>
+              <tr><th scope="row">Later of royal assent and s. 20(1) of the Spring Economic Update 2026 Implementation Act</th><td>Fee certificates registered in the Federal Court. <a href="{C43_OIC1166}" rel="noopener">P.C. 2026-1166</a> brings s. 20(1) into force on 1 January 2027.</td></tr>
+              <tr><th scope="row">Order in council</th><td>Gambling coverage, FINTRAC disclosure to the Superintendent on request (new s. 53.9), Superintendent supervision of federal financial institutions and related PCMLTFA changes</td></tr>
+            </tbody>
+          </table></div>"""),
+        ("prepare", "What can PSPs and MSBs do now?", """          <p>These steps are AML Canada's reading of the bill as introduced, which may still be amended.</p>
+          <ul>
+            <li>If you hold end-user funds, check that your written framework meets section 15 of the regulations and that the evidence behind it, such as your daily ledger and the records of each annual review, can be produced quickly.</li>
+            <li>Decide who in your business would answer a Bank of Canada request for documents, information or data access.</li>
+            <li>List any stablecoins you use in retail payment activities and who issues them.</li>
+            <li>If you are an MSB, keep your compliance program, risk assessment and transaction records ready to send to FINTRAC without waiting for an examination notice.</li>
+          </ul>
+          <p>Our <a href="rpaa-compliance-program.html">RPAA compliance program</a> service covers safeguarding frameworks, and our <a href="compliance-programs.html">AML compliance program</a> service covers FINTRAC documentation.</p>"""),
+    ],
+    faqs=[("Is Bill C-43 law yet?", "No. As of 11 December 2026, the House of Commons has passed it at second reading, on 7 December 2026, and referred it to the Standing Committee on Finance. It still needs committee study, report stage, third reading, all Senate stages and royal assent."),
+          ("Do PSPs already need a safeguarding framework?", "Yes. Section 15 of the Retail Payment Activities Regulations already requires a PSP that holds end-user funds to keep a written safeguarding-of-funds framework, and the Bank of Canada says PSPs have had to have one since September 8, 2025. Bill C-43 would add the duty to the RPAA itself and let the Bank assess the framework and suggest corrective measures."),
+          ("Could the Bank of Canada publish a notice of violation earlier?", "Yes, for two kinds of notice. Under proposed section 93.1, the Bank may make public a notice of violation that comes with an offer to halve the penalty under a compliance agreement, or a notice of default, including the nature of the violation, the PSP's name, any penalty and its reasons. Other notices of violation would still be published under section 93, once a violation is deemed committed or a notice of decision is served."),
+          ("Does Bill C-43 change FINTRAC examinations for MSBs?", "It would let a FINTRAC authorized person examine records at any time, including at a business it believes on reasonable grounds is a reporting entity, and serve an information demand at any time without starting an examination. Both changes would take effect on royal assent."),
+          ("Does Bill C-43 stop PSPs from using stablecoins?", "Only stablecoins issued by a person refused under section 28 of the Stablecoin Act or by an issuer prohibited under section 74 of that Act. That rule would start on the later of royal assent and the day section 28 of the Stablecoin Act comes into force.")],
+    sources=[("Department of Finance Canada, Minister Champagne introduces legislation to implement Budget 2026 (26 November 2026)", C43_NR),
+             ("LEGISinfo, C-43 (45-1), Budget 2026 Implementation Act, No. 1 (read 11 December 2026)", C43_LEGIS),
+             ("Bill C-43, first reading text, Part 3, Divisions 12 and 43", C43_TEXT),
+             ("Retail Payment Activities Act (current to 2026-11-29)", C43_RPAA),
+             ("Retail Payment Activities Regulations, section 15", C43_RPAR15),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act, section 62", C43_P62),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act, section 63.1", C43_P631),
+             ("Interpretation Act, section 5", C43_INTERP),
+             ("Order in Council P.C. 2026-1166 (27 November 2026)", C43_OIC1166),
+             ("Bank of Canada, Retail payments", C43_BOC)],
+    related=["rpaa-safeguarding-end-user-funds.html", "bill-s-8-msb-registration-changes-canada.html", "bank-of-canada-rpaa-review-decisions-notice-of-violation.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-09 FINTRAC not accepting new MSB applications
 # Update post (owner request). Facts checked 9 December 2026 against FINTRAC's "Register your MSB" page and its
 # "Answer clarification requests, Update, Renew or Cancel" page (both dated 2026-12-01), FINTRAC's What's new page,
