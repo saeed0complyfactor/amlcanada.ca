@@ -1217,7 +1217,7 @@ def job_open(j):
 
 
 def job_facts(j):
-    return (f'Mississauga, Ontario (hybrid) · {j["employment"].replace("_", "-").capitalize()} · '
+    return (f'{j.get("location", "Mississauga, Ontario (hybrid)")} · {j.get("terms") or j["employment"].replace("_", "-").capitalize()} · '
             f'Posted {nice_date(j["posted"])} · Apply by {nice_date(j["valid_through"])}')
 
 
@@ -1226,7 +1226,7 @@ def job_description_html(j):
     return (f"<p>{j['summary']}</p><p><strong>What you'll do</strong></p>{li(j['duties'])}"
             f"<p><strong>What you'll need</strong></p>{li(j['requirements'])}"
             f"<p><strong>It helps if you have</strong></p>{li(j['assets'])}"
-            "<p>Hybrid role based at our office at 320 Matheson Blvd West, Mississauga, Ontario.</p>")
+            f"<p>{j.get('where', 'Hybrid role based at our office at 320 Matheson Blvd West, Mississauga, Ontario.')}</p>")
 
 
 def job_schema(path):
@@ -1235,7 +1235,8 @@ def job_schema(path):
             "description": job_description_html(j), "datePosted": j["posted"],
             "validThrough": j["valid_through"] + "T23:59:59-05:00", "employmentType": j["employment"],
             "hiringOrganization": {"@type": "Organization", "name": "AML Canada", "sameAs": SITE, "logo": SITE + "icon-512.png"},
-            "jobLocation": {"@type": "Place", "address": POSTAL},
+            **({"jobLocationType": "TELECOMMUTE", "applicantLocationRequirements": {"@type": "Country", "name": "Canada"}}
+               if j.get("remote") else {"jobLocation": {"@type": "Place", "address": POSTAL}}),
             "identifier": {"@type": "PropertyValue", "name": "AML Canada", "value": path.removesuffix(".html")},
             "directApply": True, "url": SITE + path}
 
@@ -1333,7 +1334,7 @@ for _f in JOBS:
 _roles = ("\n".join(f'          <p><a href="{f}"><strong>{escape(JOBS[f]["title"])}</strong></a><br>{job_facts(JOBS[f])}</p>' for f in OPEN_JOBS)
           or f'          <p>We have no open roles right now. You\'re welcome to send your CV to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
 PAGES["careers.html"] = legal_page("careers.html", "Careers", "Careers at AML Canada",
-    "AML compliance jobs at AML Canada in Mississauga: compliance officer and MLRO roles working on FINTRAC compliance for MSBs, crypto and payment businesses.", [
+    "Jobs at AML Canada: compliance officer and MLRO roles in Mississauga, and fractional director roles for MSB and payment clients across Canada.", [
         ("open", "Open roles", _roles),
         ("work", "What we do", P(
             f"AML Canada is an AML and FINTRAC compliance consultancy operated by {OPERATOR}. We help money services businesses, virtual currency dealers, payment service providers and fintechs register, build and run their compliance programs, prepare for FINTRAC examinations and train their staff.",
@@ -1341,7 +1342,7 @@ PAGES["careers.html"] = legal_page("careers.html", "Careers", "Careers at AML Ca
         ("apply", "How to apply", P(
             "Choose a role above and apply on its page with your CV. We read every application and contact the people we'd like to interview.",
             f"Questions about a role? Write to <a href=\"mailto:{EMAIL}\">{EMAIL}</a>.")),
-    ]).replace(f"Last updated {UPDATED}. AML Canada is operated by {OPERATOR}.", "Compliance officer and MLRO roles in Mississauga, Ontario.")
+    ]).replace(f"Last updated {UPDATED}. AML Canada is operated by {OPERATOR}.", "Compliance officer and MLRO roles in Mississauga, and fractional director roles across Canada.")
 
 PAGES["careers-thanks.html"] = (head("Application received | AML Canada", "Thank you for applying to AML Canada.", "careers-thanks.html",
                                      robots='\n  <meta name="robots" content="noindex">') + nav("careers.html") + f"""  <main id="main">

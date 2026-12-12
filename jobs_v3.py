@@ -42,6 +42,41 @@ JOBS = {
             "French.",
         ],
     ),
+    "careers-fractional-director.html": dict(
+        title="Fractional Director, MSB and PSP Clients",
+        crumb="Fractional Director",
+        seo_title="Fractional Director Role: MSBs and Payment Companies, Canada | AML Canada",
+        desc="Part-time fractional director role for MSB and payment service provider clients: 5 to 10 hours a month, remote, for Canadian residents with payments or fintech experience.",
+        posted="2026-12-13",
+        valid_through="2027-03-13",
+        employment="CONTRACTOR",
+        terms="Fractional advisory, 5 to 10 hours a month",
+        location="Remote, Canada",
+        remote=True,
+        where="Remote role, open to residents of Canada. Board meetings are held online.",
+        summary=("We're looking for experienced people to serve as fractional directors for our clients: money services businesses (MSBs) "
+                 "and payment service providers (PSPs) operating in Canada. It's an advisory role of 5 to 10 hours a month, "
+                 "sitting on a client's board, overseeing how the business is run and challenging management where needed."),
+        duties=[
+            "Serve as a director on the board of a client MSB or payment service provider.",
+            "Prepare for and attend board meetings, and review board papers, financial reports and compliance reports.",
+            "Advise management on payments operations, partner banks, growth plans and risk.",
+            "Oversee the client's compliance program, with support from our compliance team.",
+            "Review and approve board decisions and resolutions.",
+        ],
+        requirements=[
+            "Resident in Canada.",
+            "Senior experience in payments or fintech, for example at a payment service provider, MSB, bank, card program or fintech company.",
+            "Available for 5 to 10 hours a month.",
+            "Able to pass a criminal record check and the identity checks that banks and regulators ask of directors.",
+        ],
+        assets=[
+            "AML/ATF compliance experience, for example as a compliance officer or with FINTRAC requirements.",
+            "Board or advisory board experience.",
+            "Knowledge of the Bank of Canada's retail payments supervision.",
+            "French.",
+        ],
+    ),
     "careers-mlro.html": dict(
         title="Money Laundering Reporting Officer (MLRO)",
         crumb="MLRO",
