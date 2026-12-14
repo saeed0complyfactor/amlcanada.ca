@@ -10405,7 +10405,7 @@ Buying a company that's already registered with FINTRAC as a money services busi
 
 Some businesses acquire a Canadian company that's already registered with FINTRAC as a money services business, instead of [registering a new one](https://amlcanada.ca/how-to-register-msb-canada.html). They start from an established entity with a registration history. It costs more up front, and the due diligence matters as much as the price.
 
-AML Canada sells registered MSBs. Our current companies are listed on [Canadian MSB companies for sale](https://amlcanada.ca/msb-for-sale.html). The checks below apply whichever seller you buy from.
+AML Canada sells registered MSBs. Our current companies are listed on [Canadian MSB companies for sale](https://amlcanada.ca/msb-for-sale.html). The checks below apply whichever seller you buy from. If you own a registered MSB and want to sell it, see [selling your MSB](https://amlcanada.ca/sell-your-msb.html).
 
 ### Check the public registry
 

@@ -4,13 +4,13 @@
 
 ## Services
 
-- [Outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html): An outsourced Canadian AML compliance officer (MLRO): onboarding reviews, FINTRAC reporting, policies and risk assessments. US$1,500 per month for 10 hours.
+- [Outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html): Outsourced AML compliance in Canada: a compliance officer (MLRO) for onboarding reviews, FINTRAC reports and AML policies. US$1,500 a month for 10 hours.
 - [MSB registration](https://amlcanada.ca/msb-registration.html): FINTRAC registration for money services businesses, foreign MSBs and virtual currency (crypto) dealers. Fixed fee US$3,500, prepared and submitted with you.
 - [Compliance programs](https://amlcanada.ca/compliance-programs.html): FINTRAC compliance program documents under the PCMLTFA: policies and procedures, risk assessment, training and review plans. Fixed fee US$3,500.
 - [Canadian business address](https://amlcanada.ca/canadian-address.html): A Canadian business address for foreign MSBs and companies entering Canada, for your setup, banking and partners. US$200 per month, terms agreed in writing.
 - [MSB for sale](https://amlcanada.ca/msb-for-sale.html): Buy a ready-made Canadian MSB: FINTRAC-registered companies for sale now, from €28,000. Check each one on FINTRAC's registry before you pay.
 - [Buy or register an MSB](https://amlcanada.ca/buy-or-register-msb-canada.html): Two ways to open an MSB in Canada: register your own with FINTRAC for US$3,500, or buy a registered company from €28,000. For founders in Canada and abroad.
-- [RPAA registration](https://amlcanada.ca/rpaa-registration.html): Register as a payment service provider (PSP) with the Bank of Canada under the RPAA. Fixed fee US$3,500, plus the Bank's own application fee.
+- [RPAA registration](https://amlcanada.ca/rpaa-registration.html): RPAA registration with the Bank of Canada: we prepare and file your PSP application in PSP Connect. Fixed fee US$3,500, plus the Bank's own application fee.
 - [RPAA compliance program](https://amlcanada.ca/rpaa-compliance-program.html): RPAA frameworks for PSPs: governance, risk registers, incident response, third parties, safeguarding, cyber and continuity, annual reports. Fixed fee US$3,500.
 - [Effectiveness reviews](https://amlcanada.ca/effectiveness-reviews.html): The FINTRAC two-year effectiveness review, often called an AML audit: your policies, risk assessment and training tested, with written findings.
 - [Training](https://amlcanada.ca/training.html): FINTRAC AML training in Canada for MSB front-line staff, compliance teams and senior management, built to meet FINTRAC's training requirement.
