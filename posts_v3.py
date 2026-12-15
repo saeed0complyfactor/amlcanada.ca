@@ -23,6 +23,100 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-15 CDB complaint handling and data sharing drafts
+# Update post (scheduled news task). Facts checked 15 December 2026 against the Bank of Canada regulatory news of
+# 14 December 2026, the consultation page (last updated 14 December 2026) and the two draft guidelines dated December 2026
+# (complaint handling, 9 pages; data sharing, 8 pages). CDBA section numbers are as cited in those drafts; Justice Laws
+# refused automated access on 15 December 2026. Accreditation pathway for PSPs from the October 2026 participating entity draft.
+CD2_NEWS = "https://www.bankofcanada.ca/2026/12/bank-of-canada-launches-consultation-on-guidelines-related-to-complaint-handling-procedures-and-data-sharing-for-consumer-driven-banking/"
+CD2_CONSULT = "https://www.bankofcanada.ca/regulatory-oversight/consumer-driven-banking/consultation-on-draft-supervisory-guidelines-for-consumer-driven-banking-supervision/"
+CD2_COMPLAINTS = "https://www.bankofcanada.ca/wp-content/uploads/2026/12/Requirements-for-complaint-handling-procedures-under-the-Consumer-Driven-Banking-Act.pdf"
+CD2_DATA = "https://www.bankofcanada.ca/wp-content/uploads/2026/12/Data-sharing-under-the-Consumer-driven-Banking-Act.pdf"
+CD2_PE = "https://www.bankofcanada.ca/wp-content/uploads/2026/10/Participating-entity-accreditation-application-requirements-under-the-Consumer-Driven-Banking-Act.pdf"
+CD2_DESIG = "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/notice-avis-eng.html"
+CD2_REGS = "https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html"
+CD2_ACT = "https://laws-lois.justice.gc.ca/eng/acts/C-36.78/FullText.html"
+
+POSTS["consumer-driven-banking-complaint-handling-data-sharing.html"] = dict(
+    checked="15 December 2026",
+    title="Consumer-Driven Banking Drafts: Complaints and Data Sharing | AML Canada",
+    desc="Bank of Canada drafts for consumer-driven banking: a 56-day complaint deadline, free read-only data sharing and minimum uptime. Comments due 31 January 2027.",
+    crumb="CDB complaints and data sharing",
+    h1="Consumer-driven banking: draft complaint-handling and data-sharing rules",
+    lede="On 14 December 2026 the Bank of Canada opened a consultation on two draft guidelines for participating entities in the consumer-driven banking framework, one on complaint handling and one on data sharing. They restate the 56-day limit to resolve or close a complaint and the ban on charges for sharing a consumer's data, and set out minimum response-time, uptime and capacity levels. Comments are due by 31 January 2027.",
+    label="Update · Bank of Canada",
+    service="rpaa-compliance-program.html",
+    also=["rpaa-registration.html"],
+    kind="update",
+    date="2026-12-15",
+    takeaways=["The Bank of Canada is consulting until 31 January 2027 on draft guidelines for complaint handling and data sharing under the Consumer-Driven Banking Act (CDBA).",
+               "A participating entity should refer a complaint not yet resolved or closed to a Designated Employee within 14 days, and section 106 of the CDBA requires it to resolve or close the complaint within 56 days, with no pause in the clock. Complaint records would be kept for five years.",
+               "Data sharing would be free, read-only and limited to verified participating entities on the Bank's registry, with a notice to the Bank whenever data is not shared.",
+               "Section 36 of the CDBR requires 99.5% monthly availability, and the data-sharing draft expects 95% of requests each hour answered within 1,500 milliseconds and capacity 20% above the previous month's peak minute."],
+    sections=[
+        ("what-happened", "What did the Bank of Canada publish?", f"""          <p>On 14 December 2026 the Bank of Canada <a href="{CD2_NEWS}" rel="noopener">launched its second consultation</a> on supervisory guidelines for the consumer-driven banking framework. The <a href="{CD2_CONSULT}" rel="noopener">consultation page</a> links two drafts, both marked December 2026:</p>
+          <ul>
+            <li><a href="{CD2_COMPLAINTS}" rel="noopener">Requirements for complaint-handling procedures under the Consumer-Driven Banking Act</a>, which covers sections 105 to 112 of the CDBA.</li>
+            <li><a href="{CD2_DATA}" rel="noopener">Data sharing under the Consumer-Driven Banking Act</a>, which covers section 76 of the CDBA and sections 34 to 36 of the proposed Consumer-Driven Banking Regulations (CDBR).</li>
+          </ul>
+          <p>Both drafts apply to participating entities. The first consultation, on accreditation, closed on 8 December 2026; see <a href="consumer-driven-banking-accreditation-psp-bank-of-canada.html">consumer-driven banking accreditation for PSPs</a>. That earlier <a href="{CD2_PE}" rel="noopener">participating entity draft</a> gives payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA) a streamlined route to accreditation. Both drafts may change if the <a href="{CD2_REGS}" rel="noopener">proposed regulations</a> are revised.</p>"""),
+        ("complaints", "What would the complaint-handling draft require?", f"""          <p>A participating entity must have complaint-handling procedures that are satisfactory to the Bank. The Bank expects them to meet three principles: effectiveness, timeliness and accessibility.</p>
+          <h3>People</h3>
+          <p>The entity must designate an officer or employee in Canada to be responsible for implementing its procedures, called the Responsible Complaints Person. It must also designate one or more officers or employees in Canada to receive and deal with complaints, called Designated Employees. The draft forbids titles that suggest these people are independent of the entity, such as "ombudsperson". Staff who deal with complaints should get formal, ongoing training.</p>
+          <h3>Root causes and redress</h3>
+          <p>Procedures should let the entity identify, remedy and report to the Bank as soon as feasible any significant, recurring or systemic problems, and say how it will remediate every affected consumer. Material changes to the procedures should be approved by the Responsible Complaints Person and must be reported in the entity's annual report to the Bank.</p>
+          <h3>Timelines and records</h3>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Step</th><th scope="col">What the draft says</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Receipt</th><td>The clock starts on the day the complaint is first communicated, through any channel. The entity acknowledges it in writing without delay.</td></tr>
+              <tr><th scope="row">By day 14</th><td>A complaint not yet resolved or closed should be referred to a Designated Employee. The consumer can ask to escalate it sooner.</td></tr>
+              <tr><th scope="row">By day 56</th><td>The complaint should be resolved or closed, as section 106 of the CDBA requires. The period should not be paused for any reason, and any delay beyond the entity's control should be documented.</td></tr>
+              <tr><th scope="row">Final decision</th><td>A written Notice of Final Decision sets out the facts, decision, redress method and how to reach the external complaints body.</td></tr>
+              <tr><th scope="row">Records</th><td>A record of each complaint is kept for five years and must be accessible to the Bank.</td></tr>
+            </tbody>
+          </table></div>
+          <p>A consumer can take the complaint to the external complaints body once 56 days have passed or a Notice of Final Decision has been issued, whichever comes first. The Minister of Finance <a href="{CD2_DESIG}" rel="noopener">designated</a> the Ombudsman for Banking Services and Investments (OBSI) as that body. The Bank itself does not receive or resolve individual complaints. The entity must display its procedures, OBSI's contact details and the Bank's contact information at its Canadian locations and on its websites and apps, and must give OBSI all information on a complaint immediately after OBSI gives notice.</p>"""),
+        ("data-sharing", "What would the data-sharing draft require?", f"""          <p>Under subsection 76(1) of the CDBA, a participating entity must share a consumer's data with another participating entity when the consumer directs it, unless the law prohibits it or an exception applies. Sharing must follow the technical standard that Financial Data Exchange Inc., the designated technical standards body, will establish.</p>
+          <p>The products in scope are deposit accounts, registered and non-registered investment accounts, payment products, and lines of credit, mortgages or hypothecs and other loans. The data includes the consumer's identity, account identifiers, product terms, balances, completed, pending or pre-authorized transactions, and products offered to the consumer. A providing entity does not have to share balances, transactions or product offers from more than 24 months before the request. Derived data, meaning data enhanced to significantly increase its usefulness or commercial value, falls outside the CDBA.</p>
+          <p>Before each exchange, both sides must verify the other's identity and check the Bank's registry to confirm the other is a participating entity whose accreditation is not suspended or, if suspended, carries no Bank condition that prevents the exchange. An entity must not impose conditions on another participating entity or charge for sharing, including for obtaining, renewing or withdrawing consent. A charge that was imposed must be credited or refunded with interest at the Bank's overnight rate. Access must be read-only, so the receiving entity cannot create, replace, update or delete data on the provider's servers.</p>"""),
+        ("exceptions", "When can a participating entity refuse to share?", f"""          <p>Section 35 of the CDBR allows an entity not to share in three cases. The first is reasonable grounds to believe sharing would cause the consumer physical, psychological or financial harm, for example signs that the request was made under duress or that the consumer is the target of a scam. The second is reasonable grounds to believe sharing would adversely affect the security, integrity or stability of the framework or an entity's systems, such as compromised credentials, anomalous bulk extraction or traffic resembling a denial-of-service attack. The third is a blocked or suspended account.</p>
+          <p>A receiving entity that is required to renew the consumer's express consent must immediately stop receiving data until it is renewed, for example when the consent period ends or the consumer's authentication information has been stolen. Non-sharing should be limited to the data, request and period affected. Unless the law prohibits it, the entity must notify the Bank each time data is not shared, and the draft expects that notice to name the entities involved, when it happened and why. In section 35 and subsection 44(1) consent-renewal cases it must also tell the other participating entity why, and the Bank expects this without delay. The Bank will specify how notices are given; our guide to <a href="rpaa-incident-reporting.html">RPAA incident reporting</a> covers how PSPs report incidents to the Bank today.</p>"""),
+        ("service-levels", "What service levels would apply?", f"""          <p>Section 36 of the CDBR sets minimum service levels for performance, availability and capacity.</p>
+          <p>At least 95% of data-sharing requests in each hour should be processed within 1,500 milliseconds. If the entity's own app or online banking answers faster, sharing should be just as fast.</p>
+          <p>Each system used for sharing must be operational at least 99.5% of the time in a calendar month, excluding planned outages. An outage counts as planned only if the Bank was told at least one week ahead (or as soon as feasible for a critical service or security fix) and its duration and frequency are in line with outages of the entity's consumer-facing systems. An endpoint that answers a ping but cannot process requests is not operational.</p>
+          <p>Capacity should cover at least 20% more than the highest one-minute request volume of the previous month. Rate-limiting and throttling must be proportionate and non-discriminatory, and used only as needed for stability or security.</p>
+          <p>Our guide to <a href="rpaa-business-continuity-testing.html">RPAA business continuity testing</a> covers how PSPs plan and test operational resilience under the RPAA.</p>"""),
+        ("checklist", "What can a PSP do now?", f"""          <p>These points are AML Canada's reading of the drafts for a registered PSP that is thinking about accreditation.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Area</th><th scope="col">What to check</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Complaints staff</th><td>Who in Canada could act as the Responsible Complaints Person and as Designated Employees, and what their titles would be.</td></tr>
+              <tr><th scope="row">Complaint workflow</th><td>Whether your current process can track the 14-day referral and 56-day limit across every channel and keep records for five years.</td></tr>
+              <tr><th scope="row">Fees</th><td>Whether any planned pricing or partner terms would charge for sharing or consent, or add conditions on other participating entities, which the draft says are not allowed.</td></tr>
+              <tr><th scope="row">Systems</th><td>Response times, uptime and peak-minute volumes of the interfaces that would serve sharing requests.</td></tr>
+              <tr><th scope="row">Notices</th><td>How you would log and report each refusal to share and each planned outage to the Bank.</td></tr>
+              <tr><th scope="row">Feedback</th><td>Send comments <a href="{CD2_CONSULT}" rel="noopener">by email</a> by 31 January 2027, naming the section each comment relates to.</td></tr>
+            </tbody>
+          </table></div>
+          <p>Our <a href="rpaa-compliance-program.html">RPAA compliance program service</a> covers the operational risk and incident frameworks that a PSP would build on.</p>"""),
+    ],
+    faqs=[("When is the deadline to comment on the consumer-driven banking complaint and data-sharing drafts?", "The consultation runs from 14 December 2026 to 31 January 2027. Comments go to the Bank of Canada by email with the subject line \"Consumer-driven banking draft supervisory guidelines: complaint handling and data sharing\". The Bank asks respondents to name the section each comment relates to and to label any confidential information."),
+          ("How long would a participating entity have to deal with a complaint?", "The draft says complaints should be resolved or closed within 56 days, as section 106 of the CDBA requires. The 56 days start when the complaint is first communicated, through any channel, and should not be paused. A complaint not yet resolved or closed should go to a Designated Employee no later than day 14."),
+          ("Can a participating entity charge for sharing a consumer's data?", "No. The data-sharing draft says a participating entity must not charge for sharing, including for obtaining, renewing or withdrawing consent. If it imposes a charge, it must credit or refund the amount with interest at the Bank of Canada's overnight rate from the day the charge was imposed."),
+          ("Do these rules apply to my PSP today?", "This is general information. The rules would apply to participating entities in the consumer-driven banking framework, and the drafts are not final. A PSP registered under the RPAA would be covered only after it is accredited as a participating entity, and the Bank's pages do not give a start date."),
+          ("Where does a consumer go if a participating entity does not resolve a complaint?", "The consumer can refer the complaint to the external complaints body, the Ombudsman for Banking Services and Investments, once 56 days have passed or the entity has issued a Notice of Final Decision. The Bank of Canada does not resolve individual complaints.")],
+    sources=[("Bank of Canada, Bank of Canada launches consultation on guidelines related to complaint-handling procedures and data sharing for consumer-driven banking (14 December 2026)", CD2_NEWS),
+             ("Bank of Canada, Consultation on draft supervisory guidelines for consumer-driven banking", CD2_CONSULT),
+             ("Bank of Canada, Requirements for complaint-handling procedures under the CDBA (draft, December 2026)", CD2_COMPLAINTS),
+             ("Bank of Canada, Data sharing under the CDBA (draft, December 2026)", CD2_DATA),
+             ("Bank of Canada, Participating entity accreditation application requirements under the CDBA (draft, October 2026)", CD2_PE),
+             ("Canada Gazette, Part I, Government notices: FDX and OBSI designations (21 November 2026)", CD2_DESIG),
+             ("Canada Gazette, Part I, Proposed Consumer-Driven Banking Regulations (27 June 2026)", CD2_REGS),
+             ("Consumer-Driven Banking Act", CD2_ACT)],
+    related=["consumer-driven-banking-accreditation-psp-bank-of-canada.html", "rpaa-incident-reporting.html", "rpaa-business-continuity-testing.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-11 Bill C-43 RPAA and PCMLTFA changes
 # Update post (scheduled news task). Facts checked 11 December 2026 against the Department of Finance news release of
 # 26 November 2026, LEGISinfo for C-43 (45-1), the first reading text of Bill C-43 (Part 3, Division 12, ss. 245-259, and
