@@ -37,6 +37,108 @@ CD2_DESIG = "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/notice-avis-eng
 CD2_REGS = "https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html"
 CD2_ACT = "https://laws-lois.justice.gc.ca/eng/acts/C-36.78/FullText.html"
 
+# ------------------------------------------------------------------ 2026-12-16 FINTRAC AMP policy, compliance agreements and orders
+# Update post. Facts checked 16 December 2026 against FINTRAC's three new pages (Date Modified 2026-12-16), the former policy
+# (renamed, 2026-12-16), the transition notice (pen/3-eng, 2026-05-06), the changes page #border (2026-12-14), LEGISinfo for
+# Bill C-12, and the PCMLTFA and AMP Regulations as consolidated in Justice Canada's laws-lois XML (current to 29 November 2026;
+# laws-lois.justice.gc.ca refused automated access). Sections are cited by number and link to the Justice Laws full text.
+FAP_POL = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng"
+FAP_CA = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng"
+FAP_CO = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng"
+FAP_OLD = "https://fintrac-canafe.canada.ca/pen/2-eng"
+FAP_TRANS = F_AMP_NEW
+FAP_CHG = F_CHANGES + "#border"
+FAP_ENF = "https://fintrac-canafe.canada.ca/pen/1-eng"
+FAP_C12 = "https://www.parl.ca/legisinfo/en/bill/45-1/c-12"
+FAP_ACT = L_PCMLTFA
+FAP_REGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html"
+
+POSTS["fintrac-amp-policy-2026.html"] = dict(
+    checked="16 December 2026",
+    title="FINTRAC Publishes New AMP Policy: What Changed | AML Canada",
+    desc="FINTRAC published its new AMP policy and compliance agreement and order pages on 16 December 2026. What changed under S.C. 2026, c. 4 and what to do now.",
+    crumb="FINTRAC AMP policy, December 2026",
+    h1="FINTRAC publishes its new AMP policy for violations on or after 26 March 2026",
+    lede="FINTRAC published its new AMP policy on 16 December 2026, with separate pages on compliance agreements and compliance orders, for violations on or after 26 March 2026. The policy sets penalties in four steps under the higher maximums of S.C. 2026, c. 4. Violations that occurred entirely before 26 March 2026 stay under the former policy.",
+    label="Update · FINTRAC",
+    service="outsourced-compliance-officer.html",
+    also=["effectiveness-reviews.html"],
+    kind="update",
+    date="2026-12-16",
+    takeaways=["FINTRAC's new AMP policy, compliance agreements page and compliance orders page apply to violations on or after 26 March 2026. The former policy covers violations that occurred entirely before that date.",
+               "Under S.C. 2026, c. 4, the maximum penalty per violation is $4 million for a person and $20 million for an entity, and a cap now applies to all violations on one notice.",
+               "A compliance agreement now follows every prescribed violation, and refusing or breaching one leads to a published compliance order.",
+               "As of 16 December 2026, the harm assessment guides that feed Step 1 of the new method are still in development."],
+    sections=[
+        ("published", "What did FINTRAC publish on 16 December 2026?", f"""          <p>On 16 December 2026 FINTRAC published three pages for violations on or after 26 March 2026 and renamed its former policy to cover violations before that date.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">FINTRAC page</th><th scope="col">What it covers</th><th scope="col">Applies to</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="{FAP_POL}" rel="noopener">Administrative Monetary Penalties Policy: violations on or after March 26, 2026</a></th><td>Four-step method, multiple violations, maximums, notice of violation</td><td>Violations on or after 26 March 2026</td></tr>
+              <tr><th scope="row"><a href="{FAP_CA}" rel="noopener">Compliance agreements</a></th><td>When one is required, the six-month deadline, content, extensions, failure to comply</td><td>Prescribed violations on or after 26 March 2026</td></tr>
+              <tr><th scope="row"><a href="{FAP_CO}" rel="noopener">Compliance orders</a></th><td>When one is issued, content, publication duties, penalties for breach</td><td>Prescribed violations on or after 26 March 2026</td></tr>
+              <tr><th scope="row"><a href="{FAP_OLD}" rel="noopener">Administrative Monetary Penalties Policy: violations before March 26, 2026</a></th><td>Former two-step harm done method and amounts</td><td>Violations that occurred entirely before 26 March 2026</td></tr>
+            </tbody>
+          </table></div>
+          <p>FINTRAC's <a href="{FAP_TRANS}" rel="noopener">transition notice</a> keeps the former policy and amounts only for violations that occurred "entirely" before 26 March 2026, and FINTRAC will scope examination review periods so that each falls entirely within one framework. Under sections 122 and 123 of S.C. 2026, c. 4, the former Part 4.1 of the Act continues to apply to violations alleged to have been committed before the commencement day, and the new Part 4.1 applies to violations alleged to have been committed on or after it. The word “entirely” is FINTRAC's policy wording, not the statute's.</p>"""),
+        ("law", "What changed under S.C. 2026, c. 4?", f"""          <p>The <a href="{FAP_C12}" rel="noopener">Strengthening Canada's Immigration System and Borders Act</a> (Bill C-12) received Royal Assent on 26 March 2026 as S.C. 2026, c. 4. It amended the <a href="{FAP_ACT}" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Act</a> and the <a href="{FAP_REGS}" rel="noopener">AMP Regulations</a>. FINTRAC's <a href="{FAP_CHG}" rel="noopener">changes page</a> lists five components:</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Component</th><th scope="col">In force</th><th scope="col">What changes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">New administrative monetary penalties framework</th><td>26 March 2026, and in accordance with the transitional provisions</td><td>Higher maximum penalties; ability to pay added to the penalty criteria; compliance agreements whenever a penalty is imposed; compliance orders as a new tool; contravening an order becomes a violation; certain compliance program violations move from serious to very serious</td></tr>
+              <tr><th scope="row">Compliance program and knowing your client</th><td>26 March 2026</td><td>Programs must be reasonably designed, risk-based and effective; clearer anonymous accounts prohibition; new definition of anonymous client</td></tr>
+              <tr><th scope="row">Universal enrolment</th><td>With regulations to be published in the Canada Gazette, Part II</td><td>Businesses subject to the Act, other than those already required to register, must enrol with FINTRAC</td></tr>
+              <tr><th scope="row">Commissioner of Canada Elections</th><td>26 March 2026</td><td>FINTRAC can provide financial intelligence disclosures to the Commissioner</td></tr>
+              <tr><th scope="row">Financial Institutions Supervisory Committee</th><td>26 March 2026</td><td>FINTRAC's Director and CEO joins, and FINTRAC can exchange supervisory information on federally regulated financial institutions with other members</td></tr>
+            </tbody>
+          </table></div>
+          <p>The new requirement that a compliance program be reasonably designed, risk-based and effective is s. 9.6(1.1) of the Act. In the schedule to the AMP Regulations, contraventions of PCMLTFR s. 156(1)(a) to (f), (2), (3) and (4) moved from serious to very serious, and a contravention of s. 9.6(1.1) is classed as very serious.</p>"""),
+        ("old-vs-new", "Old and new AMP policy at a glance", f"""          <p>Our summary of FINTRAC's two policies and the law before and after S.C. 2026, c. 4:</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Item</th><th scope="col">Violations entirely before 26 March 2026</th><th scope="col">Violations on or after 26 March 2026</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Maximum, minor violation</th><td>$1,000</td><td>$40,000 (AMP Regulations s. 5)</td></tr>
+              <tr><th scope="row">Maximum, serious violation</th><td>$100,000</td><td>$4 million (AMP Regulations s. 5)</td></tr>
+              <tr><th scope="row">Maximum, very serious violation</th><td>$100,000 for a person, $500,000 for an entity</td><td>$4 million for a person, $20 million for an entity (Act s. 73.1(2))</td></tr>
+              <tr><th scope="row">Cap on all violations in one notice</th><td>None; multiple violations could exceed the per-violation limits</td><td>The greater of $4 million and 3% of gross global income for a person, or of $20 million and 3% of gross global revenue for an entity (Act s. 73.1(3))</td></tr>
+              <tr><th scope="row">Compliance agreement</th><td>Optional; FINTRAC could offer to halve the penalty if the business entered into one (former s. 73.13(2)(b))</td><td>Mandatory once proceedings on a prescribed violation end; six months to enter into it (Act s. 73.16)</td></tr>
+              <tr><th scope="row">Compliance order</th><td>Did not exist</td><td>Mandatory and published if a business refuses or breaches a compliance agreement (Act s. 73.17); breaching an order is a separate violation (Act s. 73.18)</td></tr>
+              <tr><th scope="row">Calculation method</th><td>Two steps: harm done (a complete failure typically started at the regulatory maximum), then compliance history and a non-punitive adjustment</td><td>Four steps: harm and exposure profile, compliance history, encouraging compliance, ability to pay; base capped at 30% of the regulatory maximum</td></tr>
+            </tbody>
+          </table></div>
+          <p>Our <a href="fintrac-compliance-agreement.html">compliance agreement guide</a> and <a href="fintrac-compliance-order.html">compliance order guide</a> cover deadlines, extensions and publication.</p>"""),
+        ("four-steps", "The four steps in FINTRAC's new policy", f"""          <p>In <a href="{FAP_POL}#s5" rel="noopener">Step 1</a>, FINTRAC rates the business's exposure profile from micro to very high on locations, geographic exposure, transaction volume and transaction size, which sets the base range. For a moderate profile and a very serious violation, that range is $200,000 to $600,000.</p>
+          <p>Step 2 can increase the base amount by 0% up to 60% for prior violations and by 0% up to 40% for previously cited deficiencies. Step 3 can increase it by 0% up to 100% for initiative and response and by 0% up to 50% for corrective actions. Step 4 assesses ability to pay on the cumulative amount. In exceptional circumstances FINTRAC may depart from the policy and reduce the penalty within the statutory range.</p>
+          <p>Our guide to <a href="fintrac-penalty-calculation.html">how FINTRAC calculates penalties</a> sets out FINTRAC's tables with an example.</p>"""),
+        ("harm-guides", "Harm assessment guides are still in development", f"""          <p>As of 16 December 2026, FINTRAC has not published the harm assessment guides that the new policy relies on. The policy says the degree of non-compliance in Step 1 is "assessed using FINTRAC's harm assessment guides (currently in development)", and the changes page lists "Harm done assessment (currently in development)".</p>
+          <p>The seven harm done guides on FINTRAC's <a href="{FAP_ENF}" rel="noopener">enforcement actions page</a> belong to the former policy. Until the new guides appear, our view is that you can estimate your base range but cannot yet tell where in it a finding would land.</p>"""),
+        ("next-steps", "What should reporting entities do now?", f"""          <p>The policy applies to every reporting entity, including money services businesses. These steps are our suggestions.</p>
+          <ul>
+            <li>Map which of your past periods fall under each policy.</li>
+            <li>Rate your own exposure profile against FINTRAC's Table 1.</li>
+            <li>Test your compliance program against s. 9.6(1.1) of the Act. An <a href="effectiveness-reviews.html">effectiveness review</a> gives you dated evidence.</li>
+            <li>Record how you find and fix deficiencies. Step 3 counts self-identified issues and root-cause fixes as strong indicators of future compliance.</li>
+            <li>Keep financial statements ready. Under s. 73.111 of the Act, if FINTRAC requests information on your ability to pay, your representations can rely only on information given before FINTRAC's deadline, with narrow exceptions.</li>
+          </ul>
+          <p>See our <a href="fintrac-examination-preparation.html">examination preparation guide</a>, and our <a href="fintrac-penalties-amps.html">FINTRAC penalties guide</a> for notices of violation, appeals and public naming. This post is general information, not legal advice.</p>"""),
+    ],
+    faqs=[("Which FINTRAC AMP policy applies to my violation?", "The new policy applies to violations on or after 26 March 2026. The former policy applies to violations that occurred entirely before that date. FINTRAC says it will scope examination review periods so that each falls entirely within one framework."),
+          ("Does a compliance agreement still cut a FINTRAC penalty in half?", "No. Under the former Act, FINTRAC could offer to reduce a penalty by half if a business entered into a compliance agreement. For prescribed violations on or after 26 March 2026, s. 73.16 of the Act requires a compliance agreement once proceedings end, and the Act no longer provides that offer."),
+          ("What happens if a business refuses to sign a compliance agreement?", "A business that does not enter into the agreement within six months, or a longer period FINTRAC allows, is deemed to have refused. FINTRAC's Director must then make a compliance order and make it public, and breaching the order is a separate violation."),
+          ("Are FINTRAC's new harm assessment guides available?", "As of 16 December 2026, no. The new policy and FINTRAC's changes page both describe them as currently in development. The seven harm done guides on FINTRAC's site belong to the former policy.")],
+    sources=[("FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026", FAP_POL),
+             ("FINTRAC, Compliance agreements", FAP_CA),
+             ("FINTRAC, Compliance orders", FAP_CO),
+             ("FINTRAC, Administrative Monetary Penalties Policy: violations before March 26, 2026", FAP_OLD),
+             ("FINTRAC, Administrative monetary penalties: changes following legislative amendments", FAP_TRANS),
+             ("FINTRAC, Modernization and upcoming changes: Strengthening Canada's Immigration System and Borders Act", FAP_CHG),
+             ("FINTRAC, Enforcement actions", FAP_ENF),
+             ("Parliament of Canada, LEGISinfo: Bill C-12 (S.C. 2026, c. 4)", FAP_C12),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17", FAP_ACT),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations, SOR/2007-292", FAP_REGS)],
+    related=["fintrac-penalties-amps.html", "fintrac-examination-preparation.html", "fintrac-compliance-program-requirements.html"],
+)
+
 POSTS["consumer-driven-banking-complaint-handling-data-sharing.html"] = dict(
     checked="15 December 2026",
     title="Consumer-Driven Banking Drafts: Complaints and Data Sharing | AML Canada",

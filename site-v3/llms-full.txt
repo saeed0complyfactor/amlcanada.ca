@@ -1642,6 +1642,644 @@ Sources: [FINTRAC MSB registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng
 
 ---
 
+## Guide: How FINTRAC calculates penalties: the 4-step AMP policy explained
+
+URL: https://amlcanada.ca/fintrac-penalty-calculation.html
+
+How FINTRAC calculates penalties for violations on or after 26 March 2026 follows four steps: a base amount set from the harm done and your exposure profile, increases for compliance history and for how you responded, then a check of your ability to pay. The method is set out in the Administrative Monetary Penalties Policy published on 16 December 2026. Its tables set the base ranges and the percentage increases, and the Act caps the result at $4 million per violation for a person and $20 million for an entity.
+
+**Key points:**
+- For violations on or after 26 March 2026, FINTRAC sets a penalty in four steps: harm and base amount, compliance history, encouraging compliance, and ability to pay.
+- Your exposure profile, rated from micro to very high, picks the base range, and the base for one violation won't exceed 30% of the regulatory maximum.
+- Steps 2 and 3 can each add 0% up to a set share of the base amount: 60% and 40% for compliance history, 100% for initiative and response, 50% for corrective action.
+- The Act caps each violation at $4 million for a person and $20 million for an entity, and all violations on one notice at the greater of that amount or 3% of gross global income or revenue.
+
+### Which violations does FINTRAC's new penalty policy cover?
+
+[FINTRAC's Administrative Monetary Penalties Policy](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng), published on 16 December 2026, applies to violations that occurred on or after 26 March 2026. On that day the Strengthening Canada's Immigration System and Borders Act (Bill C-12, S.C. 2026, c. 4) received Royal Assent and brought a new penalty framework into the PCMLTFA.
+
+Violations committed before 26 March 2026 stay under [FINTRAC's previous policy](https://fintrac-canafe.canada.ca/pen/2-eng), which assessed harm done and then adjusted for compliance history and the non-punitive purpose. The transitional provisions of S.C. 2026, c. 4 (sections 122 and 123) keep the former Part 4.1 of the Act for violations alleged to have been committed before the commencement day. The new Part 4.1 applies to violations on or after it.
+
+[FINTRAC says](https://fintrac-canafe.canada.ca/pen/3-eng) it scopes examination review periods so they fall entirely within one legislative framework. What changed between the two policies is covered in our post on the [new FINTRAC AMP policy](https://amlcanada.ca/fintrac-amp-policy-2026.html).
+
+### How FINTRAC calculates penalties: the 4 steps
+
+[Section 73.11 of the PCMLTFA](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.11.html) sets the criteria for every penalty amount: the purpose of penalties, which is to encourage compliance and not to punish; the harm done by the violation; and, since 26 March 2026, the ability of the person or entity to pay. FINTRAC's policy applies those criteria in four steps:
+
+- Assess harm and determine the base penalty amount.
+
+- Assess mitigating and aggravating factors related to compliance history.
+
+- Assess mitigating and aggravating factors related to encouraging compliance.
+
+- Assess ability to pay.
+
+FINTRAC says it wants each penalty to be proportionate to the circumstances, consistent with the legislative framework, based on objective and verifiable information, transparent and backed by a clear rationale, and effective in encouraging future compliance. It sets amounts case by case, and it says the method doesn't replace its discretion to weigh the facts of each case.
+
+In exceptional or unforeseen circumstances, FINTRAC may depart from the policy, which could reduce the penalty within the range the Act sets. It may also decide that another supervisory or enforcement measure would encourage compliance better than a penalty. The criteria in section 73.11 are law; the four steps are FINTRAC policy.
+
+### Step 1: what is an exposure profile, and how is the base amount set?
+
+An exposure profile is FINTRAC's rating of a reporting entity's exposure to money laundering, terrorist financing and sanctions evasion risk, judged by the nature, scale and complexity of its operations. FINTRAC rates it on six levels, from micro to very high, and the level sets the range for the base penalty amount.
+
+The policy defines harm done as the extent to which a violation interfered with the objectives of the Act or impaired FINTRAC's ability to carry out its mandate. To assess it, FINTRAC looks at the violation's classification (minor, serious or very serious), your exposure profile and the degree of non-compliance. FINTRAC's Table 1 lists the exposure factors:
+
+| Factor | Micro | Very low | Low | Moderate | High | Very high |
+
+| Physical locations | Single location | Local (one city) | Domestic (province-wide) | National (Canada-wide) | International (Canada and 1 country) | Multinational (Canada and 2 or more countries) |
+
+| Geographic exposure (where you transact) | Single point of business | Within one province or territory | Within Canada | Canada and 1 other country | More than 1 other country | 3 or more continents |
+
+| Annual transaction volume | Hundreds | Thousands | Tens of thousands | 100,000 to 500,000 | 500,000 to 1 million | Millions |
+
+| Size of transactions (average or median) | Less than $5,000 | $5,000 to $10,000 | $10,000 to $50,000 | $50,000 to $100,000 | $100,000 to $500,000 | More than $500,000 |
+
+FINTRAC gives two examples. An MSB with locations across Canada and none abroad, doing business worldwide and processing 970,000 transactions a year at an average of $6,500, would rate moderate or high. A small local jeweller with one store, no online presence and tens of thousands of sales a year averaging under $5,000 may rate micro or very low. Where a characteristic is close to a threshold, such as annual volume approaching 100,000, FINTRAC may choose the higher profile.
+
+The profile then points to a base range in FINTRAC's Table 2:
+
+| Violation | Micro | Very low | Low | Moderate | High | Very high |
+
+| Very serious | Up to $10,000 | $10,000 to $40,000 | $40,000 to $200,000 | $200,000 to $600,000 | $600,000 to $2.6 million | $2.6 million to $6 million |
+
+| Serious | Up to $2,000 | $2,000 to $8,000 | $8,000 to $40,000 | $40,000 to $130,000 | $130,000 to $520,000 | $520,000 to $1.2 million |
+
+| Minor | Up to $20 | $20 to $80 | $80 to $400 | $400 to $1,300 | $1,300 to $5,200 | $5,200 to $12,000 |
+
+For any one violation, the base amount starts at the lower end of the range and won't exceed 30% of the maximum set by the Regulations. The very high column stops at that 30% line: $6 million is 30% of the $20 million very serious maximum, $1.2 million is 30% of the $4 million serious maximum, and $12,000 is 30% of the $40,000 minor maximum. FINTRAC notes that for many reporting entities the maximum base will be much less than 30%.
+
+### Degree of non-compliance and the missing guides
+
+FINTRAC will measure the degree of non-compliance with harm assessment guides that, as of 16 December 2026, are "currently in development". Until they are published, no one outside FINTRAC can say where a given failure will fall inside a Table 2 range. The seven harm done guides listed on [FINTRAC's enforcement actions page](https://fintrac-canafe.canada.ca/pen/1-eng) belong to the framework for violations before 26 March 2026.
+
+### Steps 2 and 3: compliance history, initiative and corrective action
+
+After setting the base amount, FINTRAC considers three groups of factors. Each adjustment is an increase of 0% up to a set percentage of the base amount, and the policy describes no Step 2 or Step 3 adjustment that lowers the base. FINTRAC's Tables 3, 5 and 7 give the ranges:
+
+| Step | Factor | Adjustment range (increase on the base amount) |
+
+| Step 2 | Prior violations | 0% to 60% |
+
+| Step 2 | Prior examination findings and supervisory activities | 0% to 40% |
+
+| Step 3 | Initiative and response | 0% to 100% |
+
+| Step 3 | Corrective actions | 0% to 50% |
+
+### Compliance history
+
+FINTRAC may consider previous violations, previous supervisory interactions about non-compliance and examination findings, and whether corrective action fixed them. Recent or recurring history may carry more weight, and earlier efforts to correct past issues may count as a mitigating factor. In very rare and severe cases, where prior violations and cited deficiencies were never addressed, the two together can reach 100%.
+
+### Initiative and response
+
+This factor asks whether you identified and addressed the violation yourself, whether you knew or ought reasonably to have known about it, what you did to comply and how far you cooperated with FINTRAC. In Table 4, FINTRAC rates each point as a strong, moderate or weak indicator of future compliance. A deficiency you found through proactive monitoring is a strong indicator, while one FINTRAC found is a weak indicator. FINTRAC says your initiative and response doesn't negate the harm, though it can influence the adjustment.
+
+### Corrective action
+
+FINTRAC looks at whether you understand why the violation happened, how timely, appropriate and effective your fixes were, whether they reach the underlying cause, and what you did to achieve and keep compliance. In Table 6, remediation that is completed, under way or planned to begin within a reasonable timeframe is a strong indicator. No evidence of a remediation plan is a weak one. On root cause, the strong indicator is a sustainable long-term fix.
+
+As of 16 December 2026, the policy doesn't say how a strong, moderate or weak rating converts into a percentage.
+
+### Step 4: does FINTRAC consider ability to pay?
+
+Yes. Since 26 March 2026, section 73.11(c) of the Act makes ability to pay a criterion for every penalty amount, and Step 4 of the policy applies it. FINTRAC says ability to pay doesn't change the seriousness of the violation or the harm. It decides whether to adjust the amount for your financial circumstances so the penalty stays effective and proportionate.
+
+FINTRAC may request and take into account:
+
+- audited or reviewed financial statements;
+
+- financial projections;
+
+- gross income or gross revenue;
+
+- tax information;
+
+- publicly available financial information;
+
+- other relevant information you provide.
+
+If you want ability to pay considered, FINTRAC expects enough information to support it. Where information is incomplete or unavailable, it may make reasonable assumptions based on your size, the scope of your operations, your number of employees, other signs of revenue-generating capability or industry benchmarking.
+
+Deadlines matter here. Under [section 73.111 of the Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.111.html), if FINTRAC requests ability-to-pay information, your later representations can rely only on what you provided before its deadline. The exceptions are facts that arose after the deadline and information that wasn't reasonably available or couldn't reasonably have been provided in time.
+
+### Multiple violations
+
+Where FINTRAC finds several violations, it assesses each one on its own and sets an amount for each, then combines them subject to the statutory maximums. Ability to pay is assessed on the cumulative amount. FINTRAC may also look at the overall circumstances so the total stays proportionate.
+
+### What is the maximum FINTRAC penalty?
+
+For a violation on or after 26 March 2026, the maximum is $4 million per violation for a person and $20 million for an entity, under [section 73.1(2) of the PCMLTFA](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.1.html). All the violations on one notice together are capped at the greater of $4 million or 3% of gross global income for a person, and the greater of $20 million or 3% of gross global revenue for an entity. FINTRAC's Table 8 sets out the maximums:
+
+| Category | Maximum penalty | PCMLTFA section |
+
+| Per violation (person) | $4 million | 73.1(2) |
+
+| Per violation (entity) | $20 million | 73.1(2) |
+
+| Cumulative (person) | Greater of $4 million or 3% of gross global income | 73.1(3)(a) |
+
+| Cumulative (entity) | Greater of $20 million or 3% of gross global revenue | 73.1(3)(b) |
+
+| Compliance order violation (person) | Greater of $5 million or 3% of gross global income | 73.18(2)(a) |
+
+| Compliance order violation (entity) | Greater of $30 million or 3% of gross global revenue | 73.18(2)(b) |
+
+Income or revenue is measured in the year (for an entity, the financial year) before the one in which the penalty is imposed. For an entity in an affiliated group, the group's gross global revenue counts, under sections 73.1(4) and [73.18(3)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.18.html). FINTRAC's own example: if 3% of an entity's gross global revenue is $40 million, its compliance order maximum is $40 million, and if 3% is $25 million, the maximum is $30 million.
+
+Each class also has a range under [section 5 of the AMP Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/section-5.html): $1 to $40,000 for a minor violation, $1 to $4,000,000 for a serious one and $1 to $20,000,000 for a very serious one. A compliance order violation is a breach of an order made after a person or entity refused to enter into, or failed to comply with, a compliance agreement, as our [compliance order guide](https://amlcanada.ca/fintrac-compliance-order.html) explains.
+
+### An illustrative calculation
+
+This example is illustrative and is not FINTRAC's. It uses only FINTRAC's own ranges and percentages, and the figures chosen inside each range are assumptions. FINTRAC decides every penalty case by case and hasn't published how it picks a point within a range.
+
+Assumed facts: an entity with a moderate exposure profile commits one very serious violation. At an earlier examination FINTRAC cited a related deficiency that the entity never fixed. FINTRAC found the new deficiency during an examination. The entity cooperates fully and has a written remediation plan it hasn't started yet.
+
+| Step | Assumption and FINTRAC range | Amount |
+
+| 1. Base amount | Moderate exposure, very serious violation: range $200,000 to $600,000. Assume $300,000. | $300,000 |
+
+| 2. Prior violations | None. 0% (range 0% to 60%) | $0 |
+
+| 2. Prior findings | Earlier deficiency left unaddressed. Assume 20% (range 0% to 40%) | $60,000 |
+
+| 3. Initiative and response | Found by FINTRAC, full cooperation. Assume 30% (range 0% to 100%) | $90,000 |
+
+| 3. Corrective action | Plan in place, not started. Assume 10% (range 0% to 50%) | $30,000 |
+
+| 4. Ability to pay | No adjustment assumed | $0 |
+
+| Proposed penalty | Within the $20 million per-violation cap for an entity | $480,000 |
+
+The example adds each percentage to the base amount. The policy states the Step 3 percentages as a share of the base amount, but it doesn't spell out how Steps 2 and 3 combine, so treat the total as a rough guide. Had the entity found the gap itself and started remediating, the identification row in Table 4 and the timeliness row in Table 6 would both have been strong indicators of future compliance.
+
+### How FINTRAC explains a proposed penalty
+
+FINTRAC says a notice of violation will generally set out the violations, the legislative provisions, the supporting facts, the proposed penalty, the reasons for its determination and your options under the Act. It will generally explain how it reached the amount, including how it applied the policy. That explanation should show how FINTRAC applied each step of the policy, and you can respond to it in written representations to the Director.
+
+You have 30 days after the notice is served, or any longer period FINTRAC specifies, to pay or make representations (section 73.14(1)(b)). Paying means you're deemed to have committed the violation. Our guide to [FINTRAC penalties](https://amlcanada.ca/fintrac-penalties-amps.html) covers representations, appeals and public naming.
+
+Once proceedings on a prescribed violation end, FINTRAC must require a compliance agreement (section 73.16). Refusing it, or missing its deadline, leads to a compliance order. See our guides to the [FINTRAC compliance agreement](https://amlcanada.ca/fintrac-compliance-agreement.html) and the [compliance order](https://amlcanada.ca/fintrac-compliance-order.html), and FINTRAC's pages on [compliance agreements](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng) and [compliance orders](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng).
+
+### How to lower your exposure under the policy
+
+Many of the facts FINTRAC weighs in Steps 2 and 3 depend on what you do before and during an examination, and on how quickly you remediate afterwards. Each action below maps to a factor in FINTRAC's policy. The actions are our suggestions; the factors come from FINTRAC's policy, and the last column paraphrases its Tables 4 and 6 and its Step 2 and Step 4 text.
+
+| What you do | Factor it affects | What FINTRAC's policy looks for |
+
+| Find gaps yourself through monitoring, testing and your two-year effectiveness review | Initiative and response: identification of the issue | Deficiency identified by the reporting entity through proactive monitoring or compliance activities |
+
+| Keep written controls that match your risk assessment | Initiative and response: intention or prior knowledge | Deficiency occurred despite reasonable controls and couldn't reasonably have been foreseen |
+
+| Act on every finding, including small ones | Initiative and response: efforts to comply | Prompt action covering all identified deficiencies |
+
+| Answer FINTRAC's requests completely and on time | Initiative and response: cooperation with FINTRAC | A high degree of cooperation that facilitated FINTRAC's compliance efforts |
+
+| Write a dated remediation plan and start it | Corrective action: timeliness of remediation | Remediation completed, begun or planned to begin within a reasonable timeframe |
+
+| Fix the cause, such as a procedure or system gap, as well as the missed reports | Corrective action: underlying cause | A sustainable long-term measure that addresses the root cause |
+
+| Close out earlier examination findings and keep the evidence | Compliance history (0% to 40% for prior findings) | Corrective action that successfully addressed earlier deficiencies |
+
+| Keep financial statements and tax information ready, and send them before FINTRAC's deadline | Ability to pay (section 73.111) | Enough information to support the assessment |
+
+Documentation runs through all of these. A log that shows when you found each issue, what you did and when you finished lets you show FINTRAC how each factor applies to you. An [outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html) can keep reporting, policies and risk assessments current, and an [effectiveness review](https://amlcanada.ca/effectiveness-reviews.html) tests the program independently. Use our [effectiveness review checklist](https://amlcanada.ca/fintrac-effectiveness-review-checklist.html) and [examination preparation guide](https://amlcanada.ca/fintrac-examination-preparation.html) to get ready.
+
+### Questions
+
+**What is the maximum FINTRAC penalty?** For violations on or after 26 March 2026, $4 million per violation for a person and $20 million for an entity (PCMLTFA s. 73.1(2)). All violations on one notice are capped at the greater of those amounts or 3% of gross global income or revenue. A compliance order violation can reach the greater of $5 million (person) or $30 million (entity) and 3% of gross global income or revenue.
+
+**What is an exposure profile in FINTRAC's penalty policy?** It's FINTRAC's rating of your exposure to money laundering, terrorist financing and sanctions evasion risk, based on your physical locations, where you transact, your annual transaction volume and your average or median transaction size. It runs from micro to very high and sets the range for the base penalty amount.
+
+**Does FINTRAC consider ability to pay?** Yes. Since 26 March 2026, PCMLTFA s. 73.11(c) makes ability to pay a criterion, and it is Step 4 of FINTRAC's policy. FINTRAC may ask for financial statements, projections, revenue and tax information, and you can generally rely only on information you gave before its deadline.
+
+**Which policy applies to violations before 26 March 2026?** FINTRAC's previous Administrative Monetary Penalties Policy, with the former penalty amounts and harm done guides. FINTRAC says it scopes examination review periods so they fall entirely within one framework.
+
+**Can FINTRAC reduce a penalty under the new policy?** The policy names two routes. In exceptional or unforeseen circumstances, FINTRAC may depart from the policy and reduce the amount within the range the Act sets, and Step 4 lets it adjust the amount for ability to pay. After written representations, the Director may also impose the proposed penalty, a lesser one or none (s. 73.15(2)).
+
+Sources: [FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations before March 26, 2026](https://fintrac-canafe.canada.ca/pen/2-eng); [FINTRAC, Administrative monetary penalties: changes following legislative amendments](https://fintrac-canafe.canada.ca/pen/3-eng); [FINTRAC, Enforcement actions](https://fintrac-canafe.canada.ca/pen/1-eng); [FINTRAC, Compliance agreements](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng); [FINTRAC, Compliance orders](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng); [FINTRAC, Modernization and upcoming changes](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng); [PCMLTFA, section 73.1](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.1.html); [PCMLTFA, section 73.11](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.11.html); [PCMLTFA, section 73.111](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.111.html); [PCMLTFA, section 73.18](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.18.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html); [AMP Regulations SOR/2007-292, section 5](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/section-5.html). Checked 16 December 2026.
+
+---
+
+## Guide: FINTRAC compliance agreement: what it requires and how to prepare
+
+URL: https://amlcanada.ca/fintrac-compliance-agreement.html
+
+A FINTRAC compliance agreement is a written agreement that FINTRAC must require from a business once proceedings for a prescribed violation have ended, under section 73.16 of the PCMLTFA. It sets out the measures you will take to comply and a deadline for taking them. For violations on or after March 26, 2026 it is mandatory, it does not reduce the penalty, and refusing it or missing its deadline leads to a compliance order.
+
+**Key points:**
+- PCMLTFA s. 73.16(1) requires FINTRAC to require a compliance agreement as soon as feasible after proceedings on a prescribed violation end.
+- You have six months to enter into it, or a longer period FINTRAC allows, or you are deemed to have refused (s. 73.16(4)).
+- The agreement names the violation and provision, the measures you will take and a deadline, which FINTRAC can extend by up to one year for substantial progress.
+- Refusing or missing the deadline means the Director must make a compliance order, which is made public (s. 73.17).
+
+### What is a FINTRAC compliance agreement?
+
+A FINTRAC compliance agreement is a written agreement, required by the Act, that sets out how and by when you will fix a prescribed violation. Under [section 73.16(1) of the PCMLTFA](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.16.html), FINTRAC "shall require" it as soon as feasible after proceedings on that violation end. FINTRAC has no discretion to skip it.
+
+A prescribed violation is any contravention designated under section 73.1(1)(a) of the Act (section 73.13). That covers every violation listed in the schedule to the [Administrative Monetary Penalties Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/page-1.html), whether minor, serious or very serious. [FINTRAC's changes page](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border) describes the reform as the use of compliance agreements "in all cases where an administrative monetary penalty is imposed". A compliance order violation is a separate category, defined in section 2(1) and penalized under section 73.18.
+
+[FINTRAC's compliance agreements page](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng), published December 16, 2026, calls the agreement a statutory supervisory tool for timely and effective remediation. These rules apply to violations committed on or after March 26, 2026, the day S.C. 2026, c. 4 (Bill C-12) received Royal Assent. Our guide to [FINTRAC penalties](https://amlcanada.ca/fintrac-penalties-amps.html) covers the notice of violation and appeals that come before it.
+
+### How the old optional agreement differed
+
+Before the amendments, a compliance agreement was an option FINTRAC could offer with a notice of violation, and signing it halved the proposed penalty. The former Act still governs violations committed before March 26, 2026, under the transitional rule in S.C. 2026, c. 4, s. 122, so both regimes are in use.
+
+| Feature | Violations before March 26, 2026 (former Act) | Violations on or after March 26, 2026 |
+
+| When it arises | FINTRAC may serve a notice of violation with an offer of an agreement (former s. 73.13(2)(b)) | FINTRAC must require one after proceedings end (s. 73.16(1)) |
+
+| Effect on the penalty | Offer to reduce the proposed penalty by half | The Act contains no reduction for entering one |
+
+| Time to sign | 10 days after receiving the notice, with the reduced penalty paid (former s. 73.16(2)) | Six months after FINTRAC requires it, or a longer period FINTRAC allows (s. 73.16(4)) |
+
+| Deadline extension | If you could not comply for reasons beyond your control (former s. 73.16(3)) | Up to one year for substantial progress (s. 73.16(3)) |
+
+| If you don't comply | Possible notice of default: the rest of the penalty plus a prescribed additional penalty (former s. 73.18(1)) | The Director must make a compliance order (s. 73.17(1)) |
+
+| Publication | FINTRAC had to publish entry into an agreement (former s. 73.22(1)(c)) | That requirement was repealed (S.C. 2026, c. 4, s. 102) |
+
+S.C. 2026, c. 4, s. 100 also repealed the review of a notice of default (former s. 73.19). [FINTRAC's policy for violations before March 26, 2026](https://fintrac-canafe.canada.ca/pen/2-eng) remains online for older files. Our [update on the new AMP policy](https://amlcanada.ca/fintrac-amp-policy-2026.html) lists the other changes.
+
+### When do proceedings end, and how long do you have to sign?
+
+FINTRAC's page says proceedings, which may include a notice of violation, a notice of decision and any appeal, are considered ended, depending on the circumstances, after one of three events:
+
+- you pay the penalty set out in the notice of violation;
+
+- you pay the penalty after a notice of decision from the Director;
+
+- any appeal is completed and the violation is confirmed.
+
+Payment ends proceedings and means you are deemed to have committed the violation ([s. 73.15(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.15.html)). If you neither pay nor make representations, you are also deemed to have committed it and FINTRAC imposes the proposed penalty (s. 73.15(3)). FINTRAC's list does not mention that case, so confirm the timing with FINTRAC if it applies to you.
+
+Once FINTRAC requires the agreement, you have six months to enter into it, or any longer period FINTRAC allows. If you don't sign in that time, section 73.16(4) deems you to have refused, with the consequences set out below. The Act does not set the length of the agreement itself. Each agreement states its own deadline for completing the measures.
+
+### What must a compliance agreement contain?
+
+Section 73.16(2) requires every compliance agreement to identify the prescribed violation and the provision it relates to, and to include two terms: the measures you will take to comply with that provision, and the deadline for complying with the agreement. The parties can agree to other terms as well.
+
+FINTRAC says those other terms may include milestones or information requirements that support implementing and monitoring the agreement. Under the agreement you must:
+
+- enter into it within the required timeframe;
+
+- implement the measures it sets out;
+
+- meet its deadlines, milestones and other requirements.
+
+FINTRAC also says you must keep documentation showing that the measures were implemented and any milestones or deliverables were completed, and that it may request this information while it monitors the agreement.
+
+### How do you show the agreement is complete?
+
+Depending on the nature of the violations, FINTRAC says you may have to show the measures were implemented through:
+
+- internal validation or testing;
+
+- external monitors or validation;
+
+- supporting documentation;
+
+- other specified means of demonstrating implementation.
+
+FINTRAC says it will assess whether the measures were implemented and are effective, considering the nature, scale and complexity of your operations.
+
+### Extensions of up to one year
+
+FINTRAC may amend the agreement to extend its deadline by up to one year. Section 73.16(3) allows this if FINTRAC is satisfied you are making substantial progress in meeting the terms, such that an extension would encourage compliance with the Act. FINTRAC's guidance says substantial progress may include completing key milestones, demonstrated implementation efforts and ongoing engagement with FINTRAC.
+
+### FINTRAC's four-step compliance agreement process
+
+FINTRAC describes the process in four steps on its compliance agreements page.
+
+- Requirement. As soon as feasible after proceedings end, FINTRAC tells you that you must enter into an agreement and explains the next steps.
+
+- Drafting. FINTRAC works with you to set the measures, timelines or milestones, and the information you will provide to show the measures are in place. The terms reflect the nature and circumstances of the violation.
+
+- Monitoring and review. FINTRAC may request more information, and it reviews what you provide and assesses the documentation and evidence of implementation.
+
+- Closure or compliance order. If FINTRAC decides the requirements have been met, it closes the agreement. If you refuse to enter into it or fail to comply, the Director must issue a compliance order.
+
+FINTRAC later measures your progress against the terms and milestones agreed in step 2, so propose dates you can meet.
+
+### What happens if you refuse or fail to comply?
+
+If you refuse to enter into a compliance agreement, or fail to comply with it before its deadline, FINTRAC's Director must make a compliance order as soon as feasible ([s. 73.17(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.17.html)). [FINTRAC's compliance orders page](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng) says issuing the order "is not discretionary".
+
+The order requires you to comply with the provision, to make public the measures you have taken or will take, and to meet a deadline (s. 73.17(2)). The Director must make the order public (s. 73.17(4)). Contravening it is a compliance order violation, with a maximum penalty of the greater of $5,000,000 and 3% of gross global income for a person, or the greater of $30,000,000 and 3% of gross global revenue for an entity ([s. 73.18(2)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.18.html)). Our guide to the [FINTRAC compliance order](https://amlcanada.ca/fintrac-compliance-order.html) covers the order and its publication duty in detail.
+
+### Is a compliance agreement made public?
+
+The Act no longer requires FINTRAC to publish the fact that you entered into a compliance agreement, because S.C. 2026, c. 4, s. 102 repealed that trigger in [section 73.22(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.22.html). FINTRAC must still publish the nature of the violation, your name and the penalty once a violation is deemed committed or the Director decides one was committed. As of 16 December 2026, none of the FINTRAC pages we reviewed says whether FINTRAC will publish compliance agreements voluntarily.
+
+### How to prepare for a compliance agreement
+
+Start remediation as soon as you receive the notice of violation. FINTRAC's penalty policy already weighs corrective action when it sets the amount, and the same work later becomes the content of the agreement. Our guide to [how FINTRAC calculates penalties](https://amlcanada.ca/fintrac-penalty-calculation.html) explains that step. The checklist below is one way to organize that work around what FINTRAC says it will ask for. It is not a FINTRAC requirement.
+
+| Step | What to produce | Why FINTRAC will care |
+
+| Root-cause analysis | A short memo for each violation: what failed, why, and which other files or processes share the cause | FINTRAC's policy asks whether corrective measures address the underlying cause of the deficiency |
+
+| Remediation plan | Measures tied to each cited provision, each with an owner, a milestone date and a completion test | Measures, milestones and a deadline are the core terms of the agreement |
+
+| Evidence file | Updated policies, training records, system change logs, sample-testing results and sign-offs, indexed by milestone | FINTRAC says you must keep documentation and may request it while it monitors |
+
+| Effectiveness review | Independent testing after the fixes are in place, showing the controls work in practice | FINTRAC assesses whether the measures are implemented and effective, and lists internal or external validation as evidence |
+
+| Engagement log | A record of each update sent to FINTRAC and each request answered, with dates | Ongoing engagement is one sign of substantial progress if you need an extension |
+
+An external [effectiveness review](https://amlcanada.ca/effectiveness-reviews.html) can serve as the validation step. If the violations came from gaps in day-to-day compliance work, an [outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html) can run reporting and records while the plan is carried out. Our [examination preparation guide](https://amlcanada.ca/fintrac-examination-preparation.html) covers how FINTRAC reviews evidence more generally.
+
+### Questions
+
+**Does signing a FINTRAC compliance agreement reduce the penalty?** Not for violations on or after March 26, 2026. The current Act contains no reduction for entering one, and the agreement only comes after proceedings end. Under the former rules, which still apply to earlier violations, FINTRAC could offer to halve the proposed penalty if you signed within 10 days.
+
+**How long do I have to enter into a compliance agreement?** Six months after FINTRAC requires it, or any longer period FINTRAC allows (PCMLTFA s. 73.16(4)). If you don't sign in that time, you are deemed to have refused, and the Director must then make a compliance order.
+
+**Can we negotiate the terms?** FINTRAC says it will work with you to set the measures, timelines or milestones and the information you will provide. The Act requires the agreement to identify the violation and provision and to include the measures and a deadline, and it allows other terms the parties agree to.
+
+**What if we can't finish by the deadline?** FINTRAC can extend the deadline by up to one year if it is satisfied you are making substantial progress, such that an extension would encourage compliance (s. 73.16(3)). FINTRAC says completed milestones, implementation efforts and ongoing engagement can show progress.
+
+**Is a compliance agreement the same as a compliance order?** No. The agreement is negotiated with FINTRAC after proceedings on the violation end. A compliance order is made by the Director only if you refuse or fail the agreement, it must be made public, it requires you to publish your remediation measures, and breaching it is a separate violation.
+
+Sources: [FINTRAC, Compliance agreements](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng); [FINTRAC, Compliance orders](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations before March 26, 2026](https://fintrac-canafe.canada.ca/pen/2-eng); [FINTRAC, Administrative monetary penalties: changes following legislative amendments](https://fintrac-canafe.canada.ca/pen/3-eng); [FINTRAC, Modernization and upcoming changes](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border); [PCMLTFA, section 73.15](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.15.html); [PCMLTFA, section 73.16](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.16.html); [PCMLTFA, section 73.17](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.17.html); [PCMLTFA, section 73.18](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.18.html); [PCMLTFA, section 73.22](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.22.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/); [Administrative Monetary Penalties Regulations, SOR/2007-292](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/page-1.html). Checked 16 December 2026.
+
+---
+
+## Guide: FINTRAC compliance orders: when one is issued and what it requires
+
+URL: https://amlcanada.ca/fintrac-compliance-order.html
+
+A FINTRAC compliance order is a written direction from FINTRAC's Director and Chief Executive Officer that requires a business to comply with a provision it breached, publish the measures it is taking and meet a deadline. The Director must issue one when a business refuses a compliance agreement or fails to meet it. Breaching the order is a separate violation with its own penalty.
+
+**Key points:**
+- The Director must issue a compliance order if you refuse a compliance agreement, are deemed to refuse one, or fail to meet it by its deadline (PCMLTFA s. 73.17(1)).
+- The order requires you to comply with the provision, make your remediation measures public and meet a deadline. FINTRAC publishes the order as well.
+- Breaching an order, including its publication term, is a compliance order violation capped at the greater of $30,000,000 and 3% of gross global revenue for an entity (s. 73.18(2)).
+- The Act has no separate appeal of the order itself. A notice of violation for breaching it can be challenged through representations and then the Federal Court.
+
+### What is a FINTRAC compliance order?
+
+A FINTRAC compliance order is a written direction issued by FINTRAC's Director and Chief Executive Officer under [section 73.17 of the Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.17.html). It comes after a prescribed violation, once the compliance agreement process has failed to get the problem fixed. [FINTRAC's compliance orders page](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng) calls it an enforcement tool for remediating violations when a compliance agreement has not produced corrective action.
+
+An order differs from a compliance agreement. FINTRAC works out an agreement with you, while the Director makes an order and serves it on you. The order is published, and contravening it is a separate violation under section 73.18.
+
+Compliance orders came in with the Strengthening Canada's Immigration System and Borders Act (S.C. 2026, c. 4, Bill C-12), which received Royal Assent on March 26, 2026. [FINTRAC's changes page](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border) lists them as a new enforcement tool. They apply to violations committed on or after March 26, 2026. Earlier violations stay under the former Part 4.1 of the Act (S.C. 2026, c. 4, ss. 122 and 123).
+
+### When does FINTRAC issue a compliance order?
+
+The Director must issue a compliance order when a business refuses to enter into a compliance agreement, is deemed to have refused, or fails to comply with the agreement before its deadline (PCMLTFA s. 73.17(1)). The Act says "shall", and FINTRAC's page states that issuing an order is not discretionary. The Director makes the order as soon as feasible after the refusal or the missed deadline.
+
+The order is the last stage of an escalation path. Under [section 73.13](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.13.html), every contravention designated in the penalty regulations is a prescribed violation.
+
+| Stage | What happens | PCMLTFA |
+
+| 1. Notice of violation | FINTRAC serves a notice for a prescribed violation. You have 30 days, or a longer period FINTRAC specifies, to pay or make representations. | ss. 73.131, 73.14(1)(b) |
+
+| 2. Proceedings end | FINTRAC treats proceedings as ended once you pay the penalty in the notice of violation, pay it after a notice of decision, or an appeal is completed and the violation is confirmed. | s. 73.15(1); FINTRAC compliance agreements page |
+
+| 3. Agreement required | As soon as feasible, FINTRAC must require a compliance agreement setting out the measures and a deadline. | s. 73.16(1), (2) |
+
+| 4. Six months to sign | If you don't sign within six months, or a longer period FINTRAC allows, you're deemed to have refused. | s. 73.16(4) |
+
+| 5. Agreement deadline | FINTRAC can extend the deadline by up to one year if you're making substantial progress. | s. 73.16(3) |
+
+| 6. Compliance order | On refusal, deemed refusal or failure to comply by the deadline, the Director must make an order and serve it. | s. 73.17(1) |
+
+| 7. Breach of the order | Contravening the order is a compliance order violation, which can lead to a new notice of violation and penalty. | ss. 73.18, 73.131 |
+
+The time to prevent an order is while the agreement is drafted and carried out, which our guide to the [FINTRAC compliance agreement](https://amlcanada.ca/fintrac-compliance-agreement.html) covers.
+
+### What does a compliance order require?
+
+Every compliance order must name the person or entity, identify the provision the violation relates to, and say whether the business refused an agreement or failed to comply with one (PCMLTFA s. 73.17(2)). It must include three terms:
+
+- a requirement to comply with that provision;
+
+- a requirement to make public the measures taken, or to be taken, to comply with it; and
+
+- the deadline for complying with the order.
+
+FINTRAC's page adds that the served order identifies the actions required to achieve compliance and the publication requirements. The Director may also include reasons for the order, with the relevant facts, analysis and considerations (s. 73.17(3)).
+
+The Director can extend the deadline by up to one year if satisfied that you're making substantial progress and that an extension would encourage compliance with the Act (s. 73.17(5)). FINTRAC's compliance orders page doesn't describe how to ask for an extension, so raise it with FINTRAC well before the deadline.
+
+### How FINTRAC issues, monitors and closes an order
+
+FINTRAC's compliance orders page describes three stages.
+
+- The Director issues and serves a written order. It identifies you, the legislative provisions, whether you refused or failed an agreement, the actions required, the deadline and the publication requirements. Carrying out the measures is then your responsibility.
+
+- FINTRAC reviews the information you submit, may ask for more information or documents showing the measures are in place, and assesses whether the order's requirements are met. Reporting requirements from the compliance agreement may stay relevant after the order is issued.
+
+- FINTRAC considers the order satisfied once its requirements are met within the applicable timelines, including any approved extension. If they aren't met, FINTRAC may issue a notice of violation for contravening the order.
+
+Build your evidence file as you go: dated policies, training records, testing results and management sign-offs. The same records answer FINTRAC's requests under the order.
+
+### Publication duties: who publishes what under a compliance order?
+
+Both FINTRAC and the business have publication duties. The Director must make the order public as soon as feasible after making it (PCMLTFA s. 73.17(4)). The business must make public the measures it has taken or will take to comply, because the order itself requires it (s. 73.17(2)(b)).
+
+| Question | FINTRAC | The business |
+
+| Legal basis | s. 73.17(4) | s. 73.17(2)(b), as a term of the order |
+
+| What is published | Your name, the provisions in the order, information on the non-compliance that led to it, and information on the measures required | The measures taken or to be taken to comply with the provisions in the order |
+
+| When | As soon as feasible after the order is made | Within the deadline for complying with the order |
+
+| Where | FINTRAC's page doesn't specify | Your choice, such as a corporate website, another public online platform, a physical posting open to the public, or another method that suits your business model |
+
+| Review | Not applicable | FINTRAC doesn't review or approve the content before it is made public |
+
+FINTRAC's guidance says your published information should describe the actions clearly and accurately, be consistent with the order, avoid sensitive information that could create security, operational or compliance risks, and comply with other legal and regulatory requirements. If you don't publish, you have breached the order.
+
+Entering into a compliance agreement is no longer a publication trigger, since S.C. 2026, c. 4 repealed paragraphs 73.22(1)(c) and (d). Penalties are still published under [section 73.22](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.22.html).
+
+### Writing your public statement
+
+FINTRAC won't check the wording before it goes out, so the accuracy of the statement rests with you. These are our suggestions, not FINTRAC requirements:
+
+- Use the order's provisions and required measures as your outline, so each published measure matches a requirement in the order.
+
+- Describe each measure at the level of a policy or control, with its completion date or target date. A sentence such as "we have revised our ongoing monitoring procedure and trained all front-line staff on it" describes a measure at that level.
+
+- Leave out detection thresholds, scenario logic, system and vendor names, client details and any reference to reports filed with FINTRAC. These are the kinds of details that could create the security or operational risks FINTRAC warns about.
+
+- Have legal counsel review the text, since it is a public statement about regulatory non-compliance.
+
+- Keep a dated copy with the web address or location and the publication date, so you can show FINTRAC when and where you published.
+
+### What happens if you breach a compliance order?
+
+Contravening a compliance order is a compliance order violation under [section 73.18(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.18.html) of the Act. FINTRAC's page confirms this includes failing to meet the order's publication requirements. FINTRAC may then issue a notice of violation (s. 73.131).
+
+Section 73.18(2) caps the penalty for a compliance order violation as follows:
+
+- for a person, the greater of $5,000,000 and 3% of the person's gross global income in the year before the one in which the penalty is imposed; and
+
+- for an entity, the greater of $30,000,000 and 3% of the entity's gross global revenue in its financial year before the one in which the penalty is imposed.
+
+For an entity in an affiliated group within the meaning of subsection 9.8(2), the group's gross global revenue for that financial year is used (s. 73.18(3)). For comparison, section 73.1(2) caps a prescribed violation at $4,000,000 for a person and $20,000,000 for an entity.
+
+The amount is set under [section 73.11](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.11.html), which looks at the purpose of encouraging compliance, the harm done and your ability to pay, and under [FINTRAC's Administrative Monetary Penalties Policy](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng). Our guide to [how FINTRAC calculates penalties](https://amlcanada.ca/fintrac-penalty-calculation.html) walks through its four steps. As of 16 December 2026, FINTRAC lists its harm assessment guides as currently in development. The penalty is published with your name, the nature of the violation and the amount (s. 73.22(1)) on [FINTRAC's public notice page](https://fintrac-canafe.canada.ca/pen/4-eng).
+
+### Can you appeal a FINTRAC compliance order?
+
+The Act has no separate statutory review or appeal process for the issuance of a compliance order itself, as FINTRAC's page states. You contest the underlying prescribed violation earlier, at its notice of violation. Ask a lawyer whether any other court remedy could apply.
+
+A notice of violation for breaching the order follows the usual steps:
+
+- Within 30 days after the notice is served, or a longer period FINTRAC specifies, you pay or make representations to the Director ([s. 73.14(1)(b)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.14.html)). Paying, or neither paying nor making representations, means you're deemed to have committed the violation ([s. 73.15(1) and (3)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.15.html)).
+
+- The Director decides on a balance of probabilities whether you committed the violation, and may impose the proposed penalty, a lesser penalty or none (s. 73.15(2)).
+
+- You can appeal a decision on a compliance order violation to the Federal Court within 30 days after it is served, or a longer period the Court allows ([s. 73.21(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.21.html)). If no decision comes within 90 days after your representations, you can appeal within the following 30 days (s. 73.21(2)). The Court may confirm, set aside or vary the decision (s. 73.21(5)).
+
+Due diligence is a defence in a proceeding about a violation ([s. 73.24(1)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.24.html)), and records of the steps you took to meet the order are the evidence for it. Our [FINTRAC penalties guide](https://amlcanada.ca/fintrac-penalties-amps.html) covers notices of violation and appeals in general.
+
+### How to avoid a compliance order
+
+A compliance order only follows a refused or failed compliance agreement, and an agreement only follows a prescribed violation, so each earlier stage is a chance to stop the escalation.
+
+- Find and fix gaps before FINTRAC does. A regular [effectiveness review](https://amlcanada.ca/effectiveness-reviews.html) and preparation for [FINTRAC examinations](https://amlcanada.ca/fintrac-examination-preparation.html) help you find them first.
+
+- Sign the compliance agreement within six months of FINTRAC's request. If you need more time, ask FINTRAC for a longer period before the six months run out ([s. 73.16(4)](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.16.html)).
+
+- Agree to measures and milestones you can meet. FINTRAC's [compliance agreements page](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng) says it works with you to set the measures, timelines and the evidence needed to show they were implemented.
+
+- Give every measure an owner and a date, and keep the evidence FINTRAC may ask for, such as internal testing, external validation and supporting documents.
+
+- Ask for an extension early if you're making substantial progress but can't meet the deadline. FINTRAC can extend an agreement's deadline by up to one year (s. 73.16(3)).
+
+- Keep day-to-day compliance running during remediation. An [outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html) can cover your ongoing AML obligations and policy maintenance if you lack in-house capacity.
+
+### Questions
+
+**Is a compliance order the same as a compliance agreement?** No. FINTRAC must require a compliance agreement after proceedings on a prescribed violation end, and the agreement sets out the measures and a deadline. A compliance order is made by FINTRAC's Director when you refuse or fail that agreement. The order is published, requires you to publish your measures, and breaching it is a separate violation.
+
+**Can FINTRAC decide not to issue a compliance order?** No. Section 73.17(1) of the PCMLTFA says the Director shall make a compliance order after a refusal, deemed refusal or failure to comply with a compliance agreement. FINTRAC's page states that issuing an order is not discretionary.
+
+**Does FINTRAC approve the measures we publish?** No. FINTRAC says it doesn't review or approve publication content before it is made public. Your statement must be published within the order's deadline. FINTRAC's guidance says it should be consistent with the order and avoid sensitive information.
+
+**What is the maximum penalty for breaching a FINTRAC compliance order?** For an entity, the greater of $30,000,000 and 3% of its gross global revenue in its financial year before the penalty is imposed. For a person, the greater of $5,000,000 and 3% of gross global income in the year before (PCMLTFA s. 73.18(2)).
+
+**Do compliance orders apply to violations before March 26, 2026?** No. The transitional provisions of S.C. 2026, c. 4 keep the former penalty rules for violations committed before March 26, 2026. Compliance agreements and orders under the new rules apply to violations committed on or after that day.
+
+Sources: [FINTRAC, Compliance orders](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng); [FINTRAC, Compliance agreements](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng); [FINTRAC, Modernization and upcoming changes](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border); [FINTRAC, Public notice of administrative monetary penalties](https://fintrac-canafe.canada.ca/pen/4-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act, ss. 73.16 to 73.18](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/section-73.17.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/). Checked 16 December 2026.
+
+---
+
+## Guide: FINTRAC publishes its new AMP policy for violations on or after 26 March 2026
+
+URL: https://amlcanada.ca/fintrac-amp-policy-2026.html
+
+FINTRAC published its new AMP policy on 16 December 2026, with separate pages on compliance agreements and compliance orders, for violations on or after 26 March 2026. The policy sets penalties in four steps under the higher maximums of S.C. 2026, c. 4. Violations that occurred entirely before 26 March 2026 stay under the former policy.
+
+**Key points:**
+- FINTRAC's new AMP policy, compliance agreements page and compliance orders page apply to violations on or after 26 March 2026. The former policy covers violations that occurred entirely before that date.
+- Under S.C. 2026, c. 4, the maximum penalty per violation is $4 million for a person and $20 million for an entity, and a cap now applies to all violations on one notice.
+- A compliance agreement now follows every prescribed violation, and refusing or breaching one leads to a published compliance order.
+- As of 16 December 2026, the harm assessment guides that feed Step 1 of the new method are still in development.
+
+### What did FINTRAC publish on 16 December 2026?
+
+On 16 December 2026 FINTRAC published three pages for violations on or after 26 March 2026 and renamed its former policy to cover violations before that date.
+
+| FINTRAC page | What it covers | Applies to |
+
+| Administrative Monetary Penalties Policy: violations on or after March 26, 2026 | Four-step method, multiple violations, maximums, notice of violation | Violations on or after 26 March 2026 |
+
+| Compliance agreements | When one is required, the six-month deadline, content, extensions, failure to comply | Prescribed violations on or after 26 March 2026 |
+
+| Compliance orders | When one is issued, content, publication duties, penalties for breach | Prescribed violations on or after 26 March 2026 |
+
+| Administrative Monetary Penalties Policy: violations before March 26, 2026 | Former two-step harm done method and amounts | Violations that occurred entirely before 26 March 2026 |
+
+FINTRAC's [transition notice](https://fintrac-canafe.canada.ca/pen/3-eng) keeps the former policy and amounts only for violations that occurred "entirely" before 26 March 2026, and FINTRAC will scope examination review periods so that each falls entirely within one framework. Under sections 122 and 123 of S.C. 2026, c. 4, the former Part 4.1 of the Act continues to apply to violations alleged to have been committed before the commencement day, and the new Part 4.1 applies to violations alleged to have been committed on or after it. The word “entirely” is FINTRAC's policy wording, not the statute's.
+
+### What changed under S.C. 2026, c. 4?
+
+The [Strengthening Canada's Immigration System and Borders Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-12) (Bill C-12) received Royal Assent on 26 March 2026 as S.C. 2026, c. 4. It amended the [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html) and the [AMP Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html). FINTRAC's [changes page](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border) lists five components:
+
+| Component | In force | What changes |
+
+| New administrative monetary penalties framework | 26 March 2026, and in accordance with the transitional provisions | Higher maximum penalties; ability to pay added to the penalty criteria; compliance agreements whenever a penalty is imposed; compliance orders as a new tool; contravening an order becomes a violation; certain compliance program violations move from serious to very serious |
+
+| Compliance program and knowing your client | 26 March 2026 | Programs must be reasonably designed, risk-based and effective; clearer anonymous accounts prohibition; new definition of anonymous client |
+
+| Universal enrolment | With regulations to be published in the Canada Gazette, Part II | Businesses subject to the Act, other than those already required to register, must enrol with FINTRAC |
+
+| Commissioner of Canada Elections | 26 March 2026 | FINTRAC can provide financial intelligence disclosures to the Commissioner |
+
+| Financial Institutions Supervisory Committee | 26 March 2026 | FINTRAC's Director and CEO joins, and FINTRAC can exchange supervisory information on federally regulated financial institutions with other members |
+
+The new requirement that a compliance program be reasonably designed, risk-based and effective is s. 9.6(1.1) of the Act. In the schedule to the AMP Regulations, contraventions of PCMLTFR s. 156(1)(a) to (f), (2), (3) and (4) moved from serious to very serious, and a contravention of s. 9.6(1.1) is classed as very serious.
+
+### Old and new AMP policy at a glance
+
+Our summary of FINTRAC's two policies and the law before and after S.C. 2026, c. 4:
+
+| Item | Violations entirely before 26 March 2026 | Violations on or after 26 March 2026 |
+
+| Maximum, minor violation | $1,000 | $40,000 (AMP Regulations s. 5) |
+
+| Maximum, serious violation | $100,000 | $4 million (AMP Regulations s. 5) |
+
+| Maximum, very serious violation | $100,000 for a person, $500,000 for an entity | $4 million for a person, $20 million for an entity (Act s. 73.1(2)) |
+
+| Cap on all violations in one notice | None; multiple violations could exceed the per-violation limits | The greater of $4 million and 3% of gross global income for a person, or of $20 million and 3% of gross global revenue for an entity (Act s. 73.1(3)) |
+
+| Compliance agreement | Optional; FINTRAC could offer to halve the penalty if the business entered into one (former s. 73.13(2)(b)) | Mandatory once proceedings on a prescribed violation end; six months to enter into it (Act s. 73.16) |
+
+| Compliance order | Did not exist | Mandatory and published if a business refuses or breaches a compliance agreement (Act s. 73.17); breaching an order is a separate violation (Act s. 73.18) |
+
+| Calculation method | Two steps: harm done (a complete failure typically started at the regulatory maximum), then compliance history and a non-punitive adjustment | Four steps: harm and exposure profile, compliance history, encouraging compliance, ability to pay; base capped at 30% of the regulatory maximum |
+
+Our [compliance agreement guide](https://amlcanada.ca/fintrac-compliance-agreement.html) and [compliance order guide](https://amlcanada.ca/fintrac-compliance-order.html) cover deadlines, extensions and publication.
+
+### The four steps in FINTRAC's new policy
+
+In [Step 1](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng#s5), FINTRAC rates the business's exposure profile from micro to very high on locations, geographic exposure, transaction volume and transaction size, which sets the base range. For a moderate profile and a very serious violation, that range is $200,000 to $600,000.
+
+Step 2 can increase the base amount by 0% up to 60% for prior violations and by 0% up to 40% for previously cited deficiencies. Step 3 can increase it by 0% up to 100% for initiative and response and by 0% up to 50% for corrective actions. Step 4 assesses ability to pay on the cumulative amount. In exceptional circumstances FINTRAC may depart from the policy and reduce the penalty within the statutory range.
+
+Our guide to [how FINTRAC calculates penalties](https://amlcanada.ca/fintrac-penalty-calculation.html) sets out FINTRAC's tables with an example.
+
+### Harm assessment guides are still in development
+
+As of 16 December 2026, FINTRAC has not published the harm assessment guides that the new policy relies on. The policy says the degree of non-compliance in Step 1 is "assessed using FINTRAC's harm assessment guides (currently in development)", and the changes page lists "Harm done assessment (currently in development)".
+
+The seven harm done guides on FINTRAC's [enforcement actions page](https://fintrac-canafe.canada.ca/pen/1-eng) belong to the former policy. Until the new guides appear, our view is that you can estimate your base range but cannot yet tell where in it a finding would land.
+
+### What should reporting entities do now?
+
+The policy applies to every reporting entity, including money services businesses. These steps are our suggestions.
+
+- Map which of your past periods fall under each policy.
+
+- Rate your own exposure profile against FINTRAC's Table 1.
+
+- Test your compliance program against s. 9.6(1.1) of the Act. An [effectiveness review](https://amlcanada.ca/effectiveness-reviews.html) gives you dated evidence.
+
+- Record how you find and fix deficiencies. Step 3 counts self-identified issues and root-cause fixes as strong indicators of future compliance.
+
+- Keep financial statements ready. Under s. 73.111 of the Act, if FINTRAC requests information on your ability to pay, your representations can rely only on information given before FINTRAC's deadline, with narrow exceptions.
+
+See our [examination preparation guide](https://amlcanada.ca/fintrac-examination-preparation.html), and our [FINTRAC penalties guide](https://amlcanada.ca/fintrac-penalties-amps.html) for notices of violation, appeals and public naming. This post is general information, not legal advice.
+
+### Questions
+
+**Which FINTRAC AMP policy applies to my violation?** The new policy applies to violations on or after 26 March 2026. The former policy applies to violations that occurred entirely before that date. FINTRAC says it will scope examination review periods so that each falls entirely within one framework.
+
+**Does a compliance agreement still cut a FINTRAC penalty in half?** No. Under the former Act, FINTRAC could offer to reduce a penalty by half if a business entered into a compliance agreement. For prescribed violations on or after 26 March 2026, s. 73.16 of the Act requires a compliance agreement once proceedings end, and the Act no longer provides that offer.
+
+**What happens if a business refuses to sign a compliance agreement?** A business that does not enter into the agreement within six months, or a longer period FINTRAC allows, is deemed to have refused. FINTRAC's Director must then make a compliance order and make it public, and breaching the order is a separate violation.
+
+**Are FINTRAC's new harm assessment guides available?** As of 16 December 2026, no. The new policy and FINTRAC's changes page both describe them as currently in development. The seven harm done guides on FINTRAC's site belong to the former policy.
+
+Sources: [FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng); [FINTRAC, Compliance agreements](https://fintrac-canafe.canada.ca/pen/compliance-conformite/1-eng); [FINTRAC, Compliance orders](https://fintrac-canafe.canada.ca/pen/compliance-conformite/3-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations before March 26, 2026](https://fintrac-canafe.canada.ca/pen/2-eng); [FINTRAC, Administrative monetary penalties: changes following legislative amendments](https://fintrac-canafe.canada.ca/pen/3-eng); [FINTRAC, Modernization and upcoming changes: Strengthening Canada's Immigration System and Borders Act](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng#border); [FINTRAC, Enforcement actions](https://fintrac-canafe.canada.ca/pen/1-eng); [Parliament of Canada, LEGISinfo: Bill C-12 (S.C. 2026, c. 4)](https://www.parl.ca/legisinfo/en/bill/45-1/c-12); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations, SOR/2007-292](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html). Checked 16 December 2026.
+
+---
+
 ## Guide: Consumer-driven banking: draft complaint-handling and data-sharing rules
 
 URL: https://amlcanada.ca/consumer-driven-banking-complaint-handling-data-sharing.html
@@ -9565,7 +10203,7 @@ Bill C-12 moved certain compliance program violations from serious to very serio
 
 Section 73.11 of the Act lists the criteria: the non-punitive purpose, the harm done by the violation, and, new since March 26, 2026, the ability of the person or entity to pay. The regulations add the history of compliance. If FINTRAC asks for information on your ability to pay, your later representations can generally rely only on what you gave before its deadline (section 73.111).
 
-FINTRAC's published policy works in two steps. First, it assesses harm: how far the violation interferes with the Act's objectives or FINTRAC's mandate, including resulting harm such as unreported transactions caused by a gap in procedures. For a complete failure to meet a requirement, the base penalty is typically the maximum for that violation. Second, it adjusts for compliance history and the non-punitive purpose. FINTRAC says it's updating this policy, with an updated approach to calculating penalties under the new framework.
+On 16 December 2026, FINTRAC published a new [Administrative Monetary Penalties Policy](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng) for violations on or after March 26, 2026. It works in four steps: assess harm and set a base amount from the business's exposure profile, then adjust for compliance history, then adjust to encourage future compliance, and finally consider ability to pay. Violations that occurred entirely before March 26, 2026 stay under the former policy. Our guide to [how FINTRAC calculates penalties](https://amlcanada.ca/fintrac-penalty-calculation.html) walks through each step and FINTRAC's tables, and our [update on the new policy](https://amlcanada.ca/fintrac-amp-policy-2026.html) compares the old and new rules.
 
 ### From notice of violation to final decision
 
@@ -9586,6 +10224,8 @@ Decisions on minor violations can't be appealed, unless a series of minor violat
 After proceedings on a prescribed violation end, FINTRAC must require a compliance agreement (section 73.16). It sets out the measures you'll take and a deadline. FINTRAC can extend the deadline by up to one year if you're making substantial progress. If you don't sign within six months, you're deemed to have refused.
 
 If you refuse, or miss the deadline, the Director must make a compliance order and make it public (section 73.17). The order requires you to publish the measures you're taking. Breaching it is a compliance order violation, capped at the greater of $5,000,000 or 3% of gross global income for a person, and the greater of $30,000,000 or 3% of gross global revenue for an entity.
+
+Our guides to the [FINTRAC compliance agreement](https://amlcanada.ca/fintrac-compliance-agreement.html) and the [FINTRAC compliance order](https://amlcanada.ca/fintrac-compliance-order.html) explain each step in detail.
 
 ### Public naming
 
@@ -9609,7 +10249,7 @@ Most violations trace back to gaps an internal check would find. Test your progr
 
 **What is a FINTRAC compliance agreement?** It's an agreement FINTRAC must require after proceedings on a prescribed violation end (PCMLTFA section 73.16). It sets out the measures your business will take and a deadline for taking them. FINTRAC can extend the deadline by up to one year if you're making substantial progress. If you don't sign within six months, or any longer period FINTRAC allows, you're deemed to have refused, and the Director must then make a compliance order and make it public.
 
-Sources: [FINTRAC, Administrative monetary penalties: changes following legislative amendments](https://fintrac-canafe.canada.ca/pen/3-eng); [FINTRAC, Administrative monetary penalties policy](https://fintrac-canafe.canada.ca/pen/2-eng); [FINTRAC, Penalties for non-compliance](https://fintrac-canafe.canada.ca/pen/1-eng); [FINTRAC, Public notice of administrative monetary penalties](https://fintrac-canafe.canada.ca/pen/4-eng); [FINTRAC, Reviews and appeals](https://fintrac-canafe.canada.ca/raa-rea/1-eng); [FINTRAC, Modernization and upcoming changes](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html). Checked 21 October 2026.
+Sources: [FINTRAC, Administrative monetary penalties: changes following legislative amendments](https://fintrac-canafe.canada.ca/pen/3-eng); [FINTRAC, Administrative monetary penalties policy](https://fintrac-canafe.canada.ca/pen/2-eng); [FINTRAC, Penalties for non-compliance](https://fintrac-canafe.canada.ca/pen/1-eng); [FINTRAC, Public notice of administrative monetary penalties](https://fintrac-canafe.canada.ca/pen/4-eng); [FINTRAC, Reviews and appeals](https://fintrac-canafe.canada.ca/raa-rea/1-eng); [FINTRAC, Modernization and upcoming changes](https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng); [Proceeds of Crime (Money Laundering) and Terrorist Financing Act](https://laws-lois.justice.gc.ca/eng/acts/P-24.501/FullText.html); [Proceeds of Crime (Money Laundering) and Terrorist Financing Administrative Monetary Penalties Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-292/FullText.html). Checked 16 December 2026.
 
 ---
 
