@@ -1642,6 +1642,108 @@ Sources: [FINTRAC MSB registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng
 
 ---
 
+## Guide: RPAA assessment fees from 2027: what registered PSPs will pay
+
+URL: https://amlcanada.ca/rpaa-assessment-fees-2027-psp.html
+
+Registered payment service providers (PSPs) will pay an annual Bank of Canada assessment fee from 2027, set mainly by how many electronic funds transfers they handle and what those transfers are worth. The Bank published the fee tables and its billing policy on 16 December 2026, the same day the Bank of Canada Assessment of Fees Regulations appeared in the Canada Gazette, Part II.
+
+**Key points:**
+- The annual fee has a volume-based amount and a value-based amount, each from $2,500 to $175,000, plus a residual share for PSPs whose two amounts add up to $50,000 or more.
+- The Bank uses the payment volume and value metrics from your RPAA annual report. PSPs registered on or before 30 March 2027 get their first interim invoice in spring 2027, based on the 2026 annual report.
+- Invoices are payable within 30 days. From day 31, interest runs at an annual rate of 2% plus the prescribed rate under the Income Tax Act. A Bank request for fee information must be answered within 15 days.
+- The one-time registration application fee rises from $2,500 to $2,600 on 1 January 2027.
+
+### What did the Bank of Canada publish on 16 December 2026?
+
+Four documents came out on 16 December 2026. The [Bank of Canada Assessment of Fees Regulations](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors255-eng.html) (SOR/2026-255) set the formula. A companion set of [amendments to the Retail Payment Activities Regulations](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors254-eng.html) (SOR/2026-254) makes a failure to comply with a Bank request for fee information a violation. The Bank also published its [fee bulletin](https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/) with the amounts in effect from 1 January 2027 and a supervisory policy, [Fees for payment service providers](https://www.bankofcanada.ca/2026/12/fees-for-payment-service-providers/), which explains billing and payment.
+
+[Order in Council P.C. 2026-1166](https://orders-in-council.canada.ca/attachment.php?attach=49377&lang=en&pc-number=2026-1166) brings the related sections of the Spring Economic Update 2026 Implementation Act into force on 1 January 2027, and the Bank's [2 December 2026 announcement](https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/) says the annual assessment fee provisions start that day. Until now the Bank has covered its supervision costs, which the regulatory impact analysis estimates at about $46 million a year, from its own revenue and registration fees. The analysis says registered PSPs will collectively pay that cost from 2027. Our [3 December 2026 update](https://amlcanada.ca/rpaa-digital-wallet-payment-function-in-force.html) reported the orders before the regulations were published.
+
+### How is the base assessment calculated?
+
+Every registered PSP pays two base amounts. One depends on the number of electronic funds transfers (EFTs) for which it performed a retail payment activity during the calendar year. The other depends on the total dollar value of those EFTs. The Bank's fee bulletin lists these amounts for 2027:
+
+| Annual EFT volume | Volume-based amount | Annual EFT value | Value-based amount |
+
+| Less than 500,000 | $2,500 | Less than $50 million | $2,500 |
+
+| 500,000 to less than 10 million | $25,000 | $50 million to less than $500 million | $25,000 |
+
+| 10 million to less than 100 million | $50,000 | $500 million to less than $5 billion | $50,000 |
+
+| 100 million to less than 1 billion | $100,000 | $5 billion to less than $10 billion | $100,000 |
+
+| 1 billion or more | $175,000 | $10 billion or more | $175,000 |
+
+Because both amounts always apply, our reading of the tables is that the smallest PSP pays $5,000 a year ($2,500 plus $2,500). The regulatory impact analysis expects about 92% of PSPs to pay the minimum fee. Amounts and thresholds are adjusted each year for inflation using the September consumer price index (all items, not seasonally adjusted) and rounded to the nearest $100, so the bands can move. The 2027 amounts match the amounts in the regulations.
+
+The volume and value figures come from the monthly metrics in your [RPAA annual report](https://amlcanada.ca/rpaa-annual-report.html). The regulations point to different report lines for PSPs with and without a place of business in Canada. If the figures are wrong or missing, the Bank may use other information, including earlier annual reports. Our guide to [the annual report's section 4 metrics](https://amlcanada.ca/rpaa-annual-report-section-4-metrics.html) explains how those counts are built.
+
+### Who pays the residual assessment?
+
+The base amounts cover part of the Bank's costs. The rest is shared among the larger PSPs according to the sum of their two base amounts:
+
+| Tier | Total base amount | Share of remaining costs |
+
+| Tier 1 | $175,000 or more | 55%, shared equally among tier 1 PSPs |
+
+| Tier 2 | $50,000 to less than $175,000 | 45%, shared equally among tier 2 PSPs |
+
+| Tier 3 | Less than $50,000 | None |
+
+The Bank says a PSP can work out its base amount and whether a residual is likely, but the exact residual depends on overall supervision costs and how many PSPs sit in each tier. The analysis expects about 94% of PSPs to pay no residual, and the largest PSPs to pay about 100 times what the smallest pay. No cap on fees was adopted.
+
+Two examples from our own arithmetic show where the line falls. A PSP with 300,000 EFTs worth $40 million in a year pays $2,500 plus $2,500, a total of $5,000, and sits in tier 3. A PSP with 2 million EFTs worth $80 million pays $25,000 plus $25,000. Its total of $50,000 reaches the tier 2 threshold, so it also pays a residual share that it cannot calculate in advance.
+
+### When will the first invoices arrive?
+
+Under the Bank's [fees policy](https://www.bankofcanada.ca/2026/12/fees-for-payment-service-providers/), a PSP may receive an interim and a final assessment each year, or only a final one, depending on when it registered. An interim assessment is part of the final fee, invoiced early, so it does not add to the total you pay.
+
+| Registered | Interim assessment | Final assessment for 2027 |
+
+| On or before 30 March 2027 | Spring 2027, using the 2026 annual report | Spring 2028, using the 2027 annual report |
+
+| 31 March to 30 September 2027 | Autumn 2027, using registration information | Spring 2028, using the 2027 annual report |
+
+| 1 October to 31 December 2027 | None | Spring 2028 only |
+
+Invoices appear in PSP Connect, and our [PSP Connect guide](https://amlcanada.ca/psp-connect-guide.html) covers the portal. Payment is due within 30 days of the invoice date. The Bank accepts credit card payments of up to $5,000, as well as EFT and wire transfer. For EFT and wire payments, send the PSP name and invoice number to the Bank's accounts receivable address. From the 31st day, interest is calculated daily at an annual rate of 2% plus the prescribed rate under the Income Tax Act.
+
+### What happens if a PSP does not pay or does not respond?
+
+The fees policy says an invoiced amount is final and binding, is a debt to the Bank and may be recovered in court. The regulatory impact analysis adds that the Retail Payment Activities Regulations list non-payment of assessment fees as grounds for a notice of intent to revoke registration under section 52 of the Act.
+
+The Bank can also ask in writing for information it needs to set your fee. Subsection 30.5(2) of the Bank of Canada Act, added by [Bill C-30](https://www.parl.ca/documentviewer/en/45-1/bill/C-30/royal-assent), says the PSP must comply, and the new regulations set the deadline at 15 days. [SOR/2026-254](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors254-eng.html) makes a contravention of subsection 30.5(2) a violation and classifies it as serious. The regulatory impact analysis says the Bank may use its enforcement tools under the RPAA where a PSP does not comply. Two or more serious violations of the same provision in one notice of violation count as a single very serious violation. If you think the data behind your assessment is wrong, the Bank asks you to tell it with supporting information, and the invoice stays payable by its due date during the review.
+
+### What should registered PSPs do now?
+
+- Pull your 2026 EFT volume and value from the data you are preparing for the annual report due by 31 March 2027, and place yourself in each base table.
+
+- Budget for at least the base amounts for 2027. If your total base amount is $50,000 or more, add a margin for the residual share. The spring 2027 interim invoice is a portion of the 2027 fee, and the balance is invoiced in spring 2028.
+
+- Check the volume and value figures before you file, because they now set your fee. Our [RPAA compliance program](https://amlcanada.ca/rpaa-compliance-program.html) service includes the annual report.
+
+- Make sure the people who watch PSP Connect can approve and pay an invoice within 30 days, and can answer a Bank information request within 15 days.
+
+- If you plan to apply for registration, the application fee is $2,600 from 1 January 2027. Our [RPAA registration guide](https://amlcanada.ca/rpaa-registration-guide.html) covers the steps.
+
+### Questions
+
+**How much is the minimum RPAA annual assessment fee?** The lowest volume-based amount and the lowest value-based amount are each $2,500 in 2027, so by our reading the smallest registered PSP pays $5,000 a year. The regulatory impact analysis expects about 92% of PSPs to pay the minimum fee.
+
+**When do PSPs start paying RPAA assessment fees?** The fee regulations take effect on 1 January 2027. PSPs registered on or before 30 March 2027 get an interim assessment in spring 2027 based on their 2026 annual report, and a final assessment in spring 2028 based on their 2027 annual report.
+
+**Can I calculate my exact fee in advance?** You can work out your volume-based and value-based amounts from your own figures. If those add up to less than $50,000, that is your whole fee. If they reach $50,000 or more, you also pay a residual share that depends on the Bank's costs and the number of PSPs in your tier.
+
+**Did the RPAA registration application fee change?** Yes. The Bank's fee bulletin shows the one-time, non-refundable application fee rising from $2,500 to $2,600 on 1 January 2027. It is exempt from GST/HST and is paid by credit card in PSP Connect.
+
+**What if the Bank asks for information about my fee?** You must provide it within 15 days. The Bank of Canada Act requires you to comply, and the amended Retail Payment Activities Regulations classify a failure to comply as a serious violation.
+
+Sources: [Bank of Canada, Fee bulletin: Regulatory oversight (16 December 2026)](https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/); [Bank of Canada, Fees for payment service providers (supervisory policy, 16 December 2026)](https://www.bankofcanada.ca/2026/12/fees-for-payment-service-providers/); [Canada Gazette, Part II, Bank of Canada Assessment of Fees Regulations, SOR/2026-255, with regulatory impact analysis statement](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors255-eng.html); [Canada Gazette, Part II, Regulations Amending the Retail Payment Activities Regulations, SOR/2026-254](https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors254-eng.html); [Order in Council P.C. 2026-1166 (fixes 1 January 2027)](https://orders-in-council.canada.ca/attachment.php?attach=49377&lang=en&pc-number=2026-1166); [Bank of Canada, Orders in Council bringing into force amendments related to the RPAA (2 December 2026)](https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/); [Parliament of Canada, Bill C-30 (Spring Economic Update 2026 Implementation Act), royal assent text, Bank of Canada Act s. 30.5](https://www.parl.ca/documentviewer/en/45-1/bill/C-30/royal-assent); [Bank of Canada, Retail payments supervision](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/); [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/r-7.36/FullText.html). Checked 17 December 2026.
+
+---
+
 ## Guide: How FINTRAC calculates penalties: the 4-step AMP policy explained
 
 URL: https://amlcanada.ca/fintrac-penalty-calculation.html
