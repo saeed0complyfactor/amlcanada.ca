@@ -39,6 +39,85 @@ FEE_HUB = "https://www.bankofcanada.ca/regulatory-oversight/retail-payments/"
 FEE_C30 = "https://www.parl.ca/documentviewer/en/45-1/bill/C-30/royal-assent"
 FEE_NEWS = "https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/"
 
+# ------------------------------------------------------------------ 2026-12-18 Bank of Canada letter on post-quantum cryptography
+# Update post. Facts checked 18 December 2026 against the Bank's letter to PSPs of 17 December 2026 and the operational risk
+# and incident response guideline (October 2024 PDF), both read in the browser pane (bankofcanada.ca returns 403 to scripts),
+# the Cyber Centre guidance of 5 December 2026 (dcterms.issued 2026-12-05), the Cyber Centre roadmap ITSM.40.001 (June 2025)
+# and OSFI's letter dated 11 December 2026. "First step" suggestions are ours and are labelled as such in the text.
+PQ_LETTER = "https://www.bankofcanada.ca/2026/12/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods/"
+PQ_CYBER = "https://cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats"
+PQ_ROADMAP = "https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001"
+PQ_ORIR = "https://www.bankofcanada.ca/wp-content/uploads/2024/02/operational-risk-and-incident-response.pdf"
+PQ_OSFI = "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+PQ_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
+PQ_RPAR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
+
+POSTS["bank-of-canada-post-quantum-cryptography-psp.html"] = dict(
+    checked="18 December 2026",
+    title="Bank of Canada Post-Quantum Cryptography Letter | AML Canada",
+    desc="The Bank of Canada asked PSPs on 17 December 2026 to prepare for post-quantum cryptography. The five points it listed and how they fit the RPAA.",
+    crumb="BoC post-quantum letter",
+    h1="Bank of Canada post-quantum cryptography letter: what PSPs should do",
+    lede="The Bank of Canada's post-quantum cryptography letter of 17 December 2026 asks payment service providers (PSPs) to prepare for threats to the encryption that protects payment systems, data and communications. The letter ties that work to the operational risk duties PSPs already have under the Retail Payment Activities Act (RPAA) and lists five points they should consider.",
+    label="Update · Bank of Canada",
+    service="rpaa-compliance-program.html",
+    kind="update",
+    date="2026-12-18",
+    takeaways=["The Bank expects PSPs to know where encryption is used, identify dependencies, prioritize migrations, engage third parties and build cryptographic agility.",
+               "The Bank and the Cyber Centre both say current encryption has not been shown to be broken in practice. The concern is the time migration takes and data harvested now for decryption later.",
+               "2031 for high-priority systems and 2035 for the rest are Cyber Centre targets. The letter cites them and sets no RPAA deadline of its own.",
+               "The work fits requirements PSPs already have: asset identification and classification, protective controls, resources and third-party risk under section 5 of the Retail Payment Activities Regulations."],
+    sections=[
+        ("letter", "What did the Bank of Canada's post-quantum cryptography letter say?", f"""          <p>The Bank of Canada's <a href="{PQ_LETTER}" rel="noopener">letter to industry of 17 December 2026</a> is addressed to PSPs and concerns their preparedness for emerging threats to the cryptographic methods that protect payment systems, data and communications. It says the Bank expects PSPs to understand where encryption is used across their systems, identify dependencies, prioritize migrations, engage third parties and build cryptographic agility.</p>
+          <p>The Bank defines cryptographic agility as the ability to change "algorithms, keys and protocols" as standards evolve. The letter gives no deadline of its own. It links the work to the duty to manage operational risk under the RPAA, then lists five points PSPs should consider, which we go through below.</p>"""),
+        ("why-now", "Why is the Bank raising post-quantum cryptography now?", f"""          <p>The Bank points to <a href="{PQ_CYBER}" rel="noopener">guidance the Canadian Centre for Cyber Security (Cyber Centre) published on 5 December 2026</a>. It says advances in frontier artificial intelligence have accelerated research into complex mathematical and cryptographic problems, and that this research could affect the security of some types of cryptography.</p>
+          <p>The Cyber Centre also says there is currently no evidence that these advances have broadly compromised modern encryption. The Bank's letter repeats the caveat: the developments do not establish that current encryption has been broken in practice or that there is an immediate, widespread threat. Post-quantum cryptography is designed to withstand a future quantum computer powerful enough to break today's public-key cryptography.</p>
+          <p>The Bank gives two reasons to start early. Migration is "a complex architectural effort" that requires significant time and resources, because cryptography runs through hardware, networks and applications. And encrypted data collected today could be decrypted later if technology allows, a practice known as "harvest now, decrypt later".</p>"""),
+        ("deadlines", "Are 2031 and 2035 RPAA deadlines for PSPs?", f"""          <p>No. As of 18 December 2026, 2031 and 2035 are Cyber Centre targets, and the Bank's letter presents them that way. The Cyber Centre calls for the Government of Canada and organizations to migrate high-priority systems by 2031 and remaining systems by 2035, accelerating where risks warrant it.</p>
+          <p>The Bank asks PSPs to keep monitoring Cyber Centre guidance, including any changes to migration timelines, and adjust their plans. The dates come from the Cyber Centre's <a href="{PQ_ROADMAP}" rel="noopener">roadmap for the Government of Canada (ITSM.40.001)</a> of June 2025, written for federal departments. Its three phases (preparation, identification and transition) still work as a template for a PSP's own plan.</p>"""),
+        ("rpaa", "How does post-quantum cryptography fit a PSP's RPAA obligations?", f"""          <p>The letter says that under the RPAA, PSPs must manage operational risks, including risks to the confidentiality and integrity of their systems and information, as set out in the Bank's supervisory guideline <a href="{PQ_ORIR}" rel="noopener">Operational risk and incident response</a>. Section 17(1) of the <a href="{PQ_ACT}" rel="noopener">RPAA</a> requires the framework, and section 5 of the <a href="{PQ_RPAR}" rel="noopener">Retail Payment Activities Regulations</a> (RPAR) sets what it contains.</p>
+          <p>The guideline mentions encryption only as a protective control: Appendix C lists encryption in transit and at rest, and full-disk encryption for portable media. It says nothing about post-quantum migration, so the letter is what connects the two. The table maps each of the Bank's five points to the requirement it sits under. The first steps in the last column are our suggestions, not Bank requirements.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Bank's point</th><th scope="col">Related requirement</th><th scope="col">First step (our suggestion)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Inventory of cryptographic assets and dependencies</th><td>RPAR 5(1)(e): identify assets, including systems, data and information, and classify them by sensitivity and criticality</td><td>Add cryptography fields to the asset register you already keep</td></tr>
+              <tr><th scope="row">Critical functions and long-lived confidential data</th><td>RPAR 5(1)(e) classification and 5(1)(f) operational risks</td><td>Rank systems by sensitivity and by how long their data must stay confidential</td></tr>
+              <tr><th scope="row">Vendor and counterparty readiness</th><td>RPAR 5(3); guideline section 12 on third-party service providers</td><td>Ask each in-scope provider for its post-quantum roadmap</td></tr>
+              <tr><th scope="row">Governance proportionate to size and risk</th><td>RPAR 5(1)(c) and (d): resources, roles and responsibilities</td><td>Name an executive owner and set a budget and timeline</td></tr>
+              <tr><th scope="row">Migration priorities and interim measures</th><td>RPAR 5(1)(g): protective elements; guideline 5.9 on material changes</td><td>Retire weak algorithms and plan each change before it is made</td></tr>
+            </tbody>
+          </table></div>
+          <p>Our guide to <a href="rpaa-compliance-frameworks.html">RPAA compliance frameworks</a> covers each of these requirements in full.</p>"""),
+        ("five-points", "What are the five points the Bank says PSPs should consider?", f"""          <h3>1. A complete inventory of cryptographic assets and dependencies</h3>
+          <p>The Bank asks PSPs to consider how complete their inventory is, "including connections with participants, financial institutions, other partners and third-party services". The guideline already treats data in transit and at rest as assets (paragraph 5.12). We suggest listing every place cryptography protects payment data or a connection, such as APIs, certificates, VPNs, key stores, databases and mobile apps. The Cyber Centre roadmap lists fields worth recording for each system, from product version to contract expiry and refresh year.</p>
+          <h3>2. Priority for critical functions and long-lived data</h3>
+          <p>The Bank names critical functions and information that must stay confidential over extended periods, "including data collected now for decryption later". The roadmap recommends treating systems exposed to harvest now, decrypt later as high priority, especially those protecting information in transit over public networks. A PSP can reuse its sensitivity ratings and add one question: how many years must this data stay secret?</p>
+          <h3>3. Readiness of vendors and counterparties</h3>
+          <p>The Bank lists the standards vendors' products will support, the timing of updates, and chances to advance testing, interoperability and cryptographic agility. Paragraph 5(3)(a) of the RPAR requires the framework to provide for assessing each third-party service provider at least once a year and before entering into, renewing, extending or substantially amending a contract (guideline paragraph 12.18), and section 87 of the RPAA makes a PSP liable for violations its providers commit in the course of their contract. Engaging or changing a provider may also be a significant change to report to the Bank (guideline paragraph 12.9). These questions fit the <a href="rpaa-outsourcing-risk-management-psp.html">third-party assessment cycle</a> you already run.</p>
+          <h3>4. Governance proportionate to the PSP</h3>
+          <p>The Bank asks whether governance arrangements, "including executive accountability, resourcing, budgets and implementation timelines", are proportionate to the PSP's size, complexity and risk profile. Guideline paragraph 4.1.2 already counts investment in systems and technology as part of the framework's financial resources. For many PSPs the natural owner is the <a href="rpaa-senior-officer.html">senior officer</a> responsible for the framework, with post-quantum migration added to the risk register.</p>
+          <h3>5. Migration priorities and interim measures</h3>
+          <p>The last point covers prioritizing migration toward post-quantum algorithms, addressing weaker algorithms where applicable, putting interim risk mitigation in place, and making sure legacy cryptography can be replaced promptly. Where post-quantum options are not yet available, the Cyber Centre says to use the algorithms it recommends at high security levels. Each migration is a change to systems, and guideline paragraph 5.9 expects PSPs to identify the risks of a material change and put mitigations in place before the change is made. Changes also belong in your <a href="rpaa-business-continuity-testing.html">testing program</a>, and a failed change that materially affects end users falls under the <a href="rpaa-incident-reporting.html">incident notification rules</a>.</p>"""),
+        ("osfi", "How does this compare with OSFI's letter to banks?", f"""          <p>OSFI's <a href="{PQ_OSFI}" rel="noopener">letter of 11 December 2026</a> tells federally regulated financial institutions to immediately accelerate their transition to post-quantum cryptography, align their roadmaps with Cyber Centre milestones and show accelerated progress, which OSFI will assess through its ongoing supervision. It does not apply to PSPs. In our view, a PSP that relies on a federally regulated bank should expect its bank to ask about post-quantum readiness as part of the bank's own third-party work.</p>"""),
+        ("next", "What will the Bank of Canada do next?", f"""          <p>The Bank says it will continue to monitor developments and may provide further information as appropriate. At its <a href="bank-of-canada-psp-supervision-update-november-2026.html">2 November 2026 supervision update</a>, Bank staff said an assessment starts with a request for information asking for evidence of practice, so a dated inventory and an approved plan are worth having on file.</p>
+          <p>Our <a href="rpaa-compliance-program.html">RPAA compliance program</a> includes the cyber, IT and continuity framework and the third-party documents where that inventory and plan can sit. The cryptographic engineering itself stays with your technology team and vendors.</p>"""),
+    ],
+    faqs=[("Does the Bank of Canada require PSPs to use post-quantum cryptography?", "The 17 December 2026 letter names no algorithm and sets no deadline. It says the Bank expects PSPs to understand where encryption is used, identify dependencies, prioritize migrations, engage third parties and build cryptographic agility, as part of managing operational risk under the RPAA."),
+          ("Has current encryption been broken?", "No. The Cyber Centre says there is currently no evidence that AI advances have broadly compromised modern encryption, and the Bank says the developments do not establish that current encryption has been broken in practice or that there is an immediate, widespread threat."),
+          ("What does harvest now, decrypt later mean?", "An attacker collects encrypted data today and stores it until technology exists to decrypt it. Data that must stay confidential for years is exposed even if no one can read it yet, which is why the Bank asks PSPs to prioritize it."),
+          ("What is a cryptographic inventory?", "A list of where cryptography is used across your systems, connections and third-party services. The Cyber Centre roadmap suggests recording the vendor and product version, current configuration, dependencies, contract dates, refresh year and a responsible contact for each system."),
+          ("What is cryptographic agility?", "The ability to change algorithms, keys and protocols as standards evolve. The Bank lists it among its expectations, and the Cyber Centre asks equipment makers to build products whose algorithms can be swapped through updates.")],
+    sources=[("Bank of Canada, Letter to industry: Preparing for threats to widely used cryptographic methods (17 December 2026)", PQ_LETTER),
+             ("Canadian Centre for Cyber Security, Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats (5 December 2026)", PQ_CYBER),
+             ("Canadian Centre for Cyber Security, Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001, June 2025)", PQ_ROADMAP),
+             ("Bank of Canada, Operational risk and incident response (supervisory guideline, October 2024)", PQ_ORIR),
+             ("OSFI, OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration (11 December 2026)", PQ_OSFI),
+             ("Retail Payment Activities Act", PQ_ACT),
+             ("Retail Payment Activities Regulations", PQ_RPAR)],
+    related=["rpaa-compliance-frameworks.html", "rpaa-outsourcing-risk-management-psp.html", "rpaa-senior-officer.html"],
+)
+
+
 POSTS["rpaa-assessment-fees-2027-psp.html"] = dict(
     checked="17 December 2026",
     title="RPAA Assessment Fees 2027: What PSPs Will Pay | AML Canada",
