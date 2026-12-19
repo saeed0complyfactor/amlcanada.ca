@@ -1642,6 +1642,689 @@ Sources: [FINTRAC MSB registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng
 
 ---
 
+## Guide: CARF vs FINTRAC: how crypto reporting duties compare
+
+URL: https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html
+
+CARF and FINTRAC rules can both apply to the same Canadian crypto exchange or dealer, and they ask for different things. CARF, in Part XXI of the Income Tax Act, requires a yearly return to the Canada Revenue Agency (CRA) with each reportable user's tax residence, TIN and totals per crypto-asset from 2027. FINTRAC's rules require MSB registration, client identification, records, and reports such as the LVCTR and STR as transactions happen.
+
+**Key points:**
+- CARF sends yearly totals per user to the CRA. FINTRAC reports go out transaction by transaction: an LVCTR within 5 working days, an STR as soon as practicable.
+- A crypto exchange or dealer can be both an RCASP and an MSB, with separate duties under each.
+- The CRA says self-certifications must be checked for reasonableness against information you hold, including AML/KYC documentation.
+- CARF records are kept for at least 6 years after the last calendar year they relate to. FINTRAC records are kept for at least 5 years.
+
+### What is the difference between CARF and FINTRAC reporting?
+
+CARF is a tax transparency regime and FINTRAC reporting is an anti-money laundering regime, so the same crypto platform reports different information to two agencies for different reasons. CARF returns go to the CRA once a year and hold totals per user. FINTRAC reports go to Canada's financial intelligence unit when a transaction meets a threshold or raises a suspicion.
+
+The CARF rules are in Part XXI of the Income Tax Act. The bill containing them, Bill C-31, received Royal Assent on 16 December 2026, and the rules apply to the 2027 and later calendar years ([CRA, What is the CARF](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html)). FINTRAC's duties come from the Proceeds of Crime (Money Laundering) and Terrorist Financing Act and its regulations. Our [CARF Canada guide](https://amlcanada.ca/carf-canada-crypto-asset-reporting-framework.html) covers the framework as a whole, and our [update on Bill C-31](https://amlcanada.ca/carf-law-bill-c-31-crypto-platforms.html) covers the new law.
+
+### Who has to comply with CARF and with FINTRAC?
+
+CARF applies to reporting crypto-asset service providers (RCASPs) with a connection to Canada, and FINTRAC's rules apply to money services businesses (MSBs) that deal in virtual currency. A crypto business can meet both tests, but they are written differently, so check each one on its own terms.
+
+Under CARF, an RCASP is any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers. That includes acting as a counterparty or intermediary, or providing a trading platform. The CRA names crypto-asset exchanges, brokers and dealers, and operators of crypto-asset ATMs. An RCASP reports to the CRA if it is resident in Canada, is organized in Canada and has to file tax or information returns here, is a partnership managed from Canada, or carries on business in Canada ([CRA, Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html)).
+
+Under FINTRAC's rules, dealing in virtual currency is a money service. It covers exchanging funds for virtual currency, virtual currency for funds, or one virtual currency for another, and transferring virtual currency for clients ([FINTRAC, MSB requirements](https://fintrac-canafe.canada.ca/msb-esm/msb-eng)). A business with a place of business in Canada registers as an MSB, and a business abroad that serves people in Canada registers as a foreign MSB. See our guide to [crypto registration with FINTRAC](https://amlcanada.ca/crypto-registration-canada.html).
+
+FINTRAC registration must come before you operate. As of 19 December 2026, FINTRAC's MSB page says it has temporarily ceased adding new MSBs to its registry, on the direction of the Minister of Finance and National Revenue. See our [update on the pause](https://amlcanada.ca/fintrac-not-accepting-new-msb-applications.html).
+
+### How do CARF and FINTRAC duties compare side by side?
+
+Most duties in one regime have a counterpart in the other, but the thresholds, deadlines and recipients differ. For a crypto exchange or dealer that is both an RCASP and a registered MSB, they line up like this.
+
+| Duty | CARF (CRA) | FINTRAC |
+
+| Law | Part XXI of the Income Tax Act | PCMLTFA and its regulations |
+
+| Purpose | Tax reporting, shared with partner jurisdictions where the user is resident there | Combating money laundering and terrorist financing |
+
+| Who it covers | RCASPs with a connection to Canada | MSBs and foreign MSBs dealing in virtual currency |
+
+| Sign-up | A business number and an RZ information returns account of type CARF before the first return | MSB registration before you operate |
+
+| Customer checks | A valid self-certification of tax residence, checked for reasonableness against AML/KYC records | Identity verification for virtual currency exchanges and transfers of $1,000 or more and receipts of $10,000 or more, and reasonable measures for suspicious transactions |
+
+| What is reported | Identity data for each reportable user, including Canadian residents, plus yearly totals per type of crypto-asset | Individual transactions, such as LVCTRs and STRs |
+
+| Amount thresholds | None named for exchanges; retail payment transactions over USD 50,000 count as transfers | $10,000 for an LVCTR, $1,000 for virtual currency transfer records, none for an STR |
+
+| Deadline | Before 2 May each year; the first return is due 1 May 2028 for 2027 (CRA) | 5 working days for an LVCTR; as soon as practicable for an STR |
+
+| Format | XML through Internet file transfer, up to 150 MB a file | FINTRAC Web Reporting System or API report submission |
+
+| Record retention | At least 6 years after the end of the last calendar year the records relate to | At least 5 years. For most transaction records that runs from the date the record was created; for beneficial ownership records, from the day of the last business transaction |
+
+| Penalties | Late filing from $100 to $7,500, with interest on amounts not paid by the due date; separately, the CRA may charge a user $500 for each failure to give their TIN to the RCASP | Administrative monetary penalties; see our guide to FINTRAC penalties |
+
+### Can you reuse FINTRAC KYC records for CARF self-certification checks?
+
+Yes. The CRA says an RCASP must confirm that each self-certification is reasonable based on the information it has obtained, including any documentation collected under its AML/KYC procedures ([CRA, What information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html)). Your FINTRAC records are the evidence you test a self-certification against. They don't replace it, because they don't record tax residence or a TIN.
+
+For an individual, the self-certification must let you determine their residence for tax purposes. For an entity, it covers tax residence and whether the entity is an active entity, and for some entities the tax residence of their controlling persons. Users with whom you had a relationship as of 31 December 2026 must be done before 2028, and new users at onboarding. Our guide to [CARF self-certification](https://amlcanada.ca/carf-self-certification.html) covers each step.
+
+| CARF item | FINTRAC record to compare it with | What the FINTRAC record lacks |
+
+| Name, address and date of birth | Virtual currency transfer records hold the client's name, address, date of birth and occupation | Usually nothing, for clients you have verified |
+
+| Jurisdiction of residence | The address on file, and the jurisdiction and country of issue of a photo ID document | Residence for tax purposes, which only the self-certification gives |
+
+| TIN | No matching record | The TIN itself |
+
+| Controlling persons | Beneficial ownership records: directors' names, and the names and addresses of everyone who owns or controls 25% or more | Their tax residence, TIN, date of birth and role |
+
+| Active entity status | The nature of the entity's principal business | The CARF status itself |
+
+The FINTRAC fields are listed in its guidance on [MSB record keeping](https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/msb-eng), [methods to verify identity](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/Guide11/11-eng) and [beneficial ownership](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng). In our view, the test is consistency. A user who self-certifies Canadian tax residence while your KYC file shows only a foreign address needs follow-up before you rely on the form. Until CRA guidance arrives in early 2027, record what you compared and what you did about each mismatch.
+
+The CARF rules point to the PCMLTFA in one more place. For a reportable retail payment transaction, the merchant's customer is a crypto-asset user only if the RCASP has to verify that customer's identity under the PCMLTFA ([CRA, Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html)).
+
+### Does the travel rule help with CARF reporting?
+
+Partly. The wallet information you keep for the travel rule can feed one CARF total: transfers to wallet addresses not known to be associated with a virtual asset service provider or a financial institution.
+
+Under the travel rule, MSBs must include the name, address and account or other reference number of the requester and of the beneficiary when they send virtual currency transfers. When they receive transfers that need a record, they must take reasonable measures to make sure that information is included ([FINTRAC, Travel rule](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/travel-acheminement/1-eng)). Records of virtual currency transfers of $1,000 or more also hold transaction hashes or similar identifiers and every sending and receiving address.
+
+The CRA's list of reportable elements includes the aggregate fair market value and number of units of transfers the RCASP makes for a user to wallet addresses it doesn't know to be associated with a virtual asset service provider or financial institution. In our view, the steps you already take to identify the receiving party for the travel rule are a sensible starting point for that split. Our guide to [the travel rule and ministerial directives](https://amlcanada.ca/fintrac-travel-rule-ministerial-directives.html) covers the FINTRAC side.
+
+### How do the LVCTR and STR differ from a CARF return?
+
+An LVCTR and an STR report specific transactions (an LVCTR within 5 working days, an STR as soon as practicable), while a CARF return reports yearly totals per user. One transaction can be in an LVCTR and also count in the user's CARF totals, because the two are separate obligations under separate laws.
+
+You file an LVCTR when you receive virtual currency worth $10,000 or more, in one transaction or in receipts the 24-hour rule links, within 5 working days after the day of receipt ([FINTRAC, LVCTR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng)). See our [LVCTR guide](https://amlcanada.ca/large-virtual-currency-transaction-report.html). You file an STR as soon as practicable once your measures show reasonable grounds to suspect a transaction or attempted transaction is related to money laundering or terrorist financing ([FINTRAC, STR guidance](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng)). See [how to file an STR](https://amlcanada.ca/how-to-file-str-fintrac.html).
+
+The CRA's pages describe no per-transaction trigger and no suspicion test for CARF. The CRA's list of reportable elements works in yearly totals per type of crypto-asset, split into trades against fiat currency, trades against other crypto-assets, reportable retail payment transactions, other transfers by type, and transfers to unknown wallets. Valuation differs too. An LVCTR uses the exchange rate set in your policies, while CARF uses the gross amount paid or received for fiat trades and fair market value for the other categories.
+
+### How long do you keep records under CARF and FINTRAC?
+
+Keep CARF records for at least six years after the end of the last calendar year they relate to, and FINTRAC records for at least five years. For most FINTRAC transaction records, the five years run from the date the record was created; for beneficial ownership records, from the day of the last business transaction. The CRA's rule covers records you obtain or create to meet your Part XXI obligations, including self-certifications and records of documentary evidence ([CRA](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html)). FINTRAC's record keeping guidance sets five years for virtual currency transfer, receipt and exchange records ([FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/msb-eng)).
+
+In our view, a KYC record you relied on to check a self-certification should be kept for the longer CARF period, and your records retention policy should say so.
+
+### What should a crypto platform change before 2027?
+
+Start with onboarding and your existing users, because new users need a self-certification at onboarding, and users with a relationship as of 31 December 2026 must be done before 2028. These steps join the two regimes:
+
+- Add a tax residence and TIN self-certification to onboarding, next to your FINTRAC identity verification.
+
+- Decide which KYC fields you compare each self-certification with, and how staff handle a mismatch.
+
+- Extend your records retention policy to self-certifications and the six-year CARF period.
+
+- Get a business number and an RZ program account of type CARF before your first return. Form RC1 can't be used. Our guide on [filing a CARF Part XXI return](https://amlcanada.ca/carf-part-xxi-information-return.html) covers the rest.
+
+- Keep your FINTRAC reporting running. The CRA's CARF pages describe new tax duties and no change to LVCTRs, STRs, the travel rule or FINTRAC records.
+
+We don't file CARF returns or give tax advice. Our [14-document compliance program](https://amlcanada.ca/compliance-programs.html) includes the KYC and CDD Procedure, Records Retention Policy and Travel Rule Policy and Procedure that CARF due diligence draws on, and an [outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html) can run the FINTRAC side while your tax advisers handle the CARF return.
+
+This page is general information about a new law. Check the CRA's guidance, due in early 2027, and get tax advice for your business.
+
+### Questions
+
+**Does CARF replace FINTRAC reporting for crypto businesses?** No. CARF is a separate tax reporting duty under Part XXI of the Income Tax Act. LVCTRs, STRs, the travel rule and FINTRAC record keeping still apply to MSBs that deal in virtual currency.
+
+**Is FINTRAC KYC enough for CARF?** No. CARF needs a valid self-certification of tax residence, and the reportable elements include a TIN. Your AML/KYC records are what you check the self-certification against for reasonableness.
+
+**Are Canadian customers reported under CARF?** Yes, if they are reportable persons. The CRA says a reportable jurisdiction is any jurisdiction, including Canada.
+
+**Can one crypto transaction need an LVCTR and count in a CARF return?** Yes. A receipt of virtual currency worth $10,000 or more can need an LVCTR within 5 working days and also count in that user's yearly CARF totals.
+
+**When is the first CARF return due?** On 1 May 2028, for the 2027 calendar year. After that, returns are due before 2 May each year. See our guide to <a href="carf-part-xxi-information-return.html">filing a CARF Part XXI return</a>.
+
+Sources: [CRA, Crypto-Asset Reporting Framework (updated 17 December 2026)](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html); [CRA, What is the Crypto-Asset Reporting Framework](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html); [CRA, CARF: Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html); [CRA, CARF: What information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html); [CRA, CARF: Filing information returns](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html); [FINTRAC, Money services businesses: FINTRAC's requirements](https://fintrac-canafe.canada.ca/msb-esm/msb-eng); [FINTRAC, When to verify the identity of persons and entities: MSBs](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/client/msb-eng); [FINTRAC, Methods to verify the identity of persons and entities](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/Guide11/11-eng); [FINTRAC, Beneficial ownership requirements](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng); [FINTRAC, Record keeping requirements for MSBs](https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/msb-eng); [FINTRAC, Travel rule for electronic funds and virtual currency transfers](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/travel-acheminement/1-eng); [FINTRAC, Reporting large virtual currency transactions](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng); [FINTRAC, Reporting suspicious transactions](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng). Checked 19 December 2026.
+
+---
+
+## Guide: How to file a CARF Part XXI crypto-asset information return with the CRA
+
+URL: https://amlcanada.ca/carf-part-xxi-information-return.html
+
+A CARF Part XXI information return is the annual crypto-asset report that a reporting crypto-asset service provider (RCASP) files with the CRA before 2 May for the previous calendar year. The first return covers 2027 and is due 1 May 2028. To file it, you need a business number and an RZ program account of the Crypto-Asset Reporting Framework type, and you send the return as an XML file through Internet file transfer.
+
+**Key points:**
+- The CARF reporting deadline is before 2 May each year, and the first Part XXI return, for 2027, is due 1 May 2028.
+- You need a business number and an RZ program account of the Crypto-Asset Reporting Framework type, and form RC1 can't be used to open it.
+- The return is an XML file sent through Internet file transfer, with a 150 MB limit per file.
+- After filing, check the notifications of errors in your CRA account, including after the exchange with other jurisdictions by the end of September.
+
+### When is the CARF reporting deadline?
+
+The CARF reporting deadline is before 2 May of each year, for the previous calendar year, so the first Part XXI return, covering 2027, is due 1 May 2028. Section 300(1) of the Income Tax Act, added by [Bill C-31 as passed](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent), sets the "before May 2" rule, and section 300(2) requires electronic filing.
+
+The CRA's [filing information returns page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html) adds a weekend rule. When the due date falls on a Saturday, a Sunday or a public holiday the CRA recognizes, your return is on time if the CRA receives it on or before the next business day.
+
+1 May 2028 is a Monday, so the weekend rule doesn't move the first deadline. Part XXI applies to 2027 and later calendar years, which is why there is no return for 2026. For what the new law changed and when, see [CARF is now law: what Bill C-31 means for crypto platforms](https://amlcanada.ca/carf-law-bill-c-31-crypto-platforms.html).
+
+### Who has to file a Part XXI information return?
+
+A Part XXI information return is filed by an RCASP that has a connection to Canada. Section 297(1) of the Income Tax Act lists that connection: residence in Canada, being an entity organized in Canada with a duty to file tax or information returns here, a partnership managed from Canada, or carrying on business in Canada.
+
+The CRA's [who is affected page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html) describes an RCASP as an individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers. The same page says an RCASP that already reports in a partner jurisdiction because of a substantially similar connection is exempt in Canada only if it notifies the CRA by filing a Part XXI information return. So some platforms with nothing to report in Canada still file one.
+
+Our [CARF Canada guide](https://amlcanada.ca/carf-canada-crypto-asset-reporting-framework.html) covers the full framework, including which crypto-assets and users are in scope.
+
+### What CRA accounts do you need before filing?
+
+Before your first Part XXI return you need a business number (BN) and an information returns RZ program account, and when you register the RZ account you select Crypto-Asset Reporting Framework as the account type. The CRA's [filing page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html) sets out 2 routes and one restriction:
+
+- Resident businesses can request the BN and the RZ program account together through [Business Registration Online](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/business-registration-online-overview.html).
+
+- Non-resident businesses use the [Non-Resident Business Number and Account Registration Web Form](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/terms-conditions.html).
+
+- Form RC1, Request for a Business Number and Certain Program Accounts, can't be used to register this type of program account.
+
+If your business already has a BN, you add the RZ account of the CARF type to it. The account number this gives you has 15 characters: your 9-digit BN, then RZ and 4 digits. The CRA's transmittal record accepts it, and you must use it there if you sign in with a Web Access Code.
+
+### What format does the CARF return use?
+
+The Part XXI return must be filed electronically in prescribed form using an XML schema, which the CRA describes as the .xsd file that defines the building blocks of an .xml file. The CRA says commercial or in-house software will let you create, print and save the return in XML format as an original, amended or fixed return.
+
+Every CRA XML submission also needs a [T619, Electronic Transmittal](https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/t619-2026.html) record, which the CRA's [XML specifications page](https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs.html) says is required "to create a complete submission". The T619 carries the transmitter account number, and the CRA's specification says a BN15 used there must be the same one used to sign in. It also carries the contact's email address, which the CRA uses to communicate about processing.
+
+As of 19 December 2026, the CRA's XML specifications page lists schemas for the Part XVIII and Part XIX financial account returns but none for Part XXI. The CRA [says](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html) it will publish guidance and more resources in early 2027. Until the CARF schema is out, the data you collect is the part you can prepare; the CRA lists the reportable elements on its [what information is shared page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html).
+
+### How do you send the file to the CRA?
+
+You send the XML file through the CRA's Internet file transfer application, and each file can be at most 150 MB. How you reach Internet file transfer depends on where your business is resident:
+
+- An RCASP resident in Canada files through [My Business Account](https://www.canada.ca/en/revenue-agency/services/e-services/cra-login-services.html), and its representatives can file for it through Represent a Client.
+
+- An RCASP that is not resident in Canada must first get a [Web Access Code](https://apps.cra-arc.gc.ca/ebci/njwc/waconline/entry) and then file through Internet file transfer.
+
+The CRA's CARF page links to its [Internet file transfer instructions for Part XVIII and XIX returns](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/part-xviii-information-return-international-exchange-information-on-financial-accounts/electronic-filing-only-using-internet-file-transfer-xml-web-forms.html). Those instructions recommend running a validating parser on the file before you submit it, and they say a submission over 150 MB can be compressed or split into parts of no more than 150 MB. They were written for the CRS-type returns, so check whether CARF-specific instructions differ once the CRA publishes them.
+
+### What happens after you file?
+
+After you file, you receive a confirmation of receipt, and the CRA then runs initial validations and contacts the person named on the return if it finds errors or omissions. With a CRA account, you can select "View return status" under Crypto-Asset Reporting Framework in My Business Account or Represent a Client, and the status shows awaiting processing, accepted or rejected.
+
+A notification of errors says information may be missing or invalid and must be corrected. The CRA's [filing page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html) describes how to get them:
+
+- The CRA emails the contact on the return when your list of notification of errors is ready.
+
+- In My Business Account or Represent a Client, select Crypto-Asset Reporting Framework on the welcome page, then Notifications of Errors.
+
+- Select download beside the submission to get the error report. The list sits under the BN RZ CARF program account you used to file.
+
+If the business number isn't registered for a CRA account, you call the CRA at 1-800-959-2281, or collect at 613-221-3229 from outside North America, to get the list. Without an account, the CRA also says to watch the email address given in the T619 for news about your return.
+
+The CRA exchanges the original records with other jurisdictions by the end of September after the reporting year. Errors those jurisdictions find are added to your list as they arrive, so the CRA asks you to check the list from time to time even if no email comes, for example when the contact person is away.
+
+### What happens if you file the CARF return late?
+
+The CRA treats your Part XXI return as on time if it receives it on or before the due date, and if it applies a late-filing penalty it issues a notice. The CRA's [filing page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html) says the minimum penalty for filing late is $100 and the maximum is $7,500.
+
+If you fail to pay an amount, the CRA can charge interest from the day the payment was due, at the [prescribed interest rate](https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html), which is set every 3 months and compounded daily. A separate $500 penalty under section 303(3) applies to a user who fails to give the RCASP their taxpayer identification number on request; that penalty falls on the user.
+
+### What are the steps for the first CARF filing in 2028?
+
+The first filing runs from now until the end of September 2028, when the CRA exchanges the 2027 records. The table puts the CRA's steps in date order. Rows whose basis says "our planning suggestion" show the order we would work in and carry no legal deadline.
+
+| When | Step | Basis |
+
+| Now to early 2027 | Get a BN and an RZ program account of the CARF type through Business Registration Online, or the non-resident web form | CRA filing page; our planning suggestion on timing |
+
+| Early 2027 | Read the CRA guidance and resources when they come out, and look for a Part XXI XML schema | CRA says guidance comes in early 2027 |
+
+| From 1 January 2027 | Collect a self-certification from each new user at onboarding and record reportable activity by crypto-asset type | Part XXI applies to 2027 and later years; CRA due diligence steps |
+
+| During 2027 | Document pre-existing users (relationship as of 31 December 2026) before 2028 | CRA information shared page |
+
+| Late 2027 | Set up My Business Account access, or get a Web Access Code if you're non-resident, and choose software that produces the XML with a T619 | Our planning suggestion |
+
+| January to April 2028 | Build the 2027 return, validate the file and send it through Internet file transfer (150 MB per file) | CRA filing page |
+
+| By Monday 1 May 2028 | Deadline for the 2027 Part XXI return | ITA s. 300(1); CRA filing page |
+
+| After filing | Keep the confirmation, check the status and download any notifications of errors, then file amended returns as needed | CRA filing page |
+
+| By the end of September 2028 | CRA exchanges the 2027 records; check for errors reported by other jurisdictions | CRA filing page |
+
+| 6 years after the year | Keep self-certifications and documentary evidence for at least 6 years after the end of the last calendar year they relate to | ITA s. 301(3) |
+
+The due-diligence rows are covered step by step in our guide to [CARF self-certification](https://amlcanada.ca/carf-self-certification.html).
+
+### How do AML and KYC records feed the CARF return?
+
+Your AML and KYC records are the check on the data in the return. The CRA's [due diligence steps](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html) say you must confirm that each self-certification is reasonable based on the information you hold, including documentation collected under your AML/KYC procedures.
+
+A Part XXI return goes to the CRA and is separate from your FINTRAC reports, such as the [large virtual currency transaction report](https://amlcanada.ca/large-virtual-currency-transaction-report.html). Our guide to [CARF vs FINTRAC](https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html) compares the two sets of duties, and [crypto registration in Canada](https://amlcanada.ca/crypto-registration-canada.html) covers the FINTRAC side for dealers.
+
+AML Canada doesn't file CARF returns, build XML files or give tax advice. Our [compliance programs](https://amlcanada.ca/compliance-programs.html) include a KYC and CDD procedure, which is the record your CARF reasonableness checks rely on.
+
+This page is general information about a new law. Check the CRA's guidance, due in early 2027, and get tax advice for your own filing.
+
+### Questions
+
+**When is the first CARF return due in Canada?** The first Part XXI information return covers the 2027 calendar year and is due 1 May 2028. After that, the return is due before 2 May each year for the previous calendar year.
+
+**Can I use form RC1 to open the CARF RZ account?** No. The CRA says form RC1 can't be used for this type of program account. Resident businesses use Business Registration Online, and non-resident businesses use the Non-Resident Business Number and Account Registration Web Form.
+
+**How big can the CARF XML file be?** Internet file transfer accepts an XML file of up to 150 MB. The CRA's instructions for Part XVIII and XIX returns say a larger submission can be compressed or split.
+
+**How does a foreign crypto exchange file a Part XXI return?** An RCASP that isn't resident in Canada gets its BN and RZ account through the non-resident web form, obtains a Web Access Code, and files the XML file through Internet file transfer.
+
+**Where do I find errors in my CARF return?** In My Business Account or Represent a Client, select Crypto-Asset Reporting Framework, then Notifications of Errors, and download the report beside your submission. Without a CRA account, call 1-800-959-2281.
+
+Sources: [CRA, Crypto-Asset Reporting Framework: filing information returns](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html); [CRA, Crypto-Asset Reporting Framework: who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html); [CRA, Crypto-Asset Reporting Framework: what information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html); [CRA, Crypto-Asset Reporting Framework overview](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html); [Bill C-31 (45th Parliament, 1st session), Royal Assent text](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent); [CRA, T619 Electronic Transmittal](https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/t619-2026.html); [CRA, XML specifications for all information return types](https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/xml-specs.html); [CRA, Electronic filing by Internet file transfer (XML) for Part XVIII and XIX returns](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/part-xviii-information-return-international-exchange-information-on-financial-accounts/electronic-filing-only-using-internet-file-transfer-xml-web-forms.html). Checked 19 December 2026.
+
+---
+
+## Guide: CARF self-certification: what crypto platforms must collect
+
+URL: https://amlcanada.ca/carf-self-certification.html
+
+A CARF self-certification is the statement in which a crypto-asset user declares its tax residence and taxpayer identification number (TIN), so a crypto platform can tell whether to report it to the CRA. Part XXI of the Income Tax Act requires one for each user, checked against your AML/KYC records, and existing users must be documented before 2028.
+
+**Key points:**
+- A valid self-certification is signed or positively affirmed and gives name, address, tax residence, TIN and, for individuals, date of birth (ITA s. 299(8) and (9)).
+- You must confirm each self-certification is reasonable against the information you hold, including your AML/KYC documentation.
+- An entity that is neither an active entity nor an excluded person must also give its controlling persons' details, unless each of them self-certifies separately.
+- Users with a relationship as of 31 December 2026 must be documented before 2028, new users at onboarding, and records kept for at least 6 years.
+
+### What is a CARF self-certification?
+
+It is the user's own declaration of where it is resident for tax purposes, with its TIN, signed or positively affirmed on or before the day you receive it (Income Tax Act s. 299(8) and (9)). A reporting crypto-asset service provider (RCASP) uses it to decide whether a crypto-asset user is a reportable user, meaning a crypto-asset user that is a reportable person (s. 296(1)).
+
+The rules are in Part XXI of the Income Tax Act, added by [Bill C-31](https://www.parl.ca/legisinfo/en/bill/45-1/c-31), which received Royal Assent on 16 December 2026 as S.C. 2026, c. 33. [CRA's CARF page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html) says they apply to the 2027 and later calendar years. Canada is itself a reportable jurisdiction, so a user resident only in Canada can still be reported (s. 296(1)).
+
+Who counts as an RCASP is covered in our [CARF Canada guide](https://amlcanada.ca/carf-canada-crypto-asset-reporting-framework.html), and the timeline in our [Bill C-31 update](https://amlcanada.ca/carf-law-bill-c-31-crypto-platforms.html). Part XXI is read consistently with the OECD's CARF and its official commentary (s. 296(2)), so this guide cites that commentary where the Act is silent.
+
+### What must an individual's self-certification contain?
+
+A self-certification from an individual crypto-asset user, or from a controlling person, is valid only if it is signed or positively affirmed on or before the date you receive it and gives these 5 items (s. 299(8)):
+
+- first and last name;
+
+- address of residence;
+
+- jurisdiction of residence for tax purposes;
+
+- TIN for each reportable jurisdiction;
+
+- date of birth.
+
+You don't need a TIN if the person's jurisdiction of residence does not issue one to them, or if that jurisdiction's domestic law does not require it to be collected (s. 299(10)). In Canada, [CRA says](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html) a TIN includes a social insurance number, a business number or an account number issued to a trust.
+
+The [OECD commentary on the CARF rules](https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en/full-report/component-7.html) adds practical points. A person resident in 2 or more jurisdictions should declare all of them, and you treat them as reportable in each. You may pre-fill the form from your records, except the jurisdiction of tax residence. A form collected online must come from a system that keeps the data as sent, logs every submission or change, and confirms that the person submitting it is the person named.
+
+### What must an entity's self-certification contain?
+
+An entity's self-certification is valid only if the entity signs or positively affirms it on or before the date of receipt and it gives the legal name, address, jurisdiction of tax residence and TIN for each reportable jurisdiction (s. 299(9)).
+
+Two more items depend on the entity's status. If it is neither an active entity nor an excluded person, the form must also give each controlling person's details under s. 299(8), unless that person self-certifies separately, plus the role that makes each reportable person a controlling person if your AML/KYC procedures haven't already shown it. If the entity claims to be an active entity or an excluded person, the form must also state which criteria it meets (s. 299(9)(b)(vi)).
+
+An entity that certifies it has no tax residence is placed by its place of effective management or the address of its principal office (s. 299(3)(c)). If the form shows residence in a reportable jurisdiction, you treat the entity as a reportable user unless you reasonably decide it is an excluded person, using the form, your own files or public information (s. 299(3)(d)). Excluded persons include listed entities and their related entities, governmental entities, central banks and most financial institutions (s. 296(1)).
+
+The OECD commentary says an officer or director, a partner, a trustee, or anyone the entity has authorized in writing can sign for it.
+
+| Field | Individual user (s. 299(8)) | Entity user (s. 299(9)) | Controlling person (s. 299(8)) |
+
+| Name | First and last name | Legal name | First and last name |
+
+| Address | Address of residence | Address | Address of residence |
+
+| Tax residence | Yes | Yes | Yes |
+
+| TIN | For each reportable jurisdiction | For each reportable jurisdiction | For each reportable jurisdiction |
+
+| Date of birth | Yes | No | Yes |
+
+| Active entity or excluded person criteria | No | If it claims either status | No |
+
+| Controlling persons and their roles | No | If neither active nor excluded | Role, if not known from AML/KYC |
+
+| Signed or positively affirmed by receipt date | Yes | Yes | Yes, or given in the entity's form |
+
+### When do you need controlling persons, and what is an active entity?
+
+You look through to controlling persons only when the entity user is neither an active entity nor an excluded person (s. 299(4)). For those entities you rely on a self-certification from the entity or from each controlling person, and you confirm it against your AML/KYC information.
+
+Controlling persons are the natural persons who exercise control over the entity, read consistently with the 2012 FATF Recommendations (ITA s. 270(1), as amended by Bill C-31 and applied to Part XXI by s. 296(1)). The OECD commentary equates the term with "beneficial owner" in FATF Recommendation 10. For a company that usually means the people with a controlling ownership interest, often tested at a threshold such as 25%, then anyone with control by other means, and failing both, the senior managing official. For a trust it always includes the settlors, trustees, any protector and the beneficiaries.
+
+You may identify controlling persons from information collected and kept under your AML/KYC procedures, if those procedures are consistent with the 2012 FATF Recommendations (s. 299(5)). Their tax residence still has to come from a self-certification.
+
+An active entity meets any one of 6 tests in s. 296(1):
+
+- under 50% of last year's gross income was passive, and under 50% of its assets produced or were held for passive income;
+
+- almost all its activity is holding or financing non-financial subsidiaries, and it isn't an investment fund;
+
+- it is a start-up organized within the last 24 months that isn't yet operating;
+
+- it is liquidating or reorganizing and hasn't been a financial institution in the last 5 years;
+
+- it primarily finances and hedges for related entities that aren't financial institutions;
+
+- it is a tax-exempt non-profit meeting paragraph (f) of the definition.
+
+### How do you test a self-certification against AML/KYC records?
+
+You confirm that each self-certification is reasonable based on the information you hold, including documentation collected under your AML/KYC procedures (s. 299(2)(b), (3)(b) and (4)(b)). Part XXI defines AML/KYC procedures as the record keeping, identity verification, suspicious transaction reporting and registration requirements that apply to you under the Proceeds of Crime (Money Laundering) and Terrorist Financing Act (s. 296(1)).
+
+The OECD commentary sets the standard. A self-certification passes if, after reviewing what you collected when the relationship began, you don't know or have reason to know that it is incorrect or unreliable. You aren't expected to carry out an independent legal analysis of foreign tax law. You have reason to know when a reasonably prudent person in your position would question the claim, when the form is incomplete on a relevant item, or when your files hold conflicting information.
+
+Conflicts to look for include:
+
+- a residence address on the form that differs from the address in your KYC file;
+
+- a claimed tax residence in a different country from the residence address;
+
+- an entity claiming tax residence outside its jurisdiction of incorporation with no explanation;
+
+- in our view, an active entity claim that the business description in your KYC file doesn't support.
+
+When a form fails, the commentary expects you to obtain a new valid self-certification, or a reasonable explanation and supporting documents, and to keep a copy or a note of it, before you provide services effectuating relevant transactions. Its examples of reasonable explanations include a foreign student with the right visa, a diplomat with a diplomatic passport, and an entity whose tax residence follows its place of effective management.
+
+How these checks line up with your FINTRAC duties is set out in [CARF vs FINTRAC](https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html). AML Canada doesn't give tax advice or file CARF returns, but our [compliance program documents](https://amlcanada.ca/compliance-programs.html) include the KYC and CDD procedure this test draws on.
+
+### When must pre-existing and new users be documented?
+
+You complete the due diligence when you establish a relationship with a new user, and before 2028 for pre-existing users (s. 299(6)). A pre-existing crypto-asset user is one that had established a relationship with you as of 31 December 2026 (s. 296(1)).
+
+| User | When the self-certification is due |
+
+| Relationship established as of 31 December 2026 | Before 2028, so by 31 December 2027 (s. 299(6)) |
+
+| Relationship established from 1 January 2027 | When the relationship is established (s. 299(6)) |
+
+The enacted text and [CRA's due diligence summary](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html) both say before 2028. The OECD commentary notes that a relationship can include a one-off transaction.
+
+A user becomes a reportable user on the date it is identified, or should have been identified, as one under these procedures (s. 299(1)). Your first Part XXI return covers 2027 and is due 1 May 2028. Filing steps are in [how to file a CARF Part XXI return](https://amlcanada.ca/carf-part-xxi-information-return.html).
+
+As of 19 December 2026, we found no provision in Part XXI that bars you from serving a user who hasn't given a self-certification. Because s. 296(2) reads Part XXI with the OECD commentary, the CRA may still expect you to get a valid form or explanation before you process transactions for a user whose form fails the reasonableness test. The OECD's commentary on effective implementation asks countries for strong measures here and names making transactions conditional on a valid self-certification as one option. Part XXI does impose a $500 penalty on a user for each failure to give a TIN on request (s. 303(3)). Watch CRA's guidance, due in early 2027, for its position on users who don't respond.
+
+### What happens when a user's circumstances change?
+
+If a change of circumstances makes you know, or have reason to know, that the original self-certification is incorrect or unreliable, you can no longer rely on it. You must obtain a valid new self-certification, or a reasonable explanation and documents supporting the original (s. 299(7)).
+
+The OECD commentary treats any new information that conflicts with or affects the user's status as a change of circumstances, including profile updates found during AML/KYC re-documentation. It expects you to:
+
+- have procedures that flag such changes;
+
+- tell each person who self-certifies that they must notify you of a change;
+
+- if you wish, keep treating the user as before for up to 90 calendar days while you obtain a new form or a confirmation;
+
+- if neither arrives in that period, treat the user as resident in the original jurisdictions and in any jurisdiction the change points to.
+
+You don't have to ask users about possible changes unless you know or have reason to know of one, the commentary adds.
+
+### Can you reuse existing forms or rely on a third party?
+
+Yes, within limits. You may rely on a self-certification already collected for other tax purposes if it contains everything s. 299(8) or (9) requires (s. 299(12)). An RCASP that is also a financial institution under the Common Reporting Standard rules in Part XIX may rely on due diligence completed under ss. 274 and 276 (s. 299(11)).
+
+The OECD commentary names CRS and FATCA forms as examples. Check each field against the table above first.
+
+You may rely on a third party to carry out the due diligence, but the obligations remain yours (s. 299(13)). The commentary adds that you are treated as knowing what your service provider knows about a self-certification.
+
+### What records must you keep?
+
+You must keep the records you obtain or create to comply with Part XXI, including self-certifications and records of documentary evidence, at your place of business or another place the Minister designates (s. 301(1)). Electronic records must stay in an electronically readable format, and every record must be kept for at least 6 years after the end of the last calendar year to which it relates (s. 301(2) and (3)).
+
+The OECD commentary accepts an original, a certified copy, a scan, or a self-certification that exists only in electronic form. It also expects a note of any public information you relied on to treat an entity as an excluded person, with the date you reviewed it, and a copy or note of any explanation you accepted for a conflict.
+
+TINs are confidential. You must not knowingly use or communicate a TIN without the written consent of the person it relates to, except as the Act or its regulations require or authorize (s. 303(2)).
+
+This guide is general information about a new law as of 19 December 2026. Check CRA's guidance when it is published in early 2027, and get tax advice for your own platform.
+
+### Questions
+
+**Do Canadian residents need to complete a CARF self-certification?** Yes. Canada is itself a reportable jurisdiction, so a Canadian-resident user is a reportable person unless it is an excluded person (s. 296(1)). The platform reports that user's information to the CRA.
+
+**Can a user complete the self-certification online?** Yes. The Act accepts a self-certification that is signed or positively affirmed (s. 299(8) and (9)). The OECD commentary expects the electronic system to confirm that the person submitting is the person named and to log every submission or change.
+
+**What if a user won't give their TIN?** Users must give their TIN, and the TIN of any controlling person, on request (s. 303(1)). A user who doesn't faces a $500 penalty for each failure, unless they apply for a TIN within 90 days of the request and pass it on within 15 days of receiving it, or aren't eligible for one (s. 303(3)).
+
+**Can we reuse a CRS or FATCA self-certification?** Yes, if it contains every item CARF requires for that type of user (s. 299(12)). The OECD commentary names CRS and FATCA forms as examples.
+
+**Is a listed company a reportable user?** Generally no. An entity whose stock is regularly traded on an established securities market, and its related entities, are excluded persons (s. 296(1)). You may decide this from the self-certification, your files or public information, and the OECD commentary expects you to note what you checked and when.
+
+Sources: [Canada Revenue Agency, Crypto-Asset Reporting Framework: What information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html); [Canada Revenue Agency, Crypto-Asset Reporting Framework: Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html); [Canada Revenue Agency, What is the Crypto-Asset Reporting Framework](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html); [Parliament of Canada, Bill C-31 (S.C. 2026, c. 33), Royal Assent text, Part XXI of the Income Tax Act](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent); [LEGISinfo, Bill C-31, 45th Parliament, 1st session](https://www.parl.ca/legisinfo/en/bill/45-1/c-31); [OECD (2023), Crypto-Asset Reporting Framework: Commentary to the Rules](https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en/full-report/component-7.html). Checked 19 December 2026.
+
+---
+
+## Guide: CARF Canada: the Crypto-Asset Reporting Framework guide for crypto platforms
+
+URL: https://amlcanada.ca/carf-canada-crypto-asset-reporting-framework.html
+
+CARF Canada is the Crypto-Asset Reporting Framework as enacted in Part XXI of the Income Tax Act. It requires crypto exchanges, brokers, dealers and crypto ATM operators to collect tax self-certifications from their users and report the crypto transactions of reportable users to the CRA every year. The rules apply from the 2027 calendar year, and the first return is due on 1 May 2028.
+
+**Key points:**
+- Part XXI of the Income Tax Act (sections 296 to 303), added by Bill C-31 with Royal Assent on 16 December 2026, applies to 2027 and later years.
+- It covers reporting crypto-asset service providers with a Canadian nexus, including exchanges, brokers and dealers, and crypto ATM operators.
+- Users onboarded from 1 January 2027 need a valid self-certification at onboarding; users with a relationship on 31 December 2026 must be reviewed before 2028.
+- The Part XXI return is due before May 2 each year, starting 1 May 2028 for 2027, with late-filing penalties of $100 to $7,500.
+
+### What is CARF in Canada?
+
+CARF in Canada is Part XXI of the Income Tax Act (ITA), which puts the OECD's Crypto-Asset Reporting Framework into Canadian law for the 2027 and later calendar years. [Bill C-31](https://www.parl.ca/legisinfo/en/bill/45-1/c-31), the Budget 2025 Implementation Act, No. 2, added it and received Royal Assent on 16 December 2026 as S.C. 2026, c. 33. Clause 99 of the bill adds sections 296 to 303 to the ITA.
+
+The new Part gives reporting crypto-asset service providers (RCASPs) two duties: due diligence to find out which customers are reportable, and an annual information return to the CRA about those customers. Section 296(2) says the Part is to be interpreted consistently with the OECD framework and its official commentary.
+
+The [OECD published CARF in June 2023](https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html) in its International Standards for Automatic Exchange of Information in Tax Matters, together with amendments to the Common Reporting Standard (CRS). The [CRA says](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html) Canada amended the CRS at the same time, to coordinate the two frameworks and limit duplicate reporting. The CRA plans to publish guidance and more resources in early 2027. Our [update on Bill C-31 and CARF](https://amlcanada.ca/carf-law-bill-c-31-crypto-platforms.html) covers the passage of the law and the CRA's page changes.
+
+### When does CARF start in Canada?
+
+CARF starts in Canada on 1 January 2027. Platforms track 2027 activity and file the first return by 1 May 2028. The dates below come from the enacted ITA text and the [CRA's CARF pages](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html), as of 19 December 2026.
+
+| Date | What happens | Source |
+
+| 16 December 2026 | Bill C-31 receives Royal Assent | LEGISinfo |
+
+| 31 December 2026 | Users with a relationship on this date are "preexisting crypto-asset users" | ITA s. 296(1) |
+
+| 1 January 2027 | Part XXI applies to the 2027 calendar year, and new users go through due diligence when the relationship is established | Bill C-31, cl. 99(2); ITA s. 299(6) |
+
+| Early 2027 | The CRA plans to publish guidance and resources | CRA |
+
+| Before 2028 | Due diligence finished for preexisting users | ITA s. 299(6) |
+
+| 1 May 2028 | First Part XXI information return due, for 2027 | ITA s. 300(1); CRA |
+
+| By end of September 2028 | Scheduled exchange of the 2027 records with other jurisdictions | CRA |
+
+Section 299(6) gives preexisting users until the end of 2027: their due diligence must be completed before 2028. Only users onboarded from 1 January 2027 must be reviewed when the relationship is established.
+
+### Who has to report under CARF in Canada?
+
+A business reports under CARF in Canada if it is an RCASP with a Canadian nexus. Section 296(1) defines an RCASP as any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers. That includes acting as a counterparty or intermediary to those transactions, or making a trading platform available. An exchange transaction is an exchange between relevant crypto-assets and fiat currencies, or between one or more forms of relevant crypto-assets. The [CRA names](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html) crypto-asset exchanges, brokers and dealers, and crypto ATM operators as examples.
+
+Under section 297(1), the reporting and due diligence rules apply to an RCASP for a year if it is:
+
+- an entity or individual resident in Canada;
+
+- an entity organized under Canadian or provincial law that must file tax returns or tax information returns in Canada;
+
+- a partnership managed from Canada;
+
+- an entity or individual that carries on a business in Canada.
+
+Sections 297(3) to (7) relieve an RCASP that completes equivalent requirements in a partner jurisdiction. Where the relief rests on a substantially similar nexus, the CRA says the RCASP must notify it by filing a Part XXI information return. Relevant transactions made through a branch in Canada remain reportable even if an exemption would otherwise apply. Partner jurisdictions are the ones the Minister identifies on the CRA website (s. 296(1)). As of 19 December 2026, the CRA's CARF pages we reviewed did not list any.
+
+### Which crypto-assets, transactions and customers are covered?
+
+CARF covers relevant transactions in relevant crypto-assets carried out by reportable users. A relevant crypto-asset is any crypto-asset except a central bank digital currency, a specified electronic money product, or one the RCASP has adequately determined cannot be used for payment or investment purposes (s. 296(1)).
+
+A relevant transaction is an exchange transaction or a transfer of a relevant crypto-asset. A reportable retail payment transaction, which is a transfer of a relevant crypto-asset for goods or services worth more than USD 50,000, also counts as a transfer. For those payments, the merchant's customer is treated as a crypto-asset user when the RCASP processes the payment for the merchant and must verify the customer's identity under the PCMLTFA.
+
+A customer is reported only if it is a reportable user, meaning a crypto-asset user that is a reportable person. A reportable person is an individual or entity resident in a reportable jurisdiction, other than an excluded person. Canada is itself a reportable jurisdiction, so Canadian-resident customers are reported to the CRA. Excluded persons include publicly traded entities and their related entities, governmental entities, international organizations, central banks, and financial institutions other than certain investment entities.
+
+### What due diligence does CARF require?
+
+CARF due diligence means getting a valid self-certification of tax residence from each crypto-asset user and confirming it is reasonable against the information you hold, including your AML/KYC documents (s. 299(2) and (3)). An entity's self-certification must also say whether it is an active entity. For an entity that is neither active nor excluded, you must find out whether it has controlling persons who are reportable persons. You may rely on your AML/KYC information to identify them if your procedures are consistent with the 2012 FATF Recommendations (s. 299(4) and (5)).
+
+New users are reviewed when the relationship is established, and preexisting users before 2028 (s. 299(6)). An RCASP that is also a CRS financial institution may rely on its CRS due diligence, and a third party may carry out the procedures, although the obligations stay with the RCASP (s. 299(11) and (13)). Our guide to [CARF self-certification](https://amlcanada.ca/carf-self-certification.html) covers the required fields, the forms and the review of existing users.
+
+### What information goes in a CARF report?
+
+A CARF report contains identity details for each reportable user and yearly totals of that user's transactions for each type of relevant crypto-asset (s. 298(1)). For individuals, that means name, address, jurisdiction of residence, TIN and date of birth. For an entity with reportable controlling persons, it means the entity's details plus each controlling person's details and role. The RCASP also reports its own name, address and TIN or other identifying number.
+
+| Activity in the year | What is reported, per crypto-asset type |
+
+| Acquisitions and dispositions against fiat currency | Aggregate gross amount paid or received, aggregate units and number of transactions, for each direction |
+
+| Acquisitions and dispositions against other crypto-assets | Aggregate fair market value, aggregate units and number of transactions, for each direction |
+
+| Reportable retail payment transactions | Aggregate fair market value, aggregate units and number of transactions |
+
+| Other transfers to or by the user | Aggregate fair market value, aggregate units and number of transactions, split by transfer type where known |
+
+| Transfers to wallet addresses not known to belong to a virtual asset service provider or financial institution | Aggregate fair market value and aggregate units |
+
+Fiat amounts are reported in the currency paid or received, or in Canadian dollars if several currencies were used. Fair market values are reported in Canadian dollars, valued at the time of each transaction using a method you apply consistently (s. 298(3) and (4)). The [CRA's list of reportable elements](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html) gives airdrops, hard forks, staking income, and loan disbursements and repayments as examples of transfer types.
+
+### How and when is the CARF return filed?
+
+The CARF return, called the Part XXI information return, is filed electronically with the CRA before May 2 each year and covers the previous calendar year (s. 300). The first one is due on 1 May 2028 for 2027. According to the [CRA's filing page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html), you first need a business number and an information returns (RZ) program account of the type "Crypto-Asset Reporting Framework", which form RC1 can't be used to open. The return is an XML file sent through Internet file transfer, up to 150 MB per file, and non-residents need a Web Access Code before they can file. The CRA then sends a confirmation of receipt and posts any notification of errors under the RZ account.
+
+Our guide on [how to file a CARF Part XXI return](https://amlcanada.ca/carf-part-xxi-information-return.html) covers registration, the XML file and error notices step by step.
+
+### What are the CARF penalties and record-keeping rules?
+
+Filing a Part XXI return late costs at least $100 and at most $7,500, according to the CRA, plus interest on unpaid amounts at the prescribed rate, compounded daily. Users face a penalty too. A reportable person who doesn't give their TIN when an RCASP asks for it is liable to $500 for each failure, unless they applied for a TIN within 90 days of the request and pass it on within 15 days of receiving it, or they are not eligible for one (s. 303(3)).
+
+RCASPs must keep the records they obtain or create for Part XXI, including self-certifications and documentary evidence, for at least six years after the end of the last calendar year the records relate to (s. 301). Section 302 adds an anti-avoidance rule. If the primary purpose of an arrangement can reasonably be considered to be avoiding a Part XXI obligation, the Part applies as if the arrangement did not exist.
+
+### How does CARF fit with your FINTRAC obligations?
+
+CARF is a tax reporting duty owed to the CRA, and it sits alongside your FINTRAC duties under the PCMLTFA without replacing any of them. It does lean on your AML records. The ITA defines AML/KYC procedures as the record keeping, identity verification, suspicious transaction reporting and registration requirements that apply to an RCASP under the PCMLTFA (s. 296(1)). Your KYC file is what you test each self-certification against.
+
+The two regimes report different things. CARF sends yearly totals per user to the CRA. FINTRAC reporting is transaction-based, for example the [large virtual currency transaction report](https://amlcanada.ca/large-virtual-currency-transaction-report.html) for receipts of $10,000 or more, and the [travel rule](https://amlcanada.ca/fintrac-travel-rule-ministerial-directives.html) governs the information that accompanies virtual currency transfers. Businesses that deal in virtual currency also register with FINTRAC as money services businesses, as our guide to [crypto registration in Canada](https://amlcanada.ca/crypto-registration-canada.html) explains. Our [CARF vs FINTRAC comparison](https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html) sets the two side by side.
+
+### How should a crypto platform prepare for CARF?
+
+A crypto platform should prepare for CARF by confirming it is an RCASP with a Canadian nexus, then adding self-certification to onboarding for users who join from 1 January 2027. The checklist below is our way of organizing that work. It is not a CRA document.
+
+| Step | What to do | Basis |
+
+| Confirm scope | Check whether your services effectuate exchange transactions, which nexus test you meet, and whether you report in a partner jurisdiction | ITA ss. 296(1), 297 |
+
+| Update onboarding | Collect a self-certification with every required field from users onboarded from 1 January 2027 | ITA s. 299(6), (8), (9) |
+
+| Map KYC data | Match self-certification fields to the identity and ownership information in your AML/KYC file so reasonableness checks can run | ITA s. 299(2) to (5) |
+
+| Plan the existing-user review | Schedule self-certifications for users with a relationship on 31 December 2026, finishing before 2028 | ITA s. 299(6) |
+
+| Build the transaction data | Tag each transaction by category (fiat, crypto-to-crypto, retail payment, transfer type, wallet not known to belong to a VASP or financial institution) and record its value in Canadian dollars at the time | ITA s. 298(1), (4) |
+
+| Register to file | Get a business number and a CARF RZ program account, plus a Web Access Code if you are not resident in Canada | CRA filing page |
+
+| Keep records | Store self-certifications and documentary evidence for at least six years | ITA s. 301 |
+
+CARF due diligence relies on your AML/KYC procedures. We prepare [compliance programs](https://amlcanada.ca/compliance-programs.html) that include a KYC and CDD procedure, and an [outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html) can keep the KYC side current. We don't file CARF returns, build XML files or give tax advice. The CRA takes CARF questions by voicemail through its [CARF contact page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/contact-us.html).
+
+This page is general information about a new law. Check the CRA's guidance when it is published in early 2027, and get tax advice for your situation.
+
+### Questions
+
+**Does CARF apply to Canadian residents who trade on Canadian crypto platforms?** Yes. Canada is itself a reportable jurisdiction under section 296(1) of the Income Tax Act, so an RCASP with a Canadian nexus reports Canadian-resident users to the CRA, as well as users resident elsewhere.
+
+**Do existing customers need to be self-certified by 1 January 2027?** No. Users with a relationship as of 31 December 2026 are preexisting crypto-asset users, and their due diligence must be finished before 2028 (s. 299(6)). Users who open a relationship from 1 January 2027 must be reviewed at onboarding.
+
+**What happens if a customer won't give their tax identification number?** The customer is liable to a $500 penalty for each failure to provide a TIN when an RCASP asks, unless they applied for one within 90 days and pass it on within 15 days of receiving it, or they are not eligible for a TIN (s. 303(3)). A TIN can be left out of the report only if the user's jurisdiction doesn't issue one or its law doesn't require it to be collected (s. 298(2)).
+
+**Does a foreign crypto exchange serving Canadians have to report under CARF?** It can. An entity or individual that carries on a business in Canada meets the nexus test in section 297(1)(d). Relief may apply if it reports equivalent information in a partner jurisdiction, but transactions through a branch in Canada stay reportable.
+
+**Is CARF reporting the same as FINTRAC reporting?** No. CARF is a tax information return filed with the CRA once a year with totals per user. FINTRAC reports, such as the large virtual currency transaction report, are made under the PCMLTFA for individual transactions.
+
+Sources: [CRA, Crypto-Asset Reporting Framework](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html); [CRA, What is the Crypto-Asset Reporting Framework](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html); [CRA, CARF: Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html); [CRA, CARF: What information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html); [CRA, CARF: Filing information returns](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html); [CRA, CARF: Contact us](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/contact-us.html); [Bill C-31 (45th Parliament, 1st session), Royal Assent text, Part 1, clause 99 (ITA Part XXI)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent); [LEGISinfo, Bill C-31: Budget 2025 Implementation Act, No. 2](https://www.parl.ca/legisinfo/en/bill/45-1/c-31); [Library of Parliament, Legislative Summary of Bill C-31](https://lop.parl.ca/en/researchpublications/legislativesummaries/451c31E); [OECD (2023), International Standards for Automatic Exchange of Information in Tax Matters: CARF and 2023 update to the CRS](https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html). Checked 19 December 2026.
+
+---
+
+## Guide: CARF is now law: what Bill C-31 means for crypto platforms
+
+URL: https://amlcanada.ca/carf-law-bill-c-31-crypto-platforms.html
+
+The Crypto-Asset Reporting Framework (CARF) became Canadian law when Bill C-31 received Royal Assent on 16 December 2026. Crypto exchanges, brokers, dealers and crypto ATM operators now have tax reporting and due diligence duties for 2027 onward, and the Canada Revenue Agency (CRA) updated its CARF pages the next day.
+
+**Key points:**
+- Bill C-31, the Budget 2025 Implementation Act, No. 2, received Royal Assent on 16 December 2026. It adds Part XXI to the Income Tax Act.
+- Part XXI applies from 2027. Users with a relationship as of 31 December 2026 must go through due diligence before 2028.
+- The first Part XXI return, for 2027, is due 1 May 2028. The CRA expects to publish guidance in early 2027.
+
+### What did Bill C-31 change for crypto platforms?
+
+Bill C-31 made CARF part of the Income Tax Act (ITA). [LEGISinfo](https://www.parl.ca/legisinfo/en/bill/45-1/c-31) records that the bill received Royal Assent on 16 December 2026 and became Statutes of Canada 2026, chapter 33. Its short title is the Budget 2025 Implementation Act, No. 2: it implements measures from the budget tabled on 4 November 2025.
+
+CARF is one of many measures in the bill. In the [royal assent text](https://www.parl.ca/documentviewer/en/45-1/bill/C-31/royal-assent), clause 99(1) adds a new Part XXI, titled Crypto-Asset Reporting Framework, made up of sections 296 to 303. Clause 99(2) applies it to the 2027 and subsequent calendar years.
+
+Clauses 91 to 97 of the same Act amend Part XIX of the ITA, where Canada's Common Reporting Standard (CRS) rules sit. The CRA says those changes broaden the CRS and limit duplicate reporting between the two frameworks.
+
+### What did the CRA publish after Royal Assent?
+
+The CRA updated its [Crypto-Asset Reporting Framework page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html) on 17 December 2026 to confirm the new duties for reporting crypto-asset service providers (RCASPs), and said it will publish guidance and additional resources in early 2027. Its topic pages on who is affected, what information is shared and filing show dates of 17 and 18 December 2026. The CRA notes that the legislation and its published guidance prevail over these overview pages.
+
+### Who has to report under CARF?
+
+An RCASP is any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers, according to the [CRA's "who is affected" page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html). The CRA's ["What is CARF" page](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html) gives crypto-asset exchanges, brokers and dealers, and operators of crypto-asset ATMs as examples, and says the list is not exhaustive.
+
+Section 297(1) applies the rules to an RCASP that is resident in Canada, organized in Canada with a duty to file tax returns or information returns here, a partnership managed from Canada, or carries on a business in Canada. Sections 297(3) to (7) relieve an RCASP of the Canadian requirements in some cases where it completes equivalent requirements in a partner jurisdiction, for example because it is resident, incorporated or managed there. One of these exceptions, for a substantially similar connection to a partner jurisdiction (section 297(7)), applies only if the RCASP notifies the CRA. The CRA says it does this by filing a Part XXI information return. Our [CARF Canada guide](https://amlcanada.ca/carf-canada-crypto-asset-reporting-framework.html) explains the definitions in more detail.
+
+### What is the CARF timeline for crypto platforms?
+
+The first year of activity covered by CARF is 2027, and the first return is due 1 May 2028. The dates below come from Part XXI and the CRA's [information shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html) and [filing](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html) pages.
+
+| Date | What happens | Source |
+
+| 16 December 2026 | Bill C-31 receives Royal Assent | LEGISinfo |
+
+| 31 December 2026 | Users with a relationship on this date are "preexisting crypto-asset users" | ITA s. 296(1) |
+
+| 1 January 2027 | Part XXI applies. New users go through due diligence when the relationship is established | Clause 99(2); ITA s. 299(6) |
+
+| Early 2027 | CRA guidance and additional resources expected | CRA overview page |
+
+| Before 2028 | Due diligence on preexisting users must be complete | ITA s. 299(6) |
+
+| 1 May 2028 | First Part XXI information return due, for the 2027 calendar year | CRA filing page |
+
+| End of September 2028 | Scheduled exchange of 2027 records with other jurisdictions | CRA filing page |
+
+| Each year after | Return for the previous year due before 2 May | ITA s. 300(1) |
+
+For users who were already customers on 31 December 2026, section 299(6) as enacted says due diligence must be done "before 2028", and the CRA's information page says the same.
+
+### What do RCASPs have to do under Part XXI?
+
+RCASPs must get a valid self-certification of tax residence from each crypto-asset user, check that it is reasonable against "any documentation collected under AML/KYC procedures" (section 299(2)), and report reportable users each year. Our guide to [CARF self-certification](https://amlcanada.ca/carf-self-certification.html) covers each step.
+
+Section 298 lists the identity details and per-crypto-asset totals that go in the return, and section 300(2) requires electronic filing. The CRA says returns are XML files sent by Internet file transfer under an RZ program account of the CARF type, as our guide to the [Part XXI information return](https://amlcanada.ca/carf-part-xxi-information-return.html) explains. Section 301 requires records to be kept for at least six years.
+
+The CRA says late filing costs a minimum of $100 and a maximum of $7,500. Section 303(3) sets a $500 penalty, for each failure, on a user who does not give their TIN when asked.
+
+### How does CARF connect to FINTRAC compliance?
+
+CARF is a tax regime run by the CRA, and it sits alongside your duties under the Proceeds of Crime (Money Laundering) and Terrorist Financing Act. It leans on the same client files: section 299 points to AML/KYC documentation for the reasonableness check, and section 299(5) lets an RCASP rely on AML/KYC information to identify an entity's controlling persons where those procedures are consistent with the 2012 FATF Recommendations.
+
+For a crypto business registered with FINTRAC as a [virtual currency dealer](https://amlcanada.ca/crypto-registration-canada.html), the KYC records behind its [large virtual currency transaction reports](https://amlcanada.ca/large-virtual-currency-transaction-report.html) and [travel rule](https://amlcanada.ca/fintrac-travel-rule-ministerial-directives.html) work are the records the CARF reasonableness check draws on. We compare the two sets of duties in [CARF vs FINTRAC](https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html).
+
+### What should crypto platforms do before 1 January 2027?
+
+Before 1 January 2027, a crypto platform should confirm whether it is an RCASP and add tax residence self-certification to onboarding. The list below is our suggestion, based on the dates in the Act, and CRA guidance expected in early 2027 may add detail.
+
+- Decide whether your business is an RCASP and which of the four connections in section 297(1) it has to Canada.
+
+- Collect the self-certification from users who join on or after 1 January 2027.
+
+- List users with a relationship as of 31 December 2026 and plan how you will reach them before 2028.
+
+- Plan for the business number and RZ program account you will need before the first return in 2028.
+
+This post is general information about a new law. Check the CRA guidance due in early 2027 and get tax advice for your own situation.
+
+### Questions
+
+**What is Bill C-31?** Bill C-31 of the 45th Parliament, 1st session, is the Budget 2025 Implementation Act, No. 2. It implements measures from the budget tabled on 4 November 2025, and the Crypto-Asset Reporting Framework is one of its Income Tax Act changes.
+
+**When is the first CARF return due?** The first Part XXI information return covers 2027 and is due 1 May 2028, according to the CRA. Later returns are due before 2 May of each year, under section 300(1) of the Income Tax Act.
+
+**Do existing customers need a self-certification by 1 January 2027?** No. Section 299(6) gives RCASPs until before 2028 to complete due diligence on users whose relationship existed as of 31 December 2026. New users from 1 January 2027 are handled when the relationship is established.
+
+Sources: [Parliament of Canada, LEGISinfo: C-31 (45-1), A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025](https://www.parl.ca/legisinfo/en/bill/45-1/c-31); [Bill C-31, royal assent text (S.C. 2026, c. 33), clause 99: Part XXI of the Income Tax Act](https://www.parl.ca/documentviewer/en/45-1/bill/C-31/royal-assent); [Library of Parliament, Legislative Summary of Bill C-31 (29 May 2026)](https://lop.parl.ca/en/researchpublications/legislativesummaries/451c31E); [Canada Revenue Agency, Crypto-Asset Reporting Framework (updated 17 December 2026)](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html); [Canada Revenue Agency, What is the Crypto-Asset Reporting Framework](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html); [Canada Revenue Agency, CARF: Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html); [Canada Revenue Agency, CARF: What information is shared](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html); [Canada Revenue Agency, CARF: Filing information returns](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html). Checked 19 December 2026.
+
+---
+
 ## Guide: Bank of Canada post-quantum cryptography letter: what PSPs should do
 
 URL: https://amlcanada.ca/bank-of-canada-post-quantum-cryptography-psp.html

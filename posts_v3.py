@@ -52,6 +52,86 @@ PQ_OSFI = "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects
 PQ_ACT = "https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html"
 PQ_RPAR = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html"
 
+# ------------------------------------------------------------------ 2026-12-19 CARF becomes law (Bill C-31, Royal Assent 16 December 2026)
+# Update post, CARF set page 2 (BRIEF-6, batch 1). Facts checked 19 December 2026 against LEGISinfo for C-31 (45-1), the
+# royal assent text on parl.ca (S.C. 2026, c. 33; clause 99 adds Part XXI, ss. 296 to 303 of the ITA), the Library of
+# Parliament legislative summary (29 May 2026) and the five CRA CARF pages (page details dated 2026-12-17 and 2026-12-18,
+# read in the browser pane; canada.ca blocks scripts). The "what to do now" steps are ours and are labelled as such.
+CARF2_LEGISINFO = "https://www.parl.ca/legisinfo/en/bill/45-1/c-31"
+CARF2_C31 = "https://www.parl.ca/documentviewer/en/45-1/bill/C-31/royal-assent"
+CARF2_LOP = "https://lop.parl.ca/en/researchpublications/legislativesummaries/451c31E"
+CARF2_CRA = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html"
+CARF2_CRA_WHAT = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html"
+CARF2_CRA_WHO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html"
+CARF2_CRA_INFO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html"
+CARF2_CRA_FILE = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html"
+
+POSTS["carf-law-bill-c-31-crypto-platforms.html"] = dict(
+    checked="19 December 2026",
+    title="CARF Is Now Law: Bill C-31 and Crypto Platforms | AML Canada",
+    desc="Bill C-31 received Royal Assent on 16 December 2026 and put crypto-asset reporting (CARF) into the Income Tax Act. Dates and first steps for platforms.",
+    crumb="CARF is now law",
+    h1="CARF is now law: what Bill C-31 means for crypto platforms",
+    lede="The Crypto-Asset Reporting Framework (CARF) became Canadian law when Bill C-31 received Royal Assent on 16 December 2026. Crypto exchanges, brokers, dealers and crypto ATM operators now have tax reporting and due diligence duties for 2027 onward, and the Canada Revenue Agency (CRA) updated its CARF pages the next day.",
+    label="Update · CRA",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    kind="update",
+    date="2026-12-19",
+    takeaways=["Bill C-31, the Budget 2025 Implementation Act, No. 2, received Royal Assent on 16 December 2026. It adds Part XXI to the Income Tax Act.",
+               "Part XXI applies from 2027. Users with a relationship as of 31 December 2026 must go through due diligence before 2028.",
+               "The first Part XXI return, for 2027, is due 1 May 2028. The CRA expects to publish guidance in early 2027."],
+    sections=[
+        ("what-changed", "What did Bill C-31 change for crypto platforms?", f"""          <p>Bill C-31 made CARF part of the Income Tax Act (ITA). <a href="{CARF2_LEGISINFO}" rel="noopener">LEGISinfo</a> records that the bill received Royal Assent on 16 December 2026 and became Statutes of Canada 2026, chapter 33. Its short title is the Budget 2025 Implementation Act, No. 2: it implements measures from the budget tabled on 4 November 2025.</p>
+          <p>CARF is one of many measures in the bill. In the <a href="{CARF2_C31}" rel="noopener">royal assent text</a>, clause 99(1) adds a new Part XXI, titled Crypto-Asset Reporting Framework, made up of sections 296 to 303. Clause 99(2) applies it to the 2027 and subsequent calendar years.</p>
+          <p>Clauses 91 to 97 of the same Act amend Part XIX of the ITA, where Canada's Common Reporting Standard (CRS) rules sit. The CRA says those changes broaden the CRS and limit duplicate reporting between the two frameworks.</p>"""),
+        ("cra-update", "What did the CRA publish after Royal Assent?", f"""          <p>The CRA updated its <a href="{CARF2_CRA}" rel="noopener">Crypto-Asset Reporting Framework page</a> on 17 December 2026 to confirm the new duties for reporting crypto-asset service providers (RCASPs), and said it will publish guidance and additional resources in early 2027. Its topic pages on who is affected, what information is shared and filing show dates of 17 and 18 December 2026. The CRA notes that the legislation and its published guidance prevail over these overview pages.</p>"""),
+        ("who", "Who has to report under CARF?", f"""          <p>An RCASP is any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers, according to the <a href="{CARF2_CRA_WHO}" rel="noopener">CRA's "who is affected" page</a>. The CRA's <a href="{CARF2_CRA_WHAT}" rel="noopener">"What is CARF" page</a> gives crypto-asset exchanges, brokers and dealers, and operators of crypto-asset ATMs as examples, and says the list is not exhaustive.</p>
+          <p>Section 297(1) applies the rules to an RCASP that is resident in Canada, organized in Canada with a duty to file tax returns or information returns here, a partnership managed from Canada, or carries on a business in Canada. Sections 297(3) to (7) relieve an RCASP of the Canadian requirements in some cases where it completes equivalent requirements in a partner jurisdiction, for example because it is resident, incorporated or managed there. One of these exceptions, for a substantially similar connection to a partner jurisdiction (section 297(7)), applies only if the RCASP notifies the CRA. The CRA says it does this by filing a Part XXI information return. Our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a> explains the definitions in more detail.</p>"""),
+        ("timeline", "What is the CARF timeline for crypto platforms?", f"""          <p>The first year of activity covered by CARF is 2027, and the first return is due 1 May 2028. The dates below come from Part XXI and the CRA's <a href="{CARF2_CRA_INFO}" rel="noopener">information shared</a> and <a href="{CARF2_CRA_FILE}" rel="noopener">filing</a> pages.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Date</th><th scope="col">What happens</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">16 December 2026</th><td>Bill C-31 receives Royal Assent</td><td>LEGISinfo</td></tr>
+              <tr><th scope="row">31 December 2026</th><td>Users with a relationship on this date are "preexisting crypto-asset users"</td><td>ITA s. 296(1)</td></tr>
+              <tr><th scope="row">1 January 2027</th><td>Part XXI applies. New users go through due diligence when the relationship is established</td><td>Clause 99(2); ITA s. 299(6)</td></tr>
+              <tr><th scope="row">Early 2027</th><td>CRA guidance and additional resources expected</td><td>CRA overview page</td></tr>
+              <tr><th scope="row">Before 2028</th><td>Due diligence on preexisting users must be complete</td><td>ITA s. 299(6)</td></tr>
+              <tr><th scope="row">1 May 2028</th><td>First Part XXI information return due, for the 2027 calendar year</td><td>CRA filing page</td></tr>
+              <tr><th scope="row">End of September 2028</th><td>Scheduled exchange of 2027 records with other jurisdictions</td><td>CRA filing page</td></tr>
+              <tr><th scope="row">Each year after</th><td>Return for the previous year due before 2 May</td><td>ITA s. 300(1)</td></tr>
+            </tbody>
+          </table></div>
+          <p>For users who were already customers on 31 December 2026, section 299(6) as enacted says due diligence must be done "before 2028", and the CRA's information page says the same.</p>"""),
+        ("duties", "What do RCASPs have to do under Part XXI?", f"""          <p>RCASPs must get a valid self-certification of tax residence from each crypto-asset user, check that it is reasonable against "any documentation collected under AML/KYC procedures" (section 299(2)), and report reportable users each year. Our guide to <a href="carf-self-certification.html">CARF self-certification</a> covers each step.</p>
+          <p>Section 298 lists the identity details and per-crypto-asset totals that go in the return, and section 300(2) requires electronic filing. The CRA says returns are XML files sent by Internet file transfer under an RZ program account of the CARF type, as our guide to the <a href="carf-part-xxi-information-return.html">Part XXI information return</a> explains. Section 301 requires records to be kept for at least six years.</p>
+          <p>The CRA says late filing costs a minimum of $100 and a maximum of $7,500. Section 303(3) sets a $500 penalty, for each failure, on a user who does not give their TIN when asked.</p>"""),
+        ("fintrac", "How does CARF connect to FINTRAC compliance?", f"""          <p>CARF is a tax regime run by the CRA, and it sits alongside your duties under the Proceeds of Crime (Money Laundering) and Terrorist Financing Act. It leans on the same client files: section 299 points to AML/KYC documentation for the reasonableness check, and section 299(5) lets an RCASP rely on AML/KYC information to identify an entity's controlling persons where those procedures are consistent with the 2012 FATF Recommendations.</p>
+          <p>For a crypto business registered with FINTRAC as a <a href="crypto-registration-canada.html">virtual currency dealer</a>, the KYC records behind its <a href="large-virtual-currency-transaction-report.html">large virtual currency transaction reports</a> and <a href="fintrac-travel-rule-ministerial-directives.html">travel rule</a> work are the records the CARF reasonableness check draws on. We compare the two sets of duties in <a href="carf-vs-fintrac-crypto-reporting.html">CARF vs FINTRAC</a>.</p>"""),
+        ("now", "What should crypto platforms do before 1 January 2027?", f"""          <p>Before 1 January 2027, a crypto platform should confirm whether it is an RCASP and add tax residence self-certification to onboarding. The list below is our suggestion, based on the dates in the Act, and CRA guidance expected in early 2027 may add detail.</p>
+          <ul>
+            <li>Decide whether your business is an RCASP and which of the four connections in section 297(1) it has to Canada.</li>
+            <li>Collect the self-certification from users who join on or after 1 January 2027.</li>
+            <li>List users with a relationship as of 31 December 2026 and plan how you will reach them before 2028.</li>
+            <li>Plan for the business number and RZ program account you will need before the first return in 2028.</li>
+          </ul>
+          <p>This post is general information about a new law. Check the CRA guidance due in early 2027 and get tax advice for your own situation.</p>"""),
+    ],
+    faqs=[("What is Bill C-31?", "Bill C-31 of the 45th Parliament, 1st session, is the Budget 2025 Implementation Act, No. 2. It implements measures from the budget tabled on 4 November 2025, and the Crypto-Asset Reporting Framework is one of its Income Tax Act changes."),
+          ("When is the first CARF return due?", "The first Part XXI information return covers 2027 and is due 1 May 2028, according to the CRA. Later returns are due before 2 May of each year, under section 300(1) of the Income Tax Act."),
+          ("Do existing customers need a self-certification by 1 January 2027?", "No. Section 299(6) gives RCASPs until before 2028 to complete due diligence on users whose relationship existed as of 31 December 2026. New users from 1 January 2027 are handled when the relationship is established.")],
+    sources=[("Parliament of Canada, LEGISinfo: C-31 (45-1), A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025", CARF2_LEGISINFO),
+             ("Bill C-31, royal assent text (S.C. 2026, c. 33), clause 99: Part XXI of the Income Tax Act", CARF2_C31),
+             ("Library of Parliament, Legislative Summary of Bill C-31 (29 May 2026)", CARF2_LOP),
+             ("Canada Revenue Agency, Crypto-Asset Reporting Framework (updated 17 December 2026)", CARF2_CRA),
+             ("Canada Revenue Agency, What is the Crypto-Asset Reporting Framework", CARF2_CRA_WHAT),
+             ("Canada Revenue Agency, CARF: Who is affected", CARF2_CRA_WHO),
+             ("Canada Revenue Agency, CARF: What information is shared", CARF2_CRA_INFO),
+             ("Canada Revenue Agency, CARF: Filing information returns", CARF2_CRA_FILE)],
+    related=["crypto-registration-canada.html", "large-virtual-currency-transaction-report.html", "fintrac-travel-rule-ministerial-directives.html"],
+)
+
+
 POSTS["bank-of-canada-post-quantum-cryptography-psp.html"] = dict(
     checked="18 December 2026",
     title="Bank of Canada Post-Quantum Cryptography Letter | AML Canada",
