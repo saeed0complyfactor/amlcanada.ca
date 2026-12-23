@@ -214,7 +214,7 @@ DEEP["outsourced-compliance-officer.html"] = dict(
           ("Which FINTRAC reports do you handle?", "Suspicious transaction reports, electronic funds transfer reports, large virtual currency transaction reports, large cash transaction reports, and listed person or entity property reports, whichever apply to your business."),
           ("Do you work with foreign money services businesses?", "Yes. We work with businesses based outside Canada that serve people in Canada."),
           ("Can we start small?", "Yes. Start with 10 hours a month, and add further 10-hour blocks when your volumes grow."),
-          ("Is a fractional compliance officer the same as an outsourced one?", "In practice, yes. \"Fractional\" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow."),
+          ("Is a fractional compliance officer (or fractional CAMLO) the same as an outsourced one?", "In practice, yes. \"Fractional\" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow."),
           ("Can we outsource all of our AML compliance?", "You can outsource the compliance officer role and most of the day-to-day work, such as onboarding reviews, FINTRAC reporting, policies and risk assessments. Your business stays the reporting entity, and your senior management remains accountable for the program. At the start we agree in writing who signs off on reports, policy changes and client decisions.")],
     related=["compliance-programs.html", "msb-registration.html", "effectiveness-reviews.html"],
 )
@@ -710,7 +710,7 @@ DEEP["rpaa-registration.html"] = dict(
           <p>Banks and some other institutions are excluded, and some activities fall outside the Act, so we confirm where you stand before preparing anything. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through the test, and our <a href="rpaa-registration-guide.html">step-by-step guide to applying for RPAA registration</a> covers the application itself.</p>"""),
         ("fees", "What it costs", """          <p>Our fee is a fixed US$3,500. The Bank's one-time, non-refundable application fee was CA$2,500 when it was introduced in November 2024 and is indexed to inflation each January, so we confirm the current amount before you apply.</p>
           <p>The Bank also plans to charge registered PSPs annual assessment fees to recover its supervision costs. It isn't charging them yet and will start once the cost-recovery regulations are finalized.</p>"""),
-        ("process", "How we handle your application", """          <ol>
+        ("process", "How we handle your RPAA application", """          <ol>
             <li><strong>Assessment.</strong> Which of your activities are retail payment activities, and whether you need FINTRAC registration as well.</li>
             <li><strong>Preparation.</strong> Your business, ownership, payment activities, agents, mandataries and third-party providers, gathered and checked.</li>
             <li><strong>Application.</strong> Completed in PSP Connect, the Bank of Canada's online portal, and submitted with the application fee.</li>

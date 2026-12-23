@@ -132,7 +132,7 @@ The titles differ by country and by firm. In the UK and Europe the role is usual
 
 **Can we start small?** Yes. Start with 10 hours a month, and add further 10-hour blocks when your volumes grow.
 
-**Is a fractional compliance officer the same as an outsourced one?** In practice, yes. "Fractional" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow.
+**Is a fractional compliance officer (or fractional CAMLO) the same as an outsourced one?** In practice, yes. "Fractional" usually means a part-time compliance officer from outside your business who is paid for the hours used. Our service works that way: US$1,500 per month for 10 hours, with more hours added as your volumes grow.
 
 **Can we outsource all of our AML compliance?** You can outsource the compliance officer role and most of the day-to-day work, such as onboarding reviews, FINTRAC reporting, policies and risk assessments. Your business stays the reporting entity, and your senior management remains accountable for the program. At the start we agree in writing who signs off on reports, policy changes and client decisions.
 
@@ -821,7 +821,7 @@ Our fee is a fixed US$3,500. The Bank's one-time, non-refundable application fee
 
 The Bank also plans to charge registered PSPs annual assessment fees to recover its supervision costs. It isn't charging them yet and will start once the cost-recovery regulations are finalized.
 
-### How we handle your application
+### How we handle your RPAA application
 
 - **Assessment.** Which of your activities are retail payment activities, and whether you need FINTRAC registration as well.
 
@@ -6720,7 +6720,7 @@ As of 26 November 2026, an Alberta apostille costs CA$25 per document. You make 
 
 The [eServices rules](https://eservices.alberta.ca/certificates-of-apostille.html) say a missing receipt will delay the request, and an overpayment is refunded in the form of payment you used. Global Affairs Canada charges no fee for the documents it handles, as its [requirements page](https://international.canada.ca/en/global-affairs/services/document-authentication/requirements) states. Notary, courier and translation costs are separate.
 
-### How to send an Alberta apostille request
+### How to send the Alberta apostille request form
 
 Alberta's process has three steps: gather your documents, pay online, and mail everything with the receipt. This checklist puts every instruction from [Alberta's page](https://www.alberta.ca/document-authentication-other-jurisdictions-countries) and the request form in order:
 
