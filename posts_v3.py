@@ -23,6 +23,116 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-23 FINTRAC penalty: HomeLife Miracle Realty Ltd.
+# Update post (scheduled news task). Facts checked 23 December 2026 against the FINTRAC public notice and news release of
+# 22 December 2026, the notices for Century 21 Heritage Group Ltd. and Norwich Real Estate Services Inc., FINTRAC's STR
+# guidance, real estate and MSB indicators, assessment manual (STR 1, 5 to 7), STR harm guide (former policy), self-declaration
+# and reviews and appeals pages. The "what to check" column and the self-check are ours and are labelled as such.
+HLM_NOTICE = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-12-22-eng"
+HLM_NR = "https://fintrac-canafe.canada.ca/new-neuf/nr/2026-12-22-eng"
+HLM_C21 = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-10-eng"
+HLM_NORWICH = "https://fintrac-canafe.canada.ca/pen/amps/pen-2023-10-27-eng"
+HLM_RE_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/indicators-indicateurs/real_mltf-eng"
+HLM_MSB_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/indicators-indicateurs/msb_mltf-eng"
+HLM_RE = "https://fintrac-canafe.canada.ca/re-ed/real-eng"
+HLM_CAM = "https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/cam/cams-eng"
+HLM_HARM = "https://fintrac-canafe.canada.ca/pen/guides/str-eng"
+HLM_LIST = "https://fintrac-canafe.canada.ca/pen/4-eng"
+HLM_POL = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng"
+HLM_VSD = "https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/vsdonc/1-eng"
+HLM_APPEAL = "https://fintrac-canafe.canada.ca/raa-rea/1-eng"
+
+POSTS["fintrac-penalty-homelife-miracle-suspicious-transaction-report.html"] = dict(
+    checked="23 December 2026",
+    title="FINTRAC Penalizes HomeLife Miracle $156,750: STR Lessons | AML Canada",
+    desc="FINTRAC penalized HomeLife Miracle Realty $156,750, finding it failed to submit a suspicious transaction report. The appeal, the red flags and MSB lessons.",
+    crumb="HomeLife Miracle penalty",
+    h1="FINTRAC penalizes HomeLife Miracle Realty $156,750 over an unreported suspicious transaction",
+    lede="FINTRAC imposed a $156,750 administrative monetary penalty on HomeLife Miracle Realty Ltd., an Ontario real estate brokerage, for one violation: failing to submit a suspicious transaction report on a home purchase. The brokerage has appealed to the Federal Court. The suspicious transaction rule is the same one that applies to money services businesses (MSBs), and FINTRAC's notice lists the red flags it relied on.",
+    label="Update · Penalties",
+    service="outsourced-compliance-officer.html",
+    also=["compliance-programs.html"],
+    kind="update",
+    date="2026-12-23",
+    takeaways=["The $156,750 penalty is for one very serious violation of section 7 of the Act, tied to one real estate purchase. HomeLife Miracle has appealed.",
+               "FINTRAC listed five sets of indicators, including two business accounts funding a residential deposit and media or police links to criminal activity.",
+               "Three of the five also appear in FINTRAC's indicators for MSBs.",
+               "There is no dollar threshold for a suspicious transaction report. It is due as soon as practicable once you have reasonable grounds to suspect."],
+    sections=[
+        ("summary", "What did FINTRAC find?", f"""          <p>FINTRAC found that HomeLife Miracle Realty Ltd. did not submit a suspicious transaction report (STR) on a client's real estate purchase when it had reasonable grounds to suspect a money laundering or terrorist financing offence. The <a href="{HLM_NOTICE}" rel="noopener">public notice</a> and <a href="{HLM_NR}" rel="noopener">news release</a> are dated 22 December 2026. The brokerage represented the client, and the violation was found during a compliance examination.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Item</th><th scope="col">What the notice says</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Business</th><td>HomeLife Miracle Realty Ltd., a real estate brokerage with locations in Toronto, Brampton, Mississauga, Scarborough and Cambridge, Ontario</td></tr>
+              <tr><th scope="row">Penalty</th><td>$156,750, imposed on 16 September 2026</td></tr>
+              <tr><th scope="row">Violation</th><td>Failure to submit suspicious transaction reports (Act, section 7)</td></tr>
+              <tr><th scope="row">Class</th><td>Very serious</td></tr>
+              <tr><th scope="row">Status</th><td>Appealed to the Federal Court</td></tr>
+            </tbody>
+          </table></div>
+          <p>The notice does not give the value of the purchase, the examination period or the steps used to calculate the penalty. These are FINTRAC's findings. The notice says the brokerage has appealed and does not report an outcome.</p>"""),
+        ("indicators", "Which red flags did FINTRAC list?", f"""          <p>FINTRAC said "numerous" indicators were present in the purchase and listed five. Three of them also appear in <a href="{HLM_MSB_IND}" rel="noopener">FINTRAC's indicators for MSBs</a>, so an MSB could see similar warning signs in a remittance or currency exchange. The last column is our suggestion.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Indicator in the notice</th><th scope="col">In the MSB indicators?</th><th scope="col">What an MSB can check</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Two business accounts funded the deposit on a residential property</th><td>No direct match</td><td>Whether the account paying you belongs to the client, and why a company is paying for something personal</td></tr>
+              <tr><th scope="row">Client's identity could not be confirmed, or there were questions about it</th><td>Yes</td><td>Whether the identity questions on file were resolved before the transaction went ahead</td></tr>
+              <tr><th scope="row">Persons or entities identified by the media, law enforcement or intelligence agencies as linked to criminal activities</th><td>Yes</td><td>Whether name screening includes news and police releases, and who reviews a match</td></tr>
+              <tr><th scope="row">Insufficient explanation for the source of funds, or third parties or legal entities used to obscure ownership</th><td>Yes, as two separate indicators</td><td>Whether the explanation is recorded and fits the client's occupation or business</td></tr>
+              <tr><th scope="row">Real estate professionals, lawyers or notaries used, wittingly or unwittingly, to accept false information in a real estate deal or mortgage</th><td>No direct match, though the MSB list has related indicators on gatekeepers such as lawyers</td><td>Whether documents supplied through an intermediary agree with what the client told you</td></tr>
+            </tbody>
+          </table></div>
+          <p>FINTRAC's <a href="{HLM_RE_IND}" rel="noopener">real estate indicators</a> include a related example for agents and developers: a client who buys personal use property through their company when that does not fit the client's ordinary business practice.</p>"""),
+        ("threshold", "When do red flags become a reportable transaction?", f"""          <p>You must report once the facts, context and indicators, taken together, give you reasonable grounds to suspect that the transaction is related to money laundering or terrorist financing. FINTRAC's <a href="{F_STR}" rel="noopener">STR guidance</a> describes this as a step above simple suspicion: there is a possibility that an offence has occurred, and you do not have to prove it or verify the facts behind your suspicion.</p>
+          <p>The guidance also offers a practical test. Another person with similar knowledge, experience or training should be likely to reach the same conclusion from the same information. In this case FINTRAC concluded that the indicators present gave the brokerage reasonable grounds to suspect.</p>
+          <p>No dollar threshold applies, and attempted transactions count. The report is due as soon as practicable after you complete the measures that led you to the threshold. FINTRAC says you must treat it as a priority, and that a longer delay needs a better explanation. Our guide on <a href="how-to-file-str-fintrac.html">how to file an STR</a> covers the form and the narrative.</p>"""),
+        ("comparison", "How does this compare with other brokerage penalties?", f"""          <p>In two earlier notices, FINTRAC also penalized a brokerage for a single violation involving one suspicious transaction report that was not submitted. The amounts were similar. The status column follows <a href="{HLM_LIST}" rel="noopener">FINTRAC's public list of penalties</a> on 23 December 2026.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Brokerage</th><th scope="col">Imposed</th><th scope="col">Penalty</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">HomeLife Miracle Realty Ltd. (Ontario)</th><td>16 September 2026</td><td>$156,750</td><td>Appealed</td></tr>
+              <tr><th scope="row"><a href="{HLM_C21}" rel="noopener">Century 21 Heritage Group Ltd.</a> (Ontario)</th><td>10 December 2025</td><td>$148,912.50</td><td>Appealed</td></tr>
+              <tr><th scope="row"><a href="{HLM_NORWICH}" rel="noopener">Norwich Real Estate Services Inc.</a>, also operating as RE/MAX Kelowna (British Columbia)</th><td>28 August 2023</td><td>$156,750</td><td>Appealed</td></tr>
+            </tbody>
+          </table></div>
+          <p>FINTRAC's <a href="{HLM_HARM}" rel="noopener">harm guide for STR violations</a>, which belongs to the policy for violations before 26 March 2026, gives context for the size of these penalties. It starts at $500,000 per unreported transaction when no earlier report was made about the client, or $250,000 when a similar one was. Each major mitigating factor takes off $75,000 and each minor one $25,000. Compliance history and the non-punitive purpose of penalties are assessed in a separate step. The HomeLife Miracle notice does not say which policy applied or how the figure was reached.</p>
+          <p>For violations on or after 26 March 2026, the maximum for a very serious violation by an entity is <a href="{HLM_POL}" rel="noopener">$20 million</a>. Our guides to <a href="fintrac-penalties-amps.html">FINTRAC penalties</a> and <a href="fintrac-penalty-calculation.html">how they are calculated</a> set out both sets of rules.</p>"""),
+        ("examination", "How does FINTRAC test for missed reports?", f"""          <p>Examiners look for transactions you did not report as well as those you did. FINTRAC's <a href="{HLM_CAM}" rel="noopener">assessment manual</a> says that if examiners find transactions reflecting money laundering indicators in your client and transaction records, they will look at what you did about them and whether it was reasonable.</p>
+          <p>The manual also covers public information such as police news releases and mainstream news. FINTRAC checks whether you take reasonable steps when you find something of interest about a client, and will ask why you did not act on it.</p>
+          <p>If your policies came from an industry group or a consultant, FINTRAC verifies that you adapted them to your business, including the monitoring procedures. Our <a href="fintrac-examination-preparation.html">examination preparation guide</a> lists the records to have ready.</p>"""),
+        ("checklist", "A self-check for MSBs and other reporting entities", f"""          <p>These steps are our suggestions, based on the notice and FINTRAC's guidance.</p>
+          <ul>
+            <li>Pull a sample of files where the payer was a company and the purpose was personal, and read the recorded explanation.</li>
+            <li>Search your files for unresolved identity questions and confirm that someone reviewed the related transactions.</li>
+            <li>Look at files with two or more indicators and no STR. Each should hold a dated note of what was checked, the decision and the reason.</li>
+            <li>Confirm that your <a href="compliance-programs.html">compliance program</a> says who receives an internal referral and how quickly it is reviewed.</li>
+            <li>Add the indicators in this notice to your next <a href="fintrac-training-requirements.html">training session</a>.</li>
+          </ul>
+          <p>If you find a report that should have gone to FINTRAC, it still has to be submitted. FINTRAC encourages a written <a href="{HLM_VSD}" rel="noopener">voluntary self-declaration of non-compliance</a> with a plan to submit the outstanding reports. It says it will work with you to resolve an issue that is not a repeat of an earlier declaration, as long as you declare it before you are notified of an upcoming assessment. FINTRAC still considers the circumstances of each case when it decides how to respond.</p>
+          <p>A service provider, such as an <a href="outsourced-compliance-officer.html">outsourced compliance officer</a>, can submit reports for you, but the reporting entity stays legally responsible for them. This post is general information, not legal advice.</p>"""),
+    ],
+    faqs=[("How much was the HomeLife Miracle Realty FINTRAC penalty?", "FINTRAC imposed $156,750 on HomeLife Miracle Realty Ltd. on 16 September 2026 for one violation and published the notice on 22 December 2026. The brokerage has appealed the decision to the Federal Court."),
+          ("Can FINTRAC penalize a business for one missed suspicious transaction report?", "Yes. The HomeLife Miracle notice describes one unreported real estate purchase and one violation. Failing to submit a suspicious transaction report is classified as a very serious violation."),
+          ("Do real estate agents have to file suspicious transaction reports themselves?", "Yes, the duty applies to both the sales representative and the broker. FINTRAC says most other requirements fall on the broker when a sales representative acts on the broker's behalf. An employee does not need to file a duplicate when the employer is actively reporting, but is expected to report if they believe the employer has not submitted a required report."),
+          ("How long does a business have to appeal a FINTRAC penalty?", "You can appeal to the Federal Court within 30 days after the Director's decision is served, or within a longer period the Court allows. A penalty for a minor violation generally cannot be appealed.")],
+    sources=[("FINTRAC, Administrative monetary penalty on HomeLife Miracle Realty Ltd.", HLM_NOTICE),
+             ("FINTRAC, News release: FINTRAC imposes an administrative monetary penalty on HomeLife Miracle Realty Ltd.", HLM_NR),
+             ("FINTRAC, Administrative monetary penalty on Century 21 Heritage Group Ltd.", HLM_C21),
+             ("FINTRAC, Administrative monetary penalty imposed on Norwich Real Estate Services Inc.", HLM_NORWICH),
+             ("FINTRAC, Public notice of administrative monetary penalties", HLM_LIST),
+             ("FINTRAC, Reporting suspicious transactions to FINTRAC", F_STR),
+             ("FINTRAC, Money laundering and terrorist financing indicators: real estate", HLM_RE_IND),
+             ("FINTRAC, Money laundering and terrorist financing indicators: money services businesses", HLM_MSB_IND),
+             ("FINTRAC, Real estate brokers or sales representatives, and real estate developers", HLM_RE),
+             ("FINTRAC assessment manual", HLM_CAM),
+             ("FINTRAC, Guide on harm done assessment for suspicious transaction reports violations", HLM_HARM),
+             ("FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026", HLM_POL),
+             ("FINTRAC, Voluntary self-declaration of non-compliance", HLM_VSD),
+             ("FINTRAC, Reviews and appeals", HLM_APPEAL),
+             ("Proceeds of Crime (Money Laundering) and Terrorist Financing Act", L_PCMLTFA)],
+    related=["how-to-file-str-fintrac.html", "fintrac-penalties-amps.html", "fintrac-penalty-necosmart-virtual-currency-msb.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-17 RPAA annual assessment fees (Bank of Canada Assessment of Fees Regulations)
 # Update post (scheduled news task). Facts checked 17 December 2026 against the Bank of Canada fee bulletin and the
 # supervisory policy "Fees for payment service providers" (both 16 December 2026; read in the browser pane, the site
