@@ -2392,6 +2392,152 @@ Sources: [FINTRAC, Administrative monetary penalty on HomeLife Miracle Realty Lt
 
 ---
 
+## Guide: How MSBs can avoid FINTRAC fines: lessons from Leede Financial and 12 MSB notices
+
+URL: https://amlcanada.ca/how-msbs-can-avoid-fintrac-fines.html
+
+MSBs can lower their risk of a FINTRAC fine by keeping policies and risk assessments that match the business, and by reporting suspicious transactions as soon as practicable. Those three areas account for the whole $163,762.50 penalty against Leede Financial Inc., announced on 23 December 2026. They also come up again and again in the 12 notices FINTRAC published about money services businesses (MSBs) between February 2025 and May 2026.
+
+**Key points:**
+- FINTRAC penalized Leede Financial $163,762.50 for unreported suspicious transactions, incomplete policies and an incomplete risk assessment.
+- In the 12 MSB notices we counted, policies and procedures were cited in 9, risk assessments in 8 and suspicious transaction reports in 5.
+- About 18% of the monitoring records FINTRAC sampled for 76 Leede clients had deficiencies, and client updates were backlogged.
+- Some MSBs were penalized for one violation only, such as an outdated registration or documents not sent for an examination.
+
+### Why did FINTRAC fine Leede Financial?
+
+FINTRAC imposed a $163,762.50 administrative monetary penalty on Leede Financial Inc., a securities dealer headquartered in Calgary, for three violations found during a compliance examination. The penalty was imposed on 8 December 2026 and published on 23 December 2026. Leede has paid in full and the case is closed, according to the [public notice](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-12-23-eng) and [news release](https://fintrac-canafe.canada.ca/new-neuf/nr/2026-12-23-eng).
+
+| Violation | Class | What FINTRAC found |
+
+| Suspicious transactions not reported | Very serious | Multiple transactions with indicators such as activity out of line with the client's occupation, an unclear source of funds, and a spouse who was a high-risk client suspected of illegal activity |
+
+| Policies and procedures | Serious | Incomplete documents, and ongoing monitoring that did not follow them. About 18% of the records sampled for 76 clients had deficiencies |
+
+| Risk assessment | Serious | Geography was not fully evaluated. The assessment missed the risks of some business locations and did not cover where clients were located |
+
+Leede is not an MSB, but MSBs also have to report suspicious transactions, keep written policies and procedures, and assess their risks.
+
+### What do FINTRAC fines against MSBs cite most often?
+
+Policies and procedures come first. We read the 12 notices on [FINTRAC's public list](https://fintrac-canafe.canada.ca/pen/4-eng) that name an MSB or foreign MSB and were published from 6 February 2025 to 14 May 2026, and counted how many cite each type of violation. No MSB notice has been added since then, as of 23 December 2026.
+
+| Violation type | MSB notices citing it (of 12) | Also cited against Leede? |
+
+| Policies and procedures | 9 | Yes |
+
+| Risk assessment | 8 | Yes |
+
+| Large cash, large virtual currency or electronic funds transfer reports | 6 | No |
+
+| Suspicious transaction reports | 5 | Yes |
+
+| Registration, including changes not notified | 5 | No |
+
+| Ministerial directive on Iran | 3 | No |
+
+| Prescribed records | 3 | No |
+
+| Two-year effectiveness review | 3 | No |
+
+| Training program | 2 | No |
+
+| Documents not provided for an examination | 2 | No |
+
+One notice also cited enhanced measures for high-risk clients, and one cited the compliance officer appointment. A notice can cite several types, so the counts add up to more than 12. The penalties ranged from $24,750 to $176,960,190, and seven of the 12 are listed as appealed to the Federal Court.
+
+### How do you keep policies and risk assessments off the list?
+
+Make the documents describe your business, then do what they say. Several notices fault documents that were not tailored to the business or not followed:
+
+- [Necosmart](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-05-14-eng) required a review of 3 to 6 months of a client's activity for enhanced due diligence, but reviewed only one month in practice.
+
+- [Juba Express](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-11-eng) had a written risk assessment that was not tailored to its operations or updated over time.
+
+- [MP Technology Services](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-18-eng), a MoonPay subsidiary, had policies that were not tailored to Canadian legislation.
+
+FINTRAC's [compliance program guidance](https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/Guide4/4-eng) says that if an industry association or governing body gives you generic policies, you must tailor them to your business. Its [risk assessment guidance](https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/rba/rba-eng) covers both where your business operates and where your clients and their transactions are located. Both were gaps at Leede.
+
+As a practical check, list every branch, agent and corridor you serve and find each one in your risk assessment. Then pick one procedure, pull ten files and see whether staff followed it. Our guide to an [MSB risk assessment](https://amlcanada.ca/fintrac-risk-assessment-msb.html) goes through the factors.
+
+### How do you stop client reviews from falling behind?
+
+Set a review date for every business relationship and report the overdue ones to a senior officer each month. That is our suggestion. The rule behind it is that you must conduct ongoing monitoring periodically, based on your risk assessment, and FINTRAC [expects your procedures to state the frequency](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/omr-eng).
+
+Leede had a backlog of client information updates for its low-risk and medium-risk clients. FINTRAC said the backlog impaired Leede's ability to identify, assess and respond to changes in client risk on a timely basis. The deficient records were missing items an MSB can test for in its own files:
+
+- the purpose and intended nature of the business relationship
+
+- updated client information
+
+- an updated risk reassessment
+
+- politically exposed person or head of international organization determinations
+
+### How do you avoid missing a suspicious transaction report?
+
+Connect what you know about related clients, and send every red flag to someone who records a decision. That is our suggestion, based on the notices. At Leede, one indicator was the client's spouse, who was rated high risk. FINTRAC also pointed to the timing, pattern and large value of transactions before and after adverse media about the spouse.
+
+Declined transactions count too. MP Technology Services gave FINTRAC a list of 261 attempted transactions it had declined because of red flags, and FINTRAC identified 4 that should have been reported. The threshold is reasonable grounds to suspect, for completed and attempted transactions alike.
+
+Check the deadline in your own procedures. Juba Express's policies allowed 30 days to file after reaching the threshold, while [the requirement](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng) is as soon as practicable. Our guide on [how to file an STR](https://amlcanada.ca/how-to-file-str-fintrac.html) covers the form and narrative.
+
+### Which small misses can lead to a fine on their own?
+
+Three of the 12 notices rest on a single violation, and none of the three was about a missed suspicious transaction.
+
+| MSB | Penalty | The single violation | What to check |
+
+| TreasureMeta Corporation | $24,750 | Did not update its legal name and address on its registration within 30 days | Compare your registration with your corporate records, branches, agents and services |
+
+| MSBG International Holdings | $24,750 | Policies did not set out the steps for submitting reports to FINTRAC | Confirm each report type you may have to file has a written procedure |
+
+| Cash Shop #27 | $33,000 | Did not provide any of the documents FINTRAC requested for an examination | Assign someone to send FINTRAC every requested document by the date in its notice |
+
+Records you are required to keep must be produced [within 30 days of a request](https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/05-2005/4-eng) by an authorized FINTRAC officer. An examination notice can also set its own date for documents, as it did for Cash Shop #27. The "what to check" column is our suggestion.
+
+### FINTRAC fines: a checklist for MSBs
+
+These checks are ours, based on the notices above.
+
+- Match your [MSB registration](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng) to your current name, address, branches, agents and services.
+
+- Confirm the risk assessment covers every location, client region, product and delivery channel.
+
+- Test ten client files against your own monitoring procedure and record the result.
+
+- List overdue client reviews and set a date to clear them.
+
+- Review declined transactions and closed alerts for suspicious transaction reports that were not filed.
+
+- Test transactions within 24 hours that add up to $10,000 or more under the [24-hour rule](https://amlcanada.ca/fintrac-24-hour-rule.html).
+
+- Search for transactions to or from Iran and confirm how the ministerial directive was applied.
+
+- Check that your last [effectiveness review](https://amlcanada.ca/fintrac-effectiveness-review-checklist.html) records its scope, period, test results and follow-up.
+
+### What should you do if you find a gap?
+
+Submit any outstanding reports and fix the cause without delay. FINTRAC strongly encourages a written [voluntary self-declaration of non-compliance](https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/vsdonc/1-eng), with a plan and timelines for corrective action. It says it will work with you to resolve the issue if it does not repeat an earlier declaration and you declare it before you are notified of an upcoming assessment. It still decides each case on its circumstances.
+
+Old findings matter as well. In the [Crystal Currency Exchange](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-29-eng) notice, FINTRAC said it saw no improvement in the compliance program between its 2017 and 2022 examinations. Compliance history is one of the [factors in setting a penalty](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng). For violations on or after 26 March 2026, the maximum for a single very serious violation is $20 million for an entity and $4 million for an individual, and our guide to [FINTRAC penalties](https://amlcanada.ca/fintrac-penalties-amps.html) explains the process.
+
+No checklist can guarantee that FINTRAC will not issue a penalty. This post is general information, not legal advice.
+
+### Questions
+
+**What is the most common reason MSBs are fined by FINTRAC?** Incomplete or unapplied compliance policies and procedures. They were cited in 9 of the 12 MSB notices FINTRAC published from 6 February 2025 to 14 May 2026, by our count. Risk assessment violations were cited in 8.
+
+**How much was the Leede Financial FINTRAC penalty?** $163,762.50, imposed on 8 December 2026 for three violations and published on 23 December 2026. Leede Financial is a securities dealer headquartered in Calgary. It has paid the penalty in full and the case is closed.
+
+**Can FINTRAC fine an MSB for not updating its registration?** Yes. TreasureMeta Corporation, registered as Cappo FX Inc., was penalized $24,750 for one violation: it did not update its legal name and address within 30 days.
+
+**Does self-declaring to FINTRAC prevent a fine?** There is no guarantee. FINTRAC says it will work with you to resolve an issue that does not repeat an earlier declaration and that you declare before being notified of an upcoming assessment. It considers the circumstances of each case when deciding what to do.
+
+Sources: [FINTRAC, Administrative monetary penalty on Leede Financial Inc.](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-12-23-eng); [FINTRAC, News release: FINTRAC imposes an administrative monetary penalty on Leede Financial Inc.](https://fintrac-canafe.canada.ca/new-neuf/nr/2026-12-23-eng); [FINTRAC, Public notice of administrative monetary penalties](https://fintrac-canafe.canada.ca/pen/4-eng); [FINTRAC, Notice: 13010431 Canada Inc. (Necosmart)](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-05-14-eng); [FINTRAC, Notice: Commerciale I.C. - Pacific Inc.](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-05-eng); [FINTRAC, Notice: TreasureMeta Corporation](https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-05-1-eng); [FINTRAC, Notice: MP Technology Services Ltd.](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-18-eng); [FINTRAC, Notice: Juba Express Inc.](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-11-eng); [FINTRAC, Notice: 2294235 Ontario Inc. (Global Currency Exchange)](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-02-eng); [FINTRAC, Notice: Xeltox Enterprises Ltd. (Cryptomus)](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng); [FINTRAC, Notice: Peken Global Limited (KuCoin)](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-09-25-eng); [FINTRAC, Notice: Crystal Currency Exchange Inc.](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-29-eng); [FINTRAC, Notice: Marouf Management Inc.](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-13-eng); [FINTRAC, Notice: MSBG International Holdings Ltd.](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-02-25-eng); [FINTRAC, Notice: 2147353 Ontario Inc. (Cash Shop #27)](https://fintrac-canafe.canada.ca/pen/amps/pen-2025-02-06-eng); [FINTRAC, Compliance program requirements](https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/Guide4/4-eng); [FINTRAC, Risk assessment guidance](https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/rba/rba-eng); [FINTRAC, Ongoing monitoring requirements](https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/omr-eng); [FINTRAC, Reporting suspicious transactions to FINTRAC](https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng); [FINTRAC examinations: what to expect](https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/05-2005/4-eng); [FINTRAC, Update or renew your MSB registration](https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng); [FINTRAC, Voluntary self-declaration of non-compliance](https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/vsdonc/1-eng); [FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026](https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng). Checked 23 December 2026.
+
+---
+
 ## Guide: CARF vs FINTRAC: how crypto reporting duties compare
 
 URL: https://amlcanada.ca/carf-vs-fintrac-crypto-reporting.html

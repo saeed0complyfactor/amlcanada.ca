@@ -23,6 +23,150 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-23 How MSBs can avoid FINTRAC fines (Leede Financial penalty)
+# Update post (owner request). Facts checked 23 December 2026 against the Leede Financial Inc. public notice and news release
+# of 23 December 2026 and the 12 public notices naming an MSB or foreign MSB that FINTRAC published from 6 February 2025 to
+# 14 May 2026. The tally is our own count of the violations listed in those notices. The steps are ours and labelled as such.
+AVF_NOTICE = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-12-23-eng"
+AVF_NR = "https://fintrac-canafe.canada.ca/new-neuf/nr/2026-12-23-eng"
+AVF_LIST = "https://fintrac-canafe.canada.ca/pen/4-eng"
+AVF_POL = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng"
+AVF_OMR = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/omr-eng"
+AVF_RBA = "https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/rba/rba-eng"
+AVF_EXAM = "https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/05-2005/4-eng"
+AVF_VSD = "https://fintrac-canafe.canada.ca/guidance-directives/exam-examen/vsdonc/1-eng"
+AVF_UPD = "https://fintrac-canafe.canada.ca/msb-esm/register-inscrire/respond-eng"
+AVF_NECO = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-05-14-eng"
+AVF_ICP = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-05-eng"
+AVF_TM = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-05-1-eng"
+AVF_MP = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-18-eng"
+AVF_JUBA = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-11-eng"
+AVF_GCE = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-02-eng"
+AVF_XEL = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng"
+AVF_KU = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-09-25-eng"
+AVF_CRY = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-29-eng"
+AVF_MAR = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-13-eng"
+AVF_MSBG = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-02-25-eng"
+AVF_CASH = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-02-06-eng"
+
+POSTS["how-msbs-can-avoid-fintrac-fines.html"] = dict(
+    checked="23 December 2026",
+    title="How MSBs Can Avoid FINTRAC Fines: 2026 Lessons | AML Canada",
+    desc="How MSBs can avoid FINTRAC fines: what the $163,762.50 Leede Financial penalty and 12 recent MSB notices cite most often, and what to check in your files.",
+    crumb="How MSBs can avoid fines",
+    h1="How MSBs can avoid FINTRAC fines: lessons from Leede Financial and 12 MSB notices",
+    lede="MSBs can lower their risk of a FINTRAC fine by keeping policies and risk assessments that match the business, and by reporting suspicious transactions as soon as practicable. Those three areas account for the whole $163,762.50 penalty against Leede Financial Inc., announced on 23 December 2026. They also come up again and again in the 12 notices FINTRAC published about money services businesses (MSBs) between February 2025 and May 2026.",
+    label="Update · Penalties",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html", "effectiveness-reviews.html"],
+    kind="update",
+    date="2026-12-23",
+    takeaways=["FINTRAC penalized Leede Financial $163,762.50 for unreported suspicious transactions, incomplete policies and an incomplete risk assessment.",
+               "In the 12 MSB notices we counted, policies and procedures were cited in 9, risk assessments in 8 and suspicious transaction reports in 5.",
+               "About 18% of the monitoring records FINTRAC sampled for 76 Leede clients had deficiencies, and client updates were backlogged.",
+               "Some MSBs were penalized for one violation only, such as an outdated registration or documents not sent for an examination."],
+    sections=[
+        ("leede", "Why did FINTRAC fine Leede Financial?", f"""          <p>FINTRAC imposed a $163,762.50 administrative monetary penalty on Leede Financial Inc., a securities dealer headquartered in Calgary, for three violations found during a compliance examination. The penalty was imposed on 8 December 2026 and published on 23 December 2026. Leede has paid in full and the case is closed, according to the <a href="{AVF_NOTICE}" rel="noopener">public notice</a> and <a href="{AVF_NR}" rel="noopener">news release</a>.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Violation</th><th scope="col">Class</th><th scope="col">What FINTRAC found</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Suspicious transactions not reported</th><td>Very serious</td><td>Multiple transactions with indicators such as activity out of line with the client's occupation, an unclear source of funds, and a spouse who was a high-risk client suspected of illegal activity</td></tr>
+              <tr><th scope="row">Policies and procedures</th><td>Serious</td><td>Incomplete documents, and ongoing monitoring that did not follow them. About 18% of the records sampled for 76 clients had deficiencies</td></tr>
+              <tr><th scope="row">Risk assessment</th><td>Serious</td><td>Geography was not fully evaluated. The assessment missed the risks of some business locations and did not cover where clients were located</td></tr>
+            </tbody>
+          </table></div>
+          <p>Leede is not an MSB, but MSBs also have to report suspicious transactions, keep written policies and procedures, and assess their risks.</p>"""),
+        ("tally", "What do FINTRAC fines against MSBs cite most often?", f"""          <p>Policies and procedures come first. We read the 12 notices on <a href="{AVF_LIST}" rel="noopener">FINTRAC's public list</a> that name an MSB or foreign MSB and were published from 6 February 2025 to 14 May 2026, and counted how many cite each type of violation. No MSB notice has been added since then, as of 23 December 2026.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Violation type</th><th scope="col">MSB notices citing it (of 12)</th><th scope="col">Also cited against Leede?</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Policies and procedures</th><td>9</td><td>Yes</td></tr>
+              <tr><th scope="row">Risk assessment</th><td>8</td><td>Yes</td></tr>
+              <tr><th scope="row">Large cash, large virtual currency or electronic funds transfer reports</th><td>6</td><td>No</td></tr>
+              <tr><th scope="row">Suspicious transaction reports</th><td>5</td><td>Yes</td></tr>
+              <tr><th scope="row">Registration, including changes not notified</th><td>5</td><td>No</td></tr>
+              <tr><th scope="row">Ministerial directive on Iran</th><td>3</td><td>No</td></tr>
+              <tr><th scope="row">Prescribed records</th><td>3</td><td>No</td></tr>
+              <tr><th scope="row">Two-year effectiveness review</th><td>3</td><td>No</td></tr>
+              <tr><th scope="row">Training program</th><td>2</td><td>No</td></tr>
+              <tr><th scope="row">Documents not provided for an examination</th><td>2</td><td>No</td></tr>
+            </tbody>
+          </table></div>
+          <p>One notice also cited enhanced measures for high-risk clients, and one cited the compliance officer appointment. A notice can cite several types, so the counts add up to more than 12. The penalties ranged from $24,750 to $176,960,190, and seven of the 12 are listed as appealed to the Federal Court.</p>"""),
+        ("program", "How do you keep policies and risk assessments off the list?", f"""          <p>Make the documents describe your business, then do what they say. Several notices fault documents that were not tailored to the business or not followed:</p>
+          <ul>
+            <li><a href="{AVF_NECO}" rel="noopener">Necosmart</a> required a review of 3 to 6 months of a client's activity for enhanced due diligence, but reviewed only one month in practice.</li>
+            <li><a href="{AVF_JUBA}" rel="noopener">Juba Express</a> had a written risk assessment that was not tailored to its operations or updated over time.</li>
+            <li><a href="{AVF_MP}" rel="noopener">MP Technology Services</a>, a MoonPay subsidiary, had policies that were not tailored to Canadian legislation.</li>
+          </ul>
+          <p>FINTRAC's <a href="{F_G4}" rel="noopener">compliance program guidance</a> says that if an industry association or governing body gives you generic policies, you must tailor them to your business. Its <a href="{AVF_RBA}" rel="noopener">risk assessment guidance</a> covers both where your business operates and where your clients and their transactions are located. Both were gaps at Leede.</p>
+          <p>As a practical check, list every branch, agent and corridor you serve and find each one in your risk assessment. Then pick one procedure, pull ten files and see whether staff followed it. Our guide to an <a href="fintrac-risk-assessment-msb.html">MSB risk assessment</a> goes through the factors.</p>"""),
+        ("monitoring", "How do you stop client reviews from falling behind?", f"""          <p>Set a review date for every business relationship and report the overdue ones to a senior officer each month. That is our suggestion. The rule behind it is that you must conduct ongoing monitoring periodically, based on your risk assessment, and FINTRAC <a href="{AVF_OMR}" rel="noopener">expects your procedures to state the frequency</a>.</p>
+          <p>Leede had a backlog of client information updates for its low-risk and medium-risk clients. FINTRAC said the backlog impaired Leede's ability to identify, assess and respond to changes in client risk on a timely basis. The deficient records were missing items an MSB can test for in its own files:</p>
+          <ul>
+            <li>the purpose and intended nature of the business relationship</li>
+            <li>updated client information</li>
+            <li>an updated risk reassessment</li>
+            <li>politically exposed person or head of international organization determinations</li>
+          </ul>"""),
+        ("str", "How do you avoid missing a suspicious transaction report?", f"""          <p>Connect what you know about related clients, and send every red flag to someone who records a decision. That is our suggestion, based on the notices. At Leede, one indicator was the client's spouse, who was rated high risk. FINTRAC also pointed to the timing, pattern and large value of transactions before and after adverse media about the spouse.</p>
+          <p>Declined transactions count too. MP Technology Services gave FINTRAC a list of 261 attempted transactions it had declined because of red flags, and FINTRAC identified 4 that should have been reported. The threshold is reasonable grounds to suspect, for completed and attempted transactions alike.</p>
+          <p>Check the deadline in your own procedures. Juba Express's policies allowed 30 days to file after reaching the threshold, while <a href="{F_STR}" rel="noopener">the requirement</a> is as soon as practicable. Our guide on <a href="how-to-file-str-fintrac.html">how to file an STR</a> covers the form and narrative.</p>"""),
+        ("small", "Which small misses can lead to a fine on their own?", f"""          <p>Three of the 12 notices rest on a single violation, and none of the three was about a missed suspicious transaction.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">MSB</th><th scope="col">Penalty</th><th scope="col">The single violation</th><th scope="col">What to check</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="{AVF_TM}" rel="noopener">TreasureMeta Corporation</a></th><td>$24,750</td><td>Did not update its legal name and address on its registration within 30 days</td><td>Compare your registration with your corporate records, branches, agents and services</td></tr>
+              <tr><th scope="row"><a href="{AVF_MSBG}" rel="noopener">MSBG International Holdings</a></th><td>$24,750</td><td>Policies did not set out the steps for submitting reports to FINTRAC</td><td>Confirm each report type you may have to file has a written procedure</td></tr>
+              <tr><th scope="row"><a href="{AVF_CASH}" rel="noopener">Cash Shop #27</a></th><td>$33,000</td><td>Did not provide any of the documents FINTRAC requested for an examination</td><td>Assign someone to send FINTRAC every requested document by the date in its notice</td></tr>
+            </tbody>
+          </table></div>
+          <p>Records you are required to keep must be produced <a href="{AVF_EXAM}" rel="noopener">within 30 days of a request</a> by an authorized FINTRAC officer. An examination notice can also set its own date for documents, as it did for Cash Shop #27. The "what to check" column is our suggestion.</p>"""),
+        ("checklist", "FINTRAC fines: a checklist for MSBs", f"""          <p>These checks are ours, based on the notices above.</p>
+          <ol>
+            <li>Match your <a href="{AVF_UPD}" rel="noopener">MSB registration</a> to your current name, address, branches, agents and services.</li>
+            <li>Confirm the risk assessment covers every location, client region, product and delivery channel.</li>
+            <li>Test ten client files against your own monitoring procedure and record the result.</li>
+            <li>List overdue client reviews and set a date to clear them.</li>
+            <li>Review declined transactions and closed alerts for suspicious transaction reports that were not filed.</li>
+            <li>Test transactions within 24 hours that add up to $10,000 or more under the <a href="fintrac-24-hour-rule.html">24-hour rule</a>.</li>
+            <li>Search for transactions to or from Iran and confirm how the ministerial directive was applied.</li>
+            <li>Check that your last <a href="fintrac-effectiveness-review-checklist.html">effectiveness review</a> records its scope, period, test results and follow-up.</li>
+          </ol>"""),
+        ("found", "What should you do if you find a gap?", f"""          <p>Submit any outstanding reports and fix the cause without delay. FINTRAC strongly encourages a written <a href="{AVF_VSD}" rel="noopener">voluntary self-declaration of non-compliance</a>, with a plan and timelines for corrective action. It says it will work with you to resolve the issue if it does not repeat an earlier declaration and you declare it before you are notified of an upcoming assessment. It still decides each case on its circumstances.</p>
+          <p>Old findings matter as well. In the <a href="{AVF_CRY}" rel="noopener">Crystal Currency Exchange</a> notice, FINTRAC said it saw no improvement in the compliance program between its 2017 and 2022 examinations. Compliance history is one of the <a href="{AVF_POL}" rel="noopener">factors in setting a penalty</a>. For violations on or after 26 March 2026, the maximum for a single very serious violation is $20 million for an entity and $4 million for an individual, and our guide to <a href="fintrac-penalties-amps.html">FINTRAC penalties</a> explains the process.</p>
+          <p>No checklist can guarantee that FINTRAC will not issue a penalty. This post is general information, not legal advice.</p>"""),
+    ],
+    faqs=[("What is the most common reason MSBs are fined by FINTRAC?", "Incomplete or unapplied compliance policies and procedures. They were cited in 9 of the 12 MSB notices FINTRAC published from 6 February 2025 to 14 May 2026, by our count. Risk assessment violations were cited in 8."),
+          ("How much was the Leede Financial FINTRAC penalty?", "$163,762.50, imposed on 8 December 2026 for three violations and published on 23 December 2026. Leede Financial is a securities dealer headquartered in Calgary. It has paid the penalty in full and the case is closed."),
+          ("Can FINTRAC fine an MSB for not updating its registration?", "Yes. TreasureMeta Corporation, registered as Cappo FX Inc., was penalized $24,750 for one violation: it did not update its legal name and address within 30 days."),
+          ("Does self-declaring to FINTRAC prevent a fine?", "There is no guarantee. FINTRAC says it will work with you to resolve an issue that does not repeat an earlier declaration and that you declare before being notified of an upcoming assessment. It considers the circumstances of each case when deciding what to do.")],
+    sources=[("FINTRAC, Administrative monetary penalty on Leede Financial Inc.", AVF_NOTICE),
+             ("FINTRAC, News release: FINTRAC imposes an administrative monetary penalty on Leede Financial Inc.", AVF_NR),
+             ("FINTRAC, Public notice of administrative monetary penalties", AVF_LIST),
+             ("FINTRAC, Notice: 13010431 Canada Inc. (Necosmart)", AVF_NECO),
+             ("FINTRAC, Notice: Commerciale I.C. - Pacific Inc.", AVF_ICP),
+             ("FINTRAC, Notice: TreasureMeta Corporation", AVF_TM),
+             ("FINTRAC, Notice: MP Technology Services Ltd.", AVF_MP),
+             ("FINTRAC, Notice: Juba Express Inc.", AVF_JUBA),
+             ("FINTRAC, Notice: 2294235 Ontario Inc. (Global Currency Exchange)", AVF_GCE),
+             ("FINTRAC, Notice: Xeltox Enterprises Ltd. (Cryptomus)", AVF_XEL),
+             ("FINTRAC, Notice: Peken Global Limited (KuCoin)", AVF_KU),
+             ("FINTRAC, Notice: Crystal Currency Exchange Inc.", AVF_CRY),
+             ("FINTRAC, Notice: Marouf Management Inc.", AVF_MAR),
+             ("FINTRAC, Notice: MSBG International Holdings Ltd.", AVF_MSBG),
+             ("FINTRAC, Notice: 2147353 Ontario Inc. (Cash Shop #27)", AVF_CASH),
+             ("FINTRAC, Compliance program requirements", F_G4),
+             ("FINTRAC, Risk assessment guidance", AVF_RBA),
+             ("FINTRAC, Ongoing monitoring requirements", AVF_OMR),
+             ("FINTRAC, Reporting suspicious transactions to FINTRAC", F_STR),
+             ("FINTRAC examinations: what to expect", AVF_EXAM),
+             ("FINTRAC, Update or renew your MSB registration", AVF_UPD),
+             ("FINTRAC, Voluntary self-declaration of non-compliance", AVF_VSD),
+             ("FINTRAC, Administrative Monetary Penalties Policy: violations on or after March 26, 2026", AVF_POL)],
+    related=["fintrac-penalties-amps.html", "fintrac-examination-preparation.html", "fintrac-risk-assessment-msb.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-23 FINTRAC penalty: HomeLife Miracle Realty Ltd.
 # Update post (scheduled news task). Facts checked 23 December 2026 against the FINTRAC public notice and news release of
 # 22 December 2026, the notices for Century 21 Heritage Group Ltd. and Norwich Real Estate Services Inc., FINTRAC's STR
