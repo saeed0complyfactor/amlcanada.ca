@@ -23,6 +23,103 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-25 Proposed Stablecoin Regulations and the RPAA
+# Update post. Facts checked 25 December 2026 against the proposed Stablecoin Regulations and their regulatory impact
+# analysis statement (Canada Gazette, Part I, 24 October 2026), the Department of Finance stablecoin framework page,
+# FINTRAC's changes page, the royal assent texts of Bill C-15 (45-1, ss. 601 to 606) and Bill C-30 (43-2, RPAA s. 20), and
+# the RPAR as published in SOR/2023-229 (s. 15). The preparation steps are ours and labelled as such.
+SCR_GAZ = "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-24/html/reg1-eng.html"
+SCR_FIN = "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/canadas-stablecoin-framework.html"
+SCR_FCHG = "https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng"
+SCR_C15 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-15/royal-assent"
+SCR_C30 = "https://www.parl.ca/DocumentViewer/en/43-2/bill/C-30/royal-assent"
+SCR_OIC = "https://orders-in-council.canada.ca/attachment.php?attach=49376&lang=en&pc-number=2026-1165"
+SCR_RPAR = "https://gazette.gc.ca/rp-pr/p2/2023/2023-11-22/html/sor-dors229-eng.html"
+
+POSTS["stablecoin-regulations-canada-rpaa-psp.html"] = dict(
+    checked="25 December 2026",
+    title="Canada's Draft Stablecoin Regulations: RPAA Rules for PSPs | AML Canada",
+    desc="Canada's draft Stablecoin Regulations would bring wallets, platforms and processors that handle stablecoin payments under the RPAA, with a fall 2027 target.",
+    crumb="Draft Stablecoin Regulations",
+    h1="Canada's draft Stablecoin Regulations: what the RPAA changes mean for PSPs",
+    lede="Canada's draft Stablecoin Regulations would extend the Retail Payment Activities Act (RPAA) to payment service providers (PSPs) that perform payment functions in certain fiat-backed stablecoins. Unless exempt, those PSPs would have to be registered with the Bank of Canada, manage operational risk and safeguard the stablecoins they hold for end users. The 60-day comment period that opened on 24 October 2026 has now ended, and the government intends the rules to come into force in fall 2027.",
+    label="Update · RPAA",
+    service="rpaa-registration.html",
+    also=["rpaa-compliance-program.html"],
+    kind="update",
+    date="2026-12-25",
+    takeaways=["The draft would make a stablecoin a prescribed unit under the RPAA if its issuer is on the Bank of Canada's list, or is a financial institution under substantially similar law.",
+               "The Department of Finance estimates that 30 more PSPs would come into scope, including platforms with custodial wallets, software wallets and crypto payment processors.",
+               "PSPs that hold stablecoins for end users would get a new safeguarding option and would have to plan for the issuer's insolvency.",
+               "Issuers that are not financial institutions would register with the Bank of Canada under the Stablecoin Act. FINTRAC says issuers will also have to register as money services businesses."],
+    sections=[
+        ("status", "Are Canada's stablecoin rules in force?", f"""          <p>No. The Stablecoin Act received royal assent in March 2026 and is waiting for an order to bring it into force. The <a href="{SCR_GAZ}" rel="noopener">proposed Stablecoin Regulations</a> appeared in the Canada Gazette, Part I, on 24 October 2026. They would fill in the detail of the Act and amend the Retail Payment Activities Regulations (RPAR) at the same time.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Step</th><th scope="col">Timing</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stablecoin Act receives royal assent</th><td>March 2026</td></tr>
+              <tr><th scope="row">Draft regulations published for comment</th><td>24 October 2026, for 60 days</td></tr>
+              <tr><th scope="row">Final regulations in the Canada Gazette, Part II</th><td>No date given</td></tr>
+              <tr><th scope="row">Bank of Canada consults on its guidelines</th><td>After the final regulations are published and before they take effect</td></tr>
+              <tr><th scope="row">Act and regulations come into force</th><td>Intended for fall 2027, by order</td></tr>
+            </tbody>
+          </table></div>
+          <p>Everything below describes the draft, which can still change before the final version.</p>"""),
+        ("scope", "Which stablecoins would fall under the RPAA?", f"""          <p>The RPAA covers payment functions for electronic funds transfers in Canadian dollars, a foreign currency or a "unit that meets prescribed criteria". Draft section 1.1 of the RPAR would make a stablecoin that kind of unit. The stablecoin would have to be issued by one of these:</p>
+          <ul>
+            <li>an issuer on the list the Bank of Canada will keep under the Stablecoin Act</li>
+            <li>a financial institution subject to another federal law, or a provincial or foreign law, that is substantially similar to the Stablecoin Act's rules on matters such as yield, redemption, reserves and custodians</li>
+          </ul>
+          <p>Closed-loop stablecoins are left out. Holders can use these only to buy from a specific merchant or group of merchants, and only those merchants or an affiliate of the issuer can redeem them for fiat currency. The impact statement compares them to a gift card.</p>
+          <p>On our reading, a stablecoin whose issuer fits neither group would not be a prescribed unit. A PSP would therefore need to know who issues each stablecoin it supports and check that issuer's status. Bill C-43 would add a separate ban on using stablecoins from refused or prohibited issuers, which we cover in our post on <a href="bill-c-43-rpaa-pcmltfa-changes-psp-msb.html">Bill C-43's RPAA changes</a>.</p>"""),
+        ("who", "Which businesses would have to register as PSPs?", f"""          <p>The impact statement published with the draft estimates that 30 PSPs outside the RPAA today would come into scope. It names three kinds of business: crypto-asset trading platforms that provide custodial wallets, software wallets, and crypto payment processors. It puts the average cost at $5,071 a year for each PSP over 10 years.</p>
+          <p>More than 2,000 PSPs were already in scope as of July 2026. The statement expects no added cost for those that take up stablecoin payments, because they already meet comparable requirements for fiat.</p>
+          <p>Existing exemptions would continue. Prudentially regulated financial institutions stay outside the RPAA. So do payment functions that give effect to securities transactions performed by a business that is regulated, or exempted from regulation, under Canadian securities legislation. On our reading, a platform should assess its trading activity and its payment services separately, because that exemption covers an activity and may not cover the whole business.</p>
+          <p>Timing needs attention. The draft gives existing stablecoin issuers a transition period, but we found no similar period for PSPs that would be newly in scope. Section 23 of the RPAA requires a PSP to be registered before it performs any retail payment activity. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> covers the other tests, and the sixth payment function, which includes <a href="rpaa-digital-wallet-payment-function-in-force.html">maintaining an end user's private key</a>, has been in force <a href="{SCR_OIC}" rel="noopener">since 1 December 2026</a>.</p>"""),
+        ("safeguarding", "How would PSPs safeguard stablecoins?", f"""          <p>A PSP holds funds under the RPAA when it holds stablecoins on behalf of an end user or owes the end user those stablecoins. The impact statement says this includes digital wallet providers acting in a custodial role. The thing being safeguarded is the stablecoin itself. The reserve behind it is the issuer's responsibility.</p>
+          <p>Section 20 of the <a href="{SCR_C30}" rel="noopener">RPAA</a> sets out three options: a trust account, a prescribed account or manner, or a separate account backed by insurance or a guarantee. Draft section 13.1 of the RPAR would prescribe a manner for stablecoins, with four conditions:</p>
+          <ol>
+            <li>The stablecoins are held with an entity whose sole purpose is holding end-user funds.</li>
+            <li>That entity is a registered holder of the stablecoins on the distributed ledger, or similar technology, where they are recorded.</li>
+            <li>The entity and the rights to the funds would not form part of the PSP's assets if the PSP became insolvent.</li>
+            <li>A contract between the entity and the PSP ensures the funds do not belong to the PSP.</li>
+          </ol>
+          <p>The written framework would also have to explain how end users get their funds without delay if the stablecoin's issuer fails, including how the stablecoins would be redeemed in the reference currency. Starting to hold a new stablecoin would join the list of changes in <a href="{SCR_RPAR}" rel="noopener">RPAR section 15</a> that call for a framework review when they could materially affect safeguarding. Our guide to <a href="rpaa-safeguarding-end-user-funds.html">RPAA safeguarding</a> explains the current rules for fiat.</p>"""),
+        ("reporting", "What would change in RPAA reports and applications?", f"""          <p>The draft splits fiat and stablecoin activity in the data a PSP gives the Bank of Canada:</p>
+          <ul>
+            <li>Annual reports would show the average value of end-user funds held in stablecoins, and the number and value of stablecoin transfers, broken down by stablecoin.</li>
+            <li>Registration applications would state stablecoin transfer volumes and values, and the stablecoins in which the applicant holds or plans to hold end-user funds.</li>
+            <li>The stablecoin's issuer would be added to those a PSP must notify when an incident has a material impact on them. This relies on an RPAA amendment that also needs an order to take effect.</li>
+          </ul>
+          <p>One change reaches every applicant, including fiat-only PSPs. The information collected for national security review would expand to cover more detail on owners, directors, senior officers and creditors, such as dates of birth and home addresses.</p>"""),
+        ("issuers", "What would stablecoin issuers have to do?", f"""          <p>Issuers that are not financial institutions would register with the Bank of Canada under the Stablecoin Act. They would hold reserve assets worth at least as much as the outstanding stablecoins bought by people and businesses based in Canada, measured at the end of each day. They would redeem at par within three business days and charge no more than 1% of the redeemed amount. Paying interest or yield for holding the stablecoin would be prohibited. Penalties would run up to $1,000,000 for a serious violation and $10,000,000 for a very serious one.</p>
+          <p>A business already issuing on the day before the Act takes effect would have 30 days to apply for registration and could keep issuing while its application is decided.</p>
+          <p>Issuers would also have duties to FINTRAC. FINTRAC's <a href="{SCR_FCHG}" rel="noopener">list of upcoming changes</a> says they will have to register as money services businesses (MSBs) dealing in virtual currency, and the <a href="{SCR_FIN}" rel="noopener">Department of Finance</a> says issuers are subject to Canada's anti-money laundering requirements. See <a href="crypto-registration-canada.html">crypto business registration in Canada</a> for what that involves.</p>"""),
+        ("prepare", "What can PSPs and crypto platforms do before fall 2027?", """          <p>The draft does not require any action yet. These are our suggestions for using the time:</p>
+          <ol>
+            <li>List every stablecoin you support, its issuer, and whether you hold it, send it, or only give users software to do so.</li>
+            <li>Match each service to the RPAA's payment functions and note where you rely on the securities exemption.</li>
+            <li>If you hold stablecoins for clients, check whose name or wallet they sit in and whether a separate entity could meet the four safeguarding conditions.</li>
+            <li>Ask issuers whether they plan to register with the Bank of Canada, and read their redemption terms.</li>
+            <li>Test whether your systems can report holdings and transfers by stablecoin and by end users in Canada.</li>
+            <li>Watch the Canada Gazette, Part II, for the final text and the Bank of Canada's site for its draft guidelines.</li>
+          </ol>"""),
+    ],
+    faqs=[("When will Canada's Stablecoin Regulations come into force?", "The government intends them to come into force in fall 2027, together with the Stablecoin Act, on a day or days set by order. The draft was published on 24 October 2026 for a 60-day comment period. No date has been given for the final version."),
+          ("Would a crypto exchange have to register under the RPAA because it lists stablecoins?", "Listing alone does not settle it. Payment functions that give effect to securities transactions would stay exempt if the business is regulated, or exempted from regulation, under Canadian securities legislation. A platform that provides custodial wallets for stablecoin payments is one of the business types the government expects to bring into scope, so each service needs its own assessment."),
+          ("We are already a registered PSP. Would we need a second registration to handle stablecoins?", "The draft does not create a separate PSP registration for stablecoins. A registered PSP must notify the Bank of Canada before it performs a new retail payment activity or makes a significant change, and its safeguarding framework and annual report would need to cover the stablecoins it handles."),
+          ("Could a PSP pay interest on stablecoins?", "The prohibition in the draft is aimed at issuers. It would also stop an issuer from entering arrangements with other parties that fund interest or yield for holding its stablecoin. Rewards tied only to using a stablecoin would be allowed."),
+          ("Would RPAA registration replace FINTRAC registration for a stablecoin business?", "No. The two are separate. Dealing in virtual currency is a money services business activity that requires FINTRAC registration, while the RPAA covers payment functions and is supervised by the Bank of Canada. Some businesses would need both.")],
+    sources=[("Canada Gazette, Part I, Stablecoin Regulations (proposed) and impact analysis, 24 October 2026", SCR_GAZ),
+             ("Department of Finance, Canada's Stablecoin Framework", SCR_FIN),
+             ("FINTRAC, Modernization and upcoming changes impacting reporting entities", SCR_FCHG),
+             ("Parliament of Canada, Bill C-15 (45-1), royal assent text", SCR_C15),
+             ("Parliament of Canada, Bill C-30 (43-2), royal assent text, including the RPAA", SCR_C30),
+             ("Canada Gazette, Part II, Retail Payment Activities Regulations, SOR/2023-229", SCR_RPAR),
+             ("Order in Council P.C. 2026-1165", SCR_OIC)],
+    related=["rpaa-digital-wallet-payment-function-in-force.html", "crypto-custody-canada.html", "rpaa-vs-fintrac-msb-registration.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-23 How MSBs can avoid FINTRAC fines (Leede Financial penalty)
 # Update post (owner request). Facts checked 23 December 2026 against the Leede Financial Inc. public notice and news release
 # of 23 December 2026 and the 12 public notices naming an MSB or foreign MSB that FINTRAC published from 6 February 2025 to
