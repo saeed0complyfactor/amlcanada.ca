@@ -6198,9 +6198,11 @@ GUIDES["carf-canada-crypto-asset-reporting-framework.html"] = dict(
             <li>an entity or individual that carries on a business in Canada.</li>
           </ul>
           <p>Sections 297(3) to (7) relieve an RCASP that completes equivalent requirements in a partner jurisdiction. Where the relief rests on a substantially similar nexus, the CRA says the RCASP must notify it by filing a Part XXI information return. Relevant transactions made through a branch in Canada remain reportable even if an exemption would otherwise apply. Partner jurisdictions are the ones the Minister identifies on the CRA website (s. 296(1)). As of 19 December 2026, the CRA's CARF pages we reviewed did not list any.</p>
-          <p>Our guide to <a href="rcasp-reporting-crypto-asset-service-provider.html">reporting crypto-asset service providers</a> goes through the definition by business model.</p>"""),
+          <p>Our guide to <a href="rcasp-reporting-crypto-asset-service-provider.html">reporting crypto-asset service providers</a> goes through the definition by business model.</p>
+          <p>Two guides cover specific operators: <a href="carf-foreign-crypto-exchanges-canada.html">foreign crypto exchanges and CARF</a> and <a href="carf-crypto-atm-operators.html">CARF for crypto ATM operators</a>.</p>"""),
         ("scope", "Which crypto-assets, transactions and customers are covered?", f"""          <p>CARF covers relevant transactions in relevant crypto-assets carried out by reportable users. A relevant crypto-asset is any crypto-asset except a central bank digital currency, a specified electronic money product, or one the RCASP has adequately determined cannot be used for payment or investment purposes (s. 296(1)).</p>
           <p>A relevant transaction is an exchange transaction or a transfer of a relevant crypto-asset. A reportable retail payment transaction, which is a transfer of a relevant crypto-asset for goods or services worth more than USD 50,000, also counts as a transfer. For those payments, the merchant's customer is treated as a crypto-asset user when the RCASP processes the payment for the merchant and must verify the customer's identity under the PCMLTFA.</p>
+          <p>Our guide to <a href="carf-crypto-payments-retail-rule.html">CARF and crypto payments</a> explains the USD 50,000 rule for payment processors.</p>
           <p>A customer is reported only if it is a reportable user, meaning a crypto-asset user that is a reportable person. A reportable person is an individual or entity resident in a reportable jurisdiction, other than an excluded person. Canada is itself a reportable jurisdiction, so Canadian-resident customers are reported to the CRA. Excluded persons include publicly traded entities and their related entities, governmental entities, international organizations, central banks, and financial institutions other than certain investment entities.</p>"""),
         ("due-diligence", "What due diligence does CARF require?", f"""          <p>CARF due diligence means getting a valid self-certification of tax residence from each crypto-asset user and confirming it is reasonable against the information you hold, including your AML/KYC documents (s. 299(2) and (3)). An entity's self-certification must also say whether it is an active entity. For an entity that is neither active nor excluded, you must find out whether it has controlling persons who are reportable persons. You may rely on your AML/KYC information to identify them if your procedures are consistent with the 2012 FATF Recommendations (s. 299(4) and (5)).</p>
           <p>New users are reviewed when the relationship is established, and preexisting users before 2028 (s. 299(6)). An RCASP that is also a CRS financial institution may rely on its CRS due diligence, and a third party may carry out the procedures, although the obligations stay with the RCASP (s. 299(11) and (13)). Our guide to <a href="carf-self-certification.html">CARF self-certification</a> covers the required fields, the forms and the review of existing users.</p>"""),
@@ -6237,6 +6239,7 @@ GUIDES["carf-canada-crypto-asset-reporting-framework.html"] = dict(
               <tr><th scope="row">Keep records</th><td>Store self-certifications and documentary evidence for at least six years</td><td>ITA s. 301</td></tr>
             </tbody>
           </table></div>
+          <p>Our <a href="carf-readiness-checklist.html">CARF readiness checklist</a> puts these steps on a timeline to the first return.</p>
           <p>CARF due diligence relies on your AML/KYC procedures. We prepare <a href="compliance-programs.html">compliance programs</a> that include a KYC and CDD procedure, and an <a href="outsourced-compliance-officer.html">outsourced compliance officer</a> can keep the KYC side current. We don't file CARF returns, build XML files or give tax advice. The CRA takes CARF questions by voicemail through its <a href="{CARF1_CRA_CONTACT}" rel="noopener">CARF contact page</a>.</p>
           <p>This page is general information about a new law. Check the CRA's guidance when it is published in early 2027, and get tax advice for your situation.</p>"""),
     ],
@@ -6813,7 +6816,8 @@ GUIDES["carf-reporting-requirements.html"] = dict(
           <p>The two bitcoin fiat lines use different currencies because each line involved only one: Canadian dollars paid on line (ii) and US dollars received on line (iii). A line that mixed currencies would be reported in Canadian dollars (s. 298(3)).</p>"""),
         ("valuation", "How are values and currencies set in a CARF report?", f"""          <p>Fiat trades are reported at the gross amount paid or received, in the fiat currency used, and every other line uses fair market value in Canadian dollars (s. 298(3) and (4)). If the amounts on a fiat line were paid or received in more than one fiat currency, you report that line in Canadian dollars, converted at the time of each transaction in a way you apply consistently.</p>
           <p>Fair market value for lines (iv) to (ix) must be determined and reported in Canadian dollars, valued at the time of each relevant transaction, in a manner the RCASP applies consistently (s. 298(4)). Part XXI names no price source, exchange-rate source or fallback for a crypto-asset with no market price. Section 296(2) says the Part is read consistently with the OECD framework and its official commentary, and the <a href="{CARF7_CRA}" rel="noopener">CRA says</a> it will publish guidance and more resources in early 2027.</p>
-          <p>The USD 50,000 threshold for reportable retail payment transactions is stated in US dollars, and Part XXI gives no conversion rule for testing it. Until the CRA's guidance answers these points, we suggest writing down your pricing source, the timestamp you value at and your conversion method, then applying them the same way to every user and every year.</p>"""),
+          <p>The USD 50,000 threshold for reportable retail payment transactions is stated in US dollars, and Part XXI gives no conversion rule for testing it. Until the CRA's guidance answers these points, we suggest writing down your pricing source, the timestamp you value at and your conversion method, then applying them the same way to every user and every year.</p>
+          <p>Our guide to <a href="carf-crypto-payments-retail-rule.html">CARF and crypto payments</a> explains the USD 50,000 rule for payment processors.</p>"""),
         ("data-map", "What data does a crypto platform need to build the report?", f"""          <p>You need three data sets joined at the user level: the self-certification and KYC file for the identity fields, the trade ledger for the activity lines, and withdrawal records for the wallet line. The table is our way of mapping each reportable element to its usual source. It is not a CRA document.</p>
           <div class="table-wrap"><table>
             <thead><tr><th scope="col">Reportable element</th><th scope="col">Usual source</th><th scope="col">Check before filing</th></tr></thead>
@@ -6924,13 +6928,16 @@ GUIDES["rcasp-reporting-crypto-asset-service-provider.html"] = dict(
               <tr><th scope="row">Investment fund investing in crypto-assets</th><td>No</td><td>Investors can't carry out exchange transactions through the fund</td><td>OECD para. 23</td></tr>
             </tbody>
           </table></div>
+          <p>ATM businesses can read <a href="carf-crypto-atm-operators.html">CARF for crypto ATM operators</a>.</p>
           <h3>Custodial wallet providers</h3>
           <p>Storing and sending crypto-assets are transfers, and the RCASP test needs exchange transactions, so a custody-only wallet seems to fall outside the definition. A buy button or in-app swap changes that, even if a partner fills the order (the OECD commentary on Section III, para. 54, treats a broker that passes client orders to a platform as an RCASP alongside the platform). Whether a pure custodian has duties under the amended Common Reporting Standard is a separate question, covered in our guide to <a href="carf-vs-crs-canada.html">CARF and the CRS in Canada</a>. Our <a href="crypto-custody-canada.html">crypto custody guide</a> covers the securities law side.</p>
           <h3>DeFi front-ends</h3>
           <p>The trading platform test turns on "control or sufficient influence" over the platform, read consistently with FATF standards (OECD para. 27). In our reading, a team that runs the front-end, sets fees or can change protocol parameters has a stronger case to answer than one that published open-source code and stepped away. The OECD commentary on Section V (para. 21) warns that some participants may falsely claim not to be RCASPs. The ITA also has an anti-avoidance rule in section 302. The CRA has said nothing specific on DeFi as of 23 December 2026.</p>
           <h3>Payment processors</h3>
-          <p>A processor that takes crypto-assets from shoppers and pays merchants in fiat appears, in our reading, to effectuate exchange transactions for the merchant. The law adds a rule for large payments: a transfer for goods or services worth more than USD 50,000 is a reportable retail payment transaction, and the shopper is a crypto-asset user when the RCASP must verify the shopper's identity under the PCMLTFA.</p>"""),
-        ("nexus", "Does every RCASP report to the CRA?", """          <p>An RCASP reports to the CRA only if it has a Canadian nexus under section 297(1): it is resident in Canada; it is an entity organized under Canadian or provincial law with a duty to file tax returns or tax information returns in Canada; it is a partnership managed from Canada; or it carries on a business in Canada. Sections 297(3) to (6) take away the Canadian obligations of an RCASP whose only Canadian link is incorporation, management or business here, when it is resident, incorporated or managed in a partner jurisdiction (or acts through a branch there) and completes equivalent requirements in that jurisdiction. Section 297(7) gives similar relief where the RCASP reports in a partner jurisdiction because of a substantially similar nexus, but only if it notifies the CRA, which says this is done by filing a Part XXI information return. Even when one of these exceptions applies, an RCASP that carries on business in Canada still reports relevant transactions effectuated through a branch in Canada (s. 297(2)). Our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a> summarizes these tests.</p>"""),
+          <p>A processor that takes crypto-assets from shoppers and pays merchants in fiat appears, in our reading, to effectuate exchange transactions for the merchant. The law adds a rule for large payments: a transfer for goods or services worth more than USD 50,000 is a reportable retail payment transaction, and the shopper is a crypto-asset user when the RCASP must verify the shopper's identity under the PCMLTFA.</p>
+          <p>Our guide to <a href="carf-crypto-payments-retail-rule.html">CARF and crypto payments</a> explains the USD 50,000 rule for payment processors.</p>"""),
+        ("nexus", "Does every RCASP report to the CRA?", """          <p>An RCASP reports to the CRA only if it has a Canadian nexus under section 297(1): it is resident in Canada; it is an entity organized under Canadian or provincial law with a duty to file tax returns or tax information returns in Canada; it is a partnership managed from Canada; or it carries on a business in Canada. Sections 297(3) to (6) take away the Canadian obligations of an RCASP whose only Canadian link is incorporation, management or business here, when it is resident, incorporated or managed in a partner jurisdiction (or acts through a branch there) and completes equivalent requirements in that jurisdiction. Section 297(7) gives similar relief where the RCASP reports in a partner jurisdiction because of a substantially similar nexus, but only if it notifies the CRA, which says this is done by filing a Part XXI information return. Even when one of these exceptions applies, an RCASP that carries on business in Canada still reports relevant transactions effectuated through a branch in Canada (s. 297(2)). Our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a> summarizes these tests.</p>
+          <p>Our guide to <a href="carf-foreign-crypto-exchanges-canada.html">foreign crypto exchanges and CARF</a> works through each nexus test and exception.</p>"""),
         ("next", "What should a crypto business do if it might be an RCASP?", """          <p>A crypto business that might be an RCASP should test each product against the four parts of the definition, because RCASP status attaches to services, and one feature can bring a whole business into scope. The steps below are our suggested order of work. Part XXI does not prescribe one.</p>
           <ol>
             <li>List every service that lets a customer receive crypto-assets for fiat, fiat for crypto-assets, or one crypto-asset for another, including services a partner fills.</li>
@@ -7069,6 +7076,501 @@ GUIDES["carf-penalties-canada.html"] = dict(
              ("Income Tax Regulations, section 205", CARF9_R205),
              ("OECD, Commentary on the Crypto-Asset Reporting Framework rules", CARF9_OECD)],
     related=["fintrac-penalties-amps.html", "crypto-registration-canada.html", "large-virtual-currency-transaction-report.html"],
+)
+
+
+# carf-readiness-checklist: exec() after guides_v3.py definitions (GUIDES exists).
+# Page #10 of the CARF set (BRIEF-6), batch 3 (publishes 24 Dec 2026). Sources opened 19 December 2026.
+# ITA Part XXI section numbers checked in the Royal Assent text of Bill C-31 (S.C. 2026, c. 33) on parl.ca.
+CARF10_CRA = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html"
+CARF10_CRA_WHAT = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html"
+CARF10_CRA_WHO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html"
+CARF10_CRA_INFO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html"
+CARF10_CRA_FILE = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html"
+CARF10_C31 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent"
+CARF10_LEGIS = "https://www.parl.ca/legisinfo/en/bill/45-1/c-31"
+
+GUIDES["carf-readiness-checklist.html"] = dict(
+    checked="25 December 2026",
+    title="CARF Readiness Checklist for Crypto Platforms | AML Canada",
+    desc="A dated CARF compliance checklist for Canadian crypto platforms: scope, onboarding, existing users, data, CRA accounts and the 1 May 2028 first return.",
+    crumb="CARF readiness checklist",
+    h1="CARF compliance checklist: readiness steps for Canadian crypto platforms",
+    lede="CARF compliance for a Canadian crypto platform comes down to a short list of dated tasks: confirm you are a reporting crypto-asset service provider (RCASP), collect self-certifications from new users from 1 January 2027, document existing users before 2028, and file the first Part XXI return with the CRA by 1 May 2028. This checklist puts each task on a timeline and ties it to the section of the Income Tax Act or the CRA page that requires it. Steps marked as our suggestion are planning advice and carry no legal deadline.",
+    label="Guide · CARF",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    date="2026-12-25",
+    takeaways=["Part XXI applies from 1 January 2027, and each new user needs a valid self-certification when the relationship is established (ITA s. 299(6)).",
+               "Users with a relationship as of 31 December 2026 must be documented before 2028, so calendar 2027 is the window for that work.",
+               "Before the first return you need a business number and an RZ program account of the Crypto-Asset Reporting Framework type, and form RC1 can't be used to open it.",
+               "The first Part XXI return, for 2027, is due 1 May 2028, and records must be kept for at least six years (ss. 300(1) and 301(3))."],
+    sections=[
+        ("what", "What does CARF compliance require of a crypto platform?", f"""          <p>CARF compliance requires an RCASP to run due diligence on its crypto-asset users, report its reportable users to the CRA every year, and keep the records behind both. Due diligence is in section 299 of the Income Tax Act (ITA), the content of the report in section 298, the filing deadline in section 300 and record keeping in section 301. All of them sit in the new Part XXI that <a href="{CARF10_LEGIS}" rel="noopener">Bill C-31</a> added with Royal Assent on 16 December 2026, and clause 99(2) of the bill applies Part XXI to the 2027 and later calendar years.</p>
+          <p>The <a href="{CARF10_CRA}" rel="noopener">CRA says</a> it will publish guidance and additional resources in early 2027, and that the legislation and its published guidance take precedence over its overview pages. We read the enacted text on 19 December 2026 and checked the CRA's CARF pages again on 25 December 2026. For the framework as a whole, start with our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a>. For how the law passed, see <a href="carf-law-bill-c-31-crypto-platforms.html">CARF is now law</a>.</p>"""),
+        ("timeline", "What is the CARF implementation timeline to 1 May 2028?", f"""          <p>The CARF implementation timeline has three fixed dates: 1 January 2027 for new users, the end of 2027 for existing users, and 1 May 2028 for the first return. Where the basis says "our suggestion", the timing is ours and no law sets it.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">When</th><th scope="col">What to do</th><th scope="col">Basis</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">By 31 December 2026</th><td>Decide whether you are an RCASP with a Canadian nexus, and keep a dated list of users with a relationship as of 31 December 2026</td><td>ITA ss. 296(1), 297(1); the list is our suggestion</td></tr>
+              <tr><th scope="row">1 January 2027</th><td>Part XXI applies. Get a valid self-certification from each new user when the relationship is established, and confirm it against your AML/KYC file</td><td>Bill C-31, cl. 99(2); ITA s. 299(2) to (6)</td></tr>
+              <tr><th scope="row">From 1 January 2027</th><td>Record each relevant transaction by user, crypto-asset type and reporting category, with fiat amounts in the currency paid or received (Canadian dollars if several were used) and other values at fair market value in Canadian dollars at the time of each transaction</td><td>ITA s. 298(1)(d), (3), (4)</td></tr>
+              <tr><th scope="row">Early 2027</th><td>Read the CRA guidance when it comes out and adjust forms and procedures</td><td>CRA overview page</td></tr>
+              <tr><th scope="row">First half of 2027</th><td>Get a business number and an RZ program account of the CARF type; non-residents also plan for a Web Access Code</td><td>CRA filing page; the timing is our suggestion</td></tr>
+              <tr><th scope="row">During 2027</th><td>Request self-certifications and TINs from existing users in waves, and log the date of each request</td><td>ITA ss. 299(6), 303(1); the waves and log are our suggestion</td></tr>
+              <tr><th scope="row">By Friday 31 December 2027</th><td>Finish due diligence on all preexisting users</td><td>ITA s. 299(6) ("before 2028"); CRA information page</td></tr>
+              <tr><th scope="row">January to April 2028</th><td>Build the 2027 XML return, test it, and send it through Internet file transfer with time to fix problems</td><td>CRA filing page; ITA s. 300(2); the test run is our suggestion</td></tr>
+              <tr><th scope="row">Monday 1 May 2028</th><td>First Part XXI information return due, for 2027</td><td>ITA s. 300(1); CRA filing page</td></tr>
+              <tr><th scope="row">After filing</th><td>Keep the confirmation of receipt, check the return status and download any notification of errors</td><td>CRA filing page</td></tr>
+              <tr><th scope="row">By the end of September 2028</th><td>The CRA is scheduled to exchange the 2027 records with other jurisdictions, and errors they find are added to your list</td><td>CRA filing page</td></tr>
+              <tr><th scope="row">Ongoing</th><td>Keep self-certifications and documentary evidence for at least six years after the last calendar year they relate to</td><td>ITA s. 301</td></tr>
+            </tbody>
+          </table></div>
+          <p>The <a href="{CARF10_CRA_FILE}" rel="noopener">CRA's filing page</a> says a due date that falls on a weekend or a public holiday moves to the next business day. 1 May 2028 is a Monday, so that rule doesn't move the first deadline.</p>"""),
+        ("scope", "How do you confirm your platform is in CARF scope?", f"""          <p>Your platform is in scope if it is an RCASP and meets one of the four nexus tests in section 297(1). Section 296(1) defines an RCASP as any individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers, including as a counterparty or intermediary, or by making available a trading platform. The <a href="{CARF10_CRA_WHAT}" rel="noopener">CRA names</a> crypto-asset exchanges, brokers and dealers, and crypto ATM operators as examples.</p>
+          <ul>
+            <li>Decide, product by product, whether you effectuate exchange transactions: crypto-assets for fiat, or one crypto-asset for another (s. 296(1)). Our guide <a href="rcasp-reporting-crypto-asset-service-provider.html">who is an RCASP?</a> works through common business models.</li>
+            <li>Check the nexus tests: resident in Canada, organized in Canada with a duty to file tax or information returns here, a partnership managed from Canada, or carrying on a business in Canada (s. 297(1)).</li>
+            <li>If you are based outside Canada, check the partner-jurisdiction exceptions in s. 297(3) to (7). Transactions through a branch in Canada can stay reportable (s. 297(2)), and the exception for a substantially similar nexus applies only after you notify the Minister (s. 297(7)). See <a href="carf-foreign-crypto-exchanges-canada.html">foreign crypto exchanges and CARF</a>.</li>
+            <li>Decide which assets are relevant crypto-assets. Central bank digital currencies and specified electronic money products are excluded, and so is any crypto-asset you have adequately determined cannot be used for payment or investment (s. 296(1)). In our view, write that determination down with its date and reasons, since the exclusion rests on your own assessment.</li>
+            <li>If you process crypto payments for merchants, check for reportable retail payment transactions, which are transfers for goods or services worth more than USD 50,000 (s. 296(1)). See <a href="carf-crypto-payments-retail-rule.html">the USD 50,000 retail rule</a>. ATM businesses can start with <a href="carf-crypto-atm-operators.html">CARF for crypto ATM operators</a>.</li>
+          </ul>"""),
+        ("onboarding", "What must change in onboarding on 1 January 2027?", f"""          <p>From 1 January 2027, you must obtain a valid self-certification from every new user when the relationship is established, and you must confirm it is reasonable against the information you hold, including your AML/KYC documentation (s. 299(2), (3) and (6)). The <a href="{CARF10_CRA_INFO}" rel="noopener">CRA's due diligence summary</a> lists the same steps.</p>
+          <ul>
+            <li>Add the self-certification to sign-up. An individual's form must be signed or positively affirmed and give name, address of residence, tax residence, a TIN for each reportable jurisdiction and date of birth (s. 299(8)). An entity's form gives legal name, address, tax residence and TINs, plus, where relevant, the details of each controlling person and the criteria it meets to be an active entity or excluded person (s. 299(9)).</li>
+            <li>Ask each entity whether it is an active entity. For an entity that is neither an active entity nor an excluded person, find out whether it has controlling persons who are reportable persons (s. 299(3)(a) and (4)). You may identify controlling persons from AML/KYC records if your procedures are consistent with the 2012 FATF Recommendations (s. 299(5)).</li>
+            <li>Build a reasonableness check that compares each form with the KYC file. The duty is in s. 299(2)(b) and (3)(b); which fields you compare, such as address and country of residence, is our suggestion.</li>
+            <li>Ask for the TIN inside the form. Users must provide it on request (s. 303(1)), and a user who fails faces a $500 penalty for each failure (s. 303(3)). <a href="carf-penalties-canada.html">CARF penalties</a> explains the exceptions.</li>
+            <li>Limit access to TINs. You must not knowingly use or communicate a TIN without the person's written consent, other than as the Act or regulations require or authorize (s. 303(2)).</li>
+            <li>If you already collect CRS or other tax self-certifications, you may rely on one that meets s. 299(8) or (9) (s. 299(12)). <a href="carf-vs-crs-canada.html">CARF vs CRS in Canada</a> covers the overlap.</li>
+          </ul>
+          <p>The field-by-field detail is in <a href="carf-self-certification.html">CARF self-certification</a>.</p>"""),
+        ("existing-users", "How should you handle users who joined before 2027?", f"""          <p>Users who had established a relationship with you as of 31 December 2026 are preexisting crypto-asset users (s. 296(1)), and their due diligence must be complete before 2028 (s. 299(6)). The enacted text and the <a href="{CARF10_CRA_INFO}" rel="noopener">CRA's information page</a> both say before 2028.</p>
+          <p>Our suggestions for the review:</p>
+          <ol>
+            <li>Start from the list of users as of 31 December 2026, and separate active users from dormant accounts.</li>
+            <li>Ask each user for what your file lacks, starting with tax residence and TIN, and run the same reasonableness check you use for new users.</li>
+            <li>Send requests in waves and log the date of each one. A user who has to apply for a TIN avoids the $500 penalty if they apply within 90 days of the request and pass the TIN on within 15 days of receiving it (s. 303(3)(a)), so in our view the last requests should go out by early autumn 2027.</li>
+            <li>Decide in writing how you will treat users who don't respond, and revisit that decision when the CRA guidance comes out.</li>
+          </ol>
+          <p>After the review, if a change of circumstances gives you reason to know a self-certification is incorrect or unreliable, you must obtain a new valid one, or a reasonable explanation and documentation supporting the original (s. 299(7)).</p>"""),
+        ("data", "What transaction data must you capture from January 2027?", f"""          <p>From the first transaction of 2027, you need data that produces yearly totals for each reportable user and each type of relevant crypto-asset, in the categories of section 298(1)(d). The <a href="{CARF10_CRA_INFO}" rel="noopener">CRA's list of reportable elements</a> groups them as acquisitions and dispositions against fiat, acquisitions and dispositions against other crypto-assets, reportable retail payment transactions, other transfers by transfer type, and transfers to wallet addresses not known to be associated with a virtual asset service provider or financial institution.</p>
+          <ul>
+            <li>Report fiat amounts in the currency paid or received, or in Canadian dollars if several fiat currencies were used (s. 298(3)).</li>
+            <li>Value everything else at fair market value in Canadian dollars at the time of each relevant transaction, using a method you apply consistently (s. 298(4)). In our view, choose and document the price source before 1 January 2027.</li>
+            <li>Record the transfer type where you know it. The CRA's examples are airdrops, hard forks, staking income, and loan disbursements and repayments.</li>
+            <li>For each withdrawal, record whether the destination wallet is known to belong to a virtual asset service provider or financial institution. Wallet information you keep for the <a href="fintrac-travel-rule-ministerial-directives.html">travel rule</a> may help; that link is our suggestion.</li>
+          </ul>
+          <p>Each reporting line is explained in <a href="carf-reporting-requirements.html">CARF reporting requirements</a>.</p>"""),
+        ("cra-setup", "Which CRA accounts and systems do you need before 2028?", f"""          <p>Before your first Part XXI return you need a business number (BN) and an information returns RZ program account with Crypto-Asset Reporting Framework selected as the account type, according to the <a href="{CARF10_CRA_FILE}" rel="noopener">CRA's filing page</a>. The same page says form RC1 can't be used to register this account.</p>
+          <ul>
+            <li>Resident businesses can request the BN and the RZ account through Business Registration Online.</li>
+            <li>Non-resident businesses use the Non-Resident Business Number and Account Registration Web Form, and need a Web Access Code before they can file.</li>
+            <li>Residents file through My Business Account, and representatives can file through Represent a Client. In our view, decide early who will hold that access.</li>
+            <li>The return is an XML file built to the CRA's schema and sent through Internet file transfer, up to 150 MB per file. Section 300(2) requires electronic filing, and the CRA mentions commercial or in-house software for producing the file.</li>
+          </ul>
+          <p>The filing process is set out step by step in <a href="carf-part-xxi-information-return.html">how to file a CARF Part XXI return</a>.</p>"""),
+        ("after", "What happens after the first return is filed?", f"""          <p>After you file, the CRA sends a confirmation of receipt, runs initial validations and contacts the person named on the return about errors or omissions. In My Business Account or Represent a Client you can view the return status and download any notification of errors under the BN RZ CARF account. The CRA's annual exchange of the original records is scheduled for the end of September following the year, and adds the errors they report to your list, so the <a href="{CARF10_CRA_FILE}" rel="noopener">CRA recommends</a> checking the list from time to time even without an email.</p>
+          <p>The CRA says the late-filing penalty is at least $100 and at most $7,500, and interest applies to any amount not paid when due; <a href="carf-penalties-canada.html">CARF penalties in Canada</a> explains how the amount is worked out. Records kept electronically must stay in an electronically readable format for the six-year retention period (s. 301(2) and (3)).</p>"""),
+        ("ownership", "Who should own CARF compliance inside a crypto business?", f"""          <p>Part XXI puts the due diligence, reporting and record-keeping duties on the RCASP, so name an owner inside the business even when vendors do parts of the work. Section 299(13) lets you rely on a third party for due diligence, but the obligations remain your responsibility.</p>
+          <p>In our view, the team that runs KYC is the natural owner of the due diligence steps, because the reasonableness check runs against the AML/KYC file. The ITA defines AML/KYC procedures as the record keeping, verification of identity, suspicious transaction reporting and registration requirements that apply to you under the PCMLTFA (s. 296(1)). The return itself is a tax filing, which in our view belongs with finance staff and your tax advisers. <a href="carf-vs-fintrac-crypto-reporting.html">CARF vs FINTRAC</a> shows where the two regimes meet.</p>
+          <p>AML Canada doesn't file CARF returns, build XML files or give tax advice. We prepare <a href="compliance-programs.html">compliance programs</a> that include a KYC and CDD procedure, act as an <a href="outsourced-compliance-officer.html">outsourced compliance officer</a>, and support FINTRAC MSB registration for <a href="crypto-registration-canada.html">crypto businesses</a>.</p>
+          <p>This page is general information about a new law. Check the CRA's guidance when it is published in early 2027, and get tax advice for your platform.</p>"""),
+    ],
+    faqs=[("When does CARF compliance start in Canada?", "Part XXI of the Income Tax Act applies to the 2027 and later calendar years (Bill C-31, clause 99(2)). New users need a valid self-certification when the relationship is established from 1 January 2027, and the first return, for 2027, is due 1 May 2028."),
+          ("Do existing customers need a CARF self-certification by 1 January 2027?", "No. Users with a relationship as of 31 December 2026 are preexisting crypto-asset users, and their due diligence must be complete before 2028 (s. 299(6)). The CRA's information page gives the same date."),
+          ("When should we open the CARF RZ program account?", "The CRA says to get a business number and an RZ program account of the CARF type before filing a Part XXI return for the first time, and sets no earlier date. We suggest doing it in the first half of 2027, so account set-up can't hold up the 1 May 2028 return."),
+          ("Can a vendor do our CARF due diligence?", "Yes. Section 299(13) of the Income Tax Act lets an RCASP rely on a third party for its due diligence, but the obligations remain the RCASP's responsibility."),
+          ("Has the CRA published a CARF checklist?", "Not on its CARF pages when we checked them on 25 December 2026. The CRA says it will publish guidance and additional resources in early 2027. The steps on this page tie to Part XXI and the CRA's current pages, and the ones marked as our suggestion are planning advice.")],
+    sources=[("CRA, Crypto-Asset Reporting Framework", CARF10_CRA),
+             ("CRA, What is the Crypto-Asset Reporting Framework", CARF10_CRA_WHAT),
+             ("CRA, CARF: Who is affected", CARF10_CRA_WHO),
+             ("CRA, CARF: What information is shared", CARF10_CRA_INFO),
+             ("CRA, CARF: Filing information returns", CARF10_CRA_FILE),
+             ("Bill C-31 (45th Parliament, 1st session), Royal Assent text, clause 99 (ITA Part XXI)", CARF10_C31),
+             ("LEGISinfo, Bill C-31: Budget 2025 Implementation Act, No. 2", CARF10_LEGIS)],
+    related=["crypto-registration-canada.html", "fintrac-compliance-program-requirements.html", "large-virtual-currency-transaction-report.html"],
+)
+
+
+# carf-foreign-crypto-exchanges-canada: exec() after guides_v3.py definitions (GUIDES exists).
+# Page #11 of the CARF set (BRIEF-6), batch 3. Sources opened 19 December 2026; publish 24 December 2026.
+# ITA ss. 296(1), (2), (4), 297, 299(6), 300(1), 302 read in the Royal Assent text of Bill C-31 (S.C. 2026, c. 33, clause 99) on parl.ca.
+# OECD model rules Section I, IV.F and Commentary on Section I checked in the 2023 OECD PDF.
+# RE-CHECK BEFORE PUBLISHING: the CRA partner-jurisdiction list was checked on 19 December 2026 (none). See notes.md.
+CARF11_CRA_HOME = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html"
+CARF11_CRA_WHO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html"
+CARF11_CRA_INFO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html"
+CARF11_CRA_FILE = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/filing-information-returns.html"
+CARF11_NRWEB = "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/terms-conditions.html"
+CARF11_IFT = "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/part-xviii-information-return-international-exchange-information-on-financial-accounts/electronic-filing-only-using-internet-file-transfer-xml-web-forms.html"
+CARF11_WAC = "https://apps.cra-arc.gc.ca/ebci/njwc/waconline/entry"
+CARF11_C31 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent"
+CARF11_OECD = "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html"
+
+GUIDES["carf-foreign-crypto-exchanges-canada.html"] = dict(
+    checked="25 December 2026",
+    title="Foreign Crypto Exchanges and CARF Nexus Rules | AML Canada",
+    desc="When a foreign crypto exchange must report to the CRA under CARF: s. 297 nexus tests, partner jurisdiction exceptions, branches and non-resident filing.",
+    crumb="Foreign exchanges and CARF",
+    h1="Foreign crypto exchanges and CARF: Canada's nexus rules",
+    lede="A foreign crypto exchange must report to the CRA under CARF if it has a Canadian nexus under section 297(1) of the Income Tax Act and none of the partner jurisdiction exceptions in sections 297(3) to (7) applies. For most platforms based abroad, that nexus is carrying on a business in Canada.",
+    label="Guide · Crypto-asset reporting",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    date="2026-12-25",
+    takeaways=["A foreign crypto exchange reports to the CRA if it meets a test in ITA s. 297(1), most often carrying on a business in Canada, and no exception applies.",
+               "Every exception in ss. 297(3) to (7) needs a partner jurisdiction, and the CRA had identified none as of 25 December 2026.",
+               "Transactions through a branch in Canada stay reportable under s. 297(2), which overrides subsections (3) to (5) and (7) but not (6).",
+               "A non-resident platform files with a business number, a CARF RZ account and a Web Access Code."],
+    sections=[
+        ("short-answer", "When does a foreign crypto exchange have to report under CARF in Canada?", f"""          <p>A foreign crypto exchange reports to the CRA under CARF when it is a reporting crypto-asset service provider (RCASP) that meets one of the four nexus tests in section 297(1) of the Income Tax Act (ITA) and no exception in sections 297(3) to (7) takes it out. Every exception needs the exchange to complete equivalent requirements in a partner jurisdiction, and as of 25 December 2026 the CRA had not identified any.</p>
+          <p>Part XXI of the ITA, added by clause 99 of <a href="{CARF11_C31}" rel="noopener">Bill C-31</a> (S.C. 2026, c. 33), applies from the 2027 calendar year. Section 296(2) says it is read consistently with the OECD's Crypto-Asset Reporting Framework and its commentary, so we note where Canada departs from the <a href="{CARF11_OECD}" rel="noopener">OECD model rules</a>. Whether you are an RCASP at all is covered in our guide to <a href="rcasp-reporting-crypto-asset-service-provider.html">who is an RCASP</a>.</p>"""),
+        ("nexus", "What are the four nexus tests in section 297(1)?", f"""          <p>Section 297(1) applies the CARF due diligence and reporting rules in sections 298 and 299 to an RCASP for a calendar year if it meets any one of four tests, which the CRA's <a href="{CARF11_CRA_WHO}" rel="noopener">who is affected page</a> repeats.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Paragraph</th><th scope="col">Canadian test</th><th scope="col">OECD model (Section I.A)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">297(1)(a)</th><td>An entity or individual resident in Canada</td><td>Same: resident for tax purposes</td></tr>
+              <tr><th scope="row">297(1)(b)</th><td>An entity organized under the laws of Canada or a province that has to file tax returns or tax information returns in Canada</td><td>Also accepts legal personality in place of a filing duty</td></tr>
+              <tr><th scope="row">297(1)(c)</th><td>A partnership managed from Canada</td><td>Any entity managed from the jurisdiction</td></tr>
+              <tr><th scope="row">297(1)(d)</th><td>An entity or individual that carries on a business in Canada</td><td>A regular place of business, and any branch counts as one</td></tr>
+            </tbody>
+          </table></div>
+          <p>Paragraph (d) is where Canada departs most from the model, which ties the test to a regular place of business (Commentary on Section I, para. 2). Part XXI doesn't define "carries on a business in Canada", and as of 25 December 2026 the CRA has not said how it applies the phrase to an exchange serving Canadians online from abroad. Our reading is that a platform that actively onboards Canadian customers should not assume it falls outside paragraph (d), and should get Canadian tax advice on it. Residence under paragraph (a) also follows the ITA's general rules, so a platform incorporated abroad but run from Canada should check it.</p>"""),
+        ("partner-jurisdiction", "What is a partner jurisdiction, and has Canada published a list?", f"""          <p>A partner jurisdiction is one the Minister of National Revenue identifies on the CRA's website or by any other means the Minister considers appropriate (ITA s. 296(1)). As of 25 December 2026, the CRA's CARF overview and its five subpages identified no partner jurisdiction.</p>
+          <p>The OECD definition also requires equivalent legal requirements (Section IV.F(1)); Canada leaves that test to each exception, which needs "equivalent requirements" to be completed in the partner jurisdiction. Every exception in sections 297(3) to (7) names a partner jurisdiction, so our reading is that no foreign exchange can rely on them until a list is published, even one that already reports under CARF at home. A country's commitment to CARF at the OECD does not put it on the Canadian list.</p>
+          <p>The CRA's <a href="{CARF11_CRA_INFO}" rel="noopener">information shared page</a> says it will share reported information with partner jurisdictions that have adopted similar rules and receive information from them about users resident in Canada.</p>"""),
+        ("exceptions", "Which exceptions in sections 297(3) to (7) can a foreign exchange use?", """          <p>Sections 297(3) to (7) relieve an RCASP that completes equivalent requirements in a partner jurisdiction. Subsections (3) to (5) each remove only some nexus tests, subsection (6) removes them all for one branch's transactions, and subsection (7) removes the whole of subsection (1). They follow the OECD hierarchy, which stops a jurisdiction's rules applying where there is a stronger link elsewhere (Commentary on Section I, para. 4).</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Subsection</th><th scope="col">Who can use it</th><th scope="col">Why it reports in the partner jurisdiction</th><th scope="col">Canadian tests removed</th><th scope="col">Notice</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">297(3) residence</th><td>Any RCASP</td><td>It is resident there</td><td>(1)(b) to (d), never (a)</td><td>None in the text</td></tr>
+              <tr><th scope="row">297(4) incorporation</th><td>Entities</td><td>It is incorporated or organized there and has legal personality or a tax filing duty there</td><td>(1)(c) and (d)</td><td>None in the text</td></tr>
+              <tr><th scope="row">297(5) management</th><td>Entities</td><td>It is managed from there</td><td>(1)(d)</td><td>None in the text</td></tr>
+              <tr><th scope="row">297(6) branch abroad</th><td>Any RCASP</td><td>Its branch there completes the requirements</td><td>All, for transactions through that branch</td><td>None in the text</td></tr>
+              <tr><th scope="row">297(7) similar nexus</th><td>Any RCASP</td><td>A nexus substantially similar to one it has in Canada</td><td>All of (1)(a) to (d) (subsection (1) as a whole)</td><td>Required, by filing a Part XXI return (CRA)</td></tr>
+            </tbody>
+          </table></div>
+          <p>Subsection (3) never relieves an RCASP resident in Canada, because it only removes paragraphs (1)(b) to (d). Subsections (3) to (5) also require the foreign reporting to happen "by virtue of" one specific link, so reporting in a partner jurisdiction for another reason does not count.</p>"""),
+        ("notice", "How does the section 297(7) notice work?", f"""          <p>Section 297(7) relieves an RCASP that has notified the Minister, in the manner the Minister specifies, that it completed equivalent requirements under a partner jurisdiction's rules because of a nexus substantially similar to one it has in Canada. The CRA's <a href="{CARF11_CRA_WHO}" rel="noopener">who is affected page</a> says the notice is given "by filing a Part XXI Information Return".</p>
+          <p>The OECD commentary limits the model rule to an RCASP subject to the same nexus in two or more jurisdictions, such as a platform tax resident in two countries that picks one to report in (Commentary on Section I, para. 11). It also says a platform with regular places of business in several countries can't use it if it has a residence, incorporation or management nexus. Our reading is that subsection (7) fits where the Canadian and foreign links are the same kind, and subsections (3) to (5) are the ones to test where they differ.</p>
+          <p>As of 25 December 2026 the CRA has not said what a notice-only return contains or when it is due. Returns are due before 2 May each year, the first on 1 May 2028 for 2027 (s. 300(1); <a href="{CARF11_CRA_FILE}" rel="noopener">CRA filing page</a>), and our planning assumption is to file any notice by the same date.</p>"""),
+        ("branches", "When do transactions through a Canadian branch stay reportable?", """          <p>Under section 297(2), an RCASP that carries on business in Canada reports the relevant transactions it effectuates through a branch in Canada, even where subsection (3), (4), (5) or (7) would otherwise relieve it. The override does not name subsection (6), which deals with branches in partner jurisdictions.</p>
+          <p>A branch is a unit, business or office that is treated as a branch under a jurisdiction's regulatory regime or is otherwise regulated as separate from the RCASP's other offices (s. 296(1)), and all of them in one jurisdiction count as a single branch (s. 296(4)). Our reading is that a website or advertising aimed at Canadians is not a branch by itself, while a Canadian office regulated as separate would be. The CRA has not addressed the point.</p>
+          <p>Section 297(6) covers the reverse case: a Canadian RCASP doesn't report in Canada the transactions it effectuates through a branch in a partner jurisdiction, if that branch completes equivalent requirements there.</p>"""),
+        ("scenarios", "How do the nexus rules apply to common set-ups?", """          <p>These scenarios are our reading of section 297, and the CRA has not confirmed them. "Country P" is a jurisdiction we assume the CRA has listed as a partner jurisdiction, and "Country N" is one it has not listed.</p>
+          <h3>1. Exchange based in Country P that serves Canadians online</h3>
+          <p>It is resident and incorporated in P, reports there as a resident and has no office in Canada. If it carries on business in Canada, subsection (3) removes paragraph (1)(d), and it files nothing with the CRA.</p>
+          <h3>2. The same exchange with a Toronto office regulated as a branch</h3>
+          <p>Subsection (3) still covers the rest of its business, but subsection (2) brings back the transactions effectuated through the Canadian branch. It reports those to the CRA as a non-resident filer.</p>
+          <h3>3. Canadian exchange with a branch in Country P</h3>
+          <p>Paragraph (1)(a) applies, so subsections (3) to (5) can't help. Subsection (6) relieves the transactions through the P branch, which reports them in P, and everything else goes to the CRA.</p>
+          <h3>4. Exchange incorporated in Country P and managed from Country N</h3>
+          <p>It reports in P because it is incorporated there with legal personality, but it is tax resident in N, so subsection (3) doesn't apply. Subsection (4) removes paragraphs (1)(c) and (d), unless a Canadian branch brings in subsection (2).</p>
+          <h3>5. Exchange based in Country N</h3>
+          <p>If it carries on business in Canada, no exception applies, so it collects self-certifications, files a Part XXI return each year and needs the non-resident set-up. While the CRA list is empty, every foreign exchange with a Canadian nexus is in this position.</p>
+          <h3>6. Platform resident in both Canada and Country P</h3>
+          <p>It reports in P as a resident. Subsection (3) can't help a Canadian resident, but subsection (7) relieves it once it notifies the CRA by filing a Part XXI return.</p>"""),
+        ("decision-table", "How can a foreign exchange decide whether it reports to the CRA?", """          <p>A foreign exchange can decide by working through section 297 in this order. The table is our summary of the law, not a CRA tool.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Step</th><th scope="col">Question</th><th scope="col">If yes</th><th scope="col">If no</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>Do you, as a business, effectuate exchange transactions for customers?</td><td>Go to 2</td><td>Not an RCASP</td></tr>
+              <tr><th scope="row">2</th><td>Do you meet any test in s. 297(1)(a) to (d)?</td><td>Go to 3</td><td>No Canadian obligation</td></tr>
+              <tr><th scope="row">3</th><td>Do you complete equivalent CARF requirements in a jurisdiction on the CRA's partner list?</td><td>Go to 4</td><td>Report to the CRA (everyone, while no list exists)</td></tr>
+              <tr><th scope="row">4</th><td>Does that link remove every Canadian test you meet (residence: (1)(b) to (d); incorporation: (1)(c) and (d); management: (1)(d))?</td><td>Go to 6</td><td>Go to 5</td></tr>
+              <tr><th scope="row">5</th><td>Is the link substantially similar to your Canadian one (s. 297(7))?</td><td>File a Part XXI return as notice, then go to 6</td><td>Report to the CRA</td></tr>
+              <tr><th scope="row">6</th><td>Do you carry on business in Canada through a branch in Canada?</td><td>Report the branch transactions (s. 297(2))</td><td>No Canadian reporting</td></tr>
+            </tbody>
+          </table></div>
+          <p>At any step, transactions through a branch in a partner jurisdiction that reports them there are outside Canadian reporting (s. 297(6)). Our <a href="carf-readiness-checklist.html">CARF readiness checklist</a> turns the answer into a work plan.</p>"""),
+        ("filing", "How does a non-resident exchange register and file with the CRA?", f"""          <p>A non-resident RCASP needs a business number (BN), an information returns (RZ) program account of the Crypto-Asset Reporting Framework type and a Web Access Code, and it sends an XML return through Internet file transfer. The CRA's <a href="{CARF11_CRA_FILE}" rel="noopener">filing page</a> sets out the steps:</p>
+          <ol>
+            <li>Get the BN and RZ account through the <a href="{CARF11_NRWEB}" rel="noopener">Non-Resident Business Number and Account Registration web form</a>, which is for businesses incorporated or located outside Canada. Form RC1 can't be used.</li>
+            <li>Get a <a href="{CARF11_WAC}" rel="noopener">Web Access Code</a>, which a non-resident RCASP needs before filing. The CRA's <a href="{CARF11_IFT}" rel="noopener">Part XVIII and XIX filing instructions</a> say you can get one online or from business enquiries at 1-800-959-5525.</li>
+            <li>Send the XML file through Internet file transfer, up to 150 MB per file.</li>
+            <li>Without a CRA account, call 1-800-959-2281 (collect at 613-221-3229 from outside North America) for your list of errors, and watch the email address given in the T619 transmittal.</li>
+          </ol>
+          <p>Our guide to <a href="carf-part-xxi-information-return.html">filing a Part XXI return</a> covers the schema and T619, and our <a href="carf-penalties-canada.html">CARF penalties</a> guide covers late filing.</p>"""),
+        ("next", "What should a foreign exchange with Canadian users do now?", """          <p>A foreign exchange with Canadian users should settle its Canadian nexus now, because due diligence on new users starts at onboarding in 2027 for any platform the rules reach. The order below is our suggestion.</p>
+          <ol>
+            <li>Identify which group entity provides the services that make you an RCASP.</li>
+            <li>Test that entity against section 297(1), with Canadian tax advice on paragraph (d).</li>
+            <li>Watch the CRA's CARF pages for a partner jurisdiction list.</li>
+            <li>Until an exception clearly applies, plan <a href="carf-self-certification.html">self-certification</a> for new users and for users you had on 31 December 2026, who must be reviewed before 2028 (s. 299(6)).</li>
+            <li>Register for the BN, RZ account and Web Access Code well before 1 May 2028.</li>
+          </ol>
+          <p>FINTRAC registration is a separate test. A foreign exchange dealing in virtual currency with people in Canada may also need to register, as our guides to <a href="foreign-msb-registration-canada.html">foreign MSB registration</a> and <a href="crypto-registration-canada.html">crypto registration</a> explain, and our <a href="carf-vs-fintrac-crypto-reporting.html">CARF vs FINTRAC comparison</a> sets the duties side by side. The <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a> covers the whole regime.</p>
+          <p>CARF due diligence leans on the AML/KYC records you keep under the PCMLTFA. We support foreign businesses entering Canada with registration, prepare <a href="compliance-programs.html">compliance programs</a> that include a KYC and CDD procedure, and provide an <a href="outsourced-compliance-officer.html">outsourced compliance officer</a>. We don't file CARF returns or give tax advice.</p>
+          <p>This page is general information about a new law. Check the CRA's guidance when it is published in early 2027, and get tax advice for your situation.</p>"""),
+    ],
+    faqs=[("Does CARF apply to a foreign crypto exchange with no office in Canada?", "It can. Paragraph 297(1)(d) of the ITA covers an entity or individual that carries on a business in Canada, and it does not require an office. Whether online dealings with Canadians amount to carrying on business here is a question for tax advice, which the CRA had not addressed as of 25 December 2026."),
+          ("Which countries are CARF partner jurisdictions for Canada?", "None, as of 25 December 2026. The Minister identifies them on the CRA's website or by other means (ITA s. 296(1)), and until a list exists our reading is that the exceptions in sections 297(3) to (7) can't be used."),
+          ("Does a foreign exchange using an exception have to tell the CRA?", "Only subsection 297(7) requires a notice, which the CRA says is given by filing a Part XXI information return. Subsections (3) to (6) ask for none, though CRA guidance due in early 2027 may add expectations."),
+          ("Can a foreign exchange restructure to avoid the Canadian nexus?", "Section 302 says that if an arrangement's primary purpose can reasonably be considered to be avoiding a Part XXI obligation, Part XXI applies as if the arrangement had not been made.")],
+    sources=[("CRA, CARF: Who is affected", CARF11_CRA_WHO),
+             ("CRA, CARF: Filing information returns", CARF11_CRA_FILE),
+             ("CRA, CARF: What information is shared", CARF11_CRA_INFO),
+             ("CRA, Crypto-Asset Reporting Framework overview", CARF11_CRA_HOME),
+             ("CRA, Non-Resident Business Number and Account Registration web form", CARF11_NRWEB),
+             ("CRA, Electronic filing by Internet file transfer (Part XVIII and XIX returns)", CARF11_IFT),
+             ("Bill C-31 (45th Parliament, 1st session), Royal Assent text, clause 99 (ITA ss. 296 to 303)", CARF11_C31),
+             ("OECD (2023), International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and commentary", CARF11_OECD)],
+    related=["carf-canada-crypto-asset-reporting-framework.html", "rcasp-reporting-crypto-asset-service-provider.html", "foreign-msb-registration-canada.html"],
+)
+
+
+# carf-crypto-atm-operators: exec() after guides_v3.py definitions (GUIDES exists).
+# Page #12 of the CARF set (BRIEF-6), batch 3. Sources opened 19 December 2026; publish 24 December 2026.
+# ITA Part XXI wording checked in the Royal Assent text of Bill C-31 (S.C. 2026, c. 33) on parl.ca.
+# Bill S-8 clauses checked in the first-reading text on parl.ca; status checked on LEGISinfo on 19 December 2026.
+CARF12_CRA_WHAT = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html"
+CARF12_CRA_INFO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html"
+CARF12_C31 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent"
+CARF12_OECD = "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en/full-report/component-7.html"
+CARF12_F_ID = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/client/msb-eng"
+CARF12_F_LVCTR = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lvctr/lvctr-eng"
+CARF12_F_REC = "https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/msb-eng"
+CARF12_F_ATM = "https://fintrac-canafe.canada.ca/intel/advisories-avis/atm-ga-eng"
+CARF12_S8 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-8/first-reading"
+CARF12_S8_LEGIS = "https://www.parl.ca/legisinfo/en/bill/45-1/s-8"
+
+GUIDES["carf-crypto-atm-operators.html"] = dict(
+    checked="25 December 2026",
+    title="CARF for Crypto ATM Operators in Canada | AML Canada",
+    desc="Crypto ATM operators are RCASPs under Canada's CARF rules from 2027. What Bitcoin ATM operators report to the CRA, and the KYC gaps FINTRAC rules leave.",
+    crumb="CARF for crypto ATMs",
+    h1="CARF for crypto ATM operators in Canada: Bitcoin ATM reporting to the CRA",
+    lede="Crypto ATM operators in Canada are reporting crypto-asset service providers under the crypto-asset reporting framework (CARF), so from 2027 they must collect a tax self-certification from each user and report yearly totals to the CRA. The CRA names operators of crypto-asset ATMs in its list of examples. FINTRAC rules let an operator serve walk-up customers below $1,000 without recording who they are, while CARF needs a tax residence and TIN for every user.",
+    label="Guide · Crypto-asset reporting",
+    service="msb-registration.html",
+    also=["compliance-programs.html", "outsourced-compliance-officer.html"],
+    date="2026-12-25",
+    takeaways=["The CRA lists operators of crypto-asset ATMs as reporting crypto-asset service providers (RCASPs), and Part XXI of the Income Tax Act applies from the 2027 calendar year.",
+               "Cash purchases and cash sales at a machine go into yearly totals per user and per crypto-asset, at the gross amount paid or received (ITA s. 298(1)(d)).",
+               "FINTRAC requires identity verification for virtual currency exchanges of $1,000 or more, so many smaller ATM users have no name, address or date of birth on file, and no operator holds a tax residence or TIN from its FINTRAC records.",
+               "A valid self-certification is due when the relationship with a new user is established, and before 2028 for users with a relationship as of 31 December 2026 (ITA s. 299(6))."],
+    sections=[
+        ("covered", "Are crypto ATM operators covered by CARF in Canada?", f"""          <p>Yes. The <a href="{CARF12_CRA_WHAT}" rel="noopener">CRA's CARF overview</a> lists operators of crypto-asset automated teller machines among the reporting crypto-asset service providers (RCASPs) affected by the new rules, next to exchanges, brokers and dealers. The rules are in Part XXI of the Income Tax Act (ITA) and apply to the 2027 and later calendar years.</p>
+          <p>Part XXI came in through <a href="{CARF12_C31}" rel="noopener">Bill C-31</a>, which received Royal Assent on 16 December 2026. Section 296(1) defines an RCASP as an individual or entity that, as a business, provides a service effectuating exchange transactions for or on behalf of customers, including by acting as a counterparty or intermediary. A machine that sells bitcoin for cash, or buys it back for cash, carries out exchange transactions between crypto-assets and fiat currency. The <a href="{CARF12_OECD}" rel="noopener">OECD commentary on the CARF</a> (Section IV, paragraph 25) names operators of crypto-asset ATMs as an example of a counterparty or intermediary.</p>
+          <p>Our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a> covers the regime as a whole, and <a href="rcasp-reporting-crypto-asset-service-provider.html">who is an RCASP</a> goes through each part of the definition. An operator whose machines sit in Canada will in our reading carry on business here, which is one of the Canadian nexus tests in section 297(1). If the operating company is based abroad, read our guide on <a href="carf-foreign-crypto-exchanges-canada.html">foreign crypto exchanges and CARF nexus</a>.</p>"""),
+        ("what-reported", "What does a crypto ATM operator report to the CRA?", f"""          <p>A crypto ATM operator reports, for each reportable user, the user's identity details and yearly totals for each type of crypto-asset the user bought or sold at its machines (ITA s. 298(1)). The identity details for an individual are name, address, jurisdiction of residence, TIN and date of birth, as the CRA's <a href="{CARF12_CRA_INFO}" rel="noopener">list of reportable elements</a> shows.</p>
+          <p>Most machine activity falls on two lines of section 298(1)(d): acquisitions against fiat currency and dispositions against fiat currency. Each line reports the aggregate gross amount paid or received, the aggregate number of units and the number of transactions, per user and per crypto-asset type, for the calendar year.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">What happens at the machine</th><th scope="col">CARF line</th><th scope="col">Basis</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">User inserts cash and buys bitcoin</th><td>Acquisition against fiat currency: gross amount paid, units, number of transactions</td><td>Law: ITA s. 298(1)(d)(ii)</td></tr>
+              <tr><th scope="row">User sends bitcoin to the operator and takes cash</th><td>Disposition against fiat currency: gross amount received, units, number of transactions</td><td>Law: ITA s. 298(1)(d)(iii)</td></tr>
+              <tr><th scope="row">User swaps one crypto-asset for another, where the machine allows it</th><td>Acquisition and disposition against other crypto-assets, at fair market value</td><td>Law: ITA s. 298(1)(d)(iv), (v)</td></tr>
+              <tr><th scope="row">Bitcoin bought at the machine is sent to the user's own wallet</th><td>Part of the acquisition, and not a separate transfer</td><td>Our reading: a transfer is defined as a movement the RCASP cannot determine is an exchange transaction (s. 296(1)). The CRA has not addressed it</td></tr>
+            </tbody>
+          </table></div>
+          <p>ATM fees are an open point for your tax adviser. The ITA asks for the aggregate gross amount, and the CRA's list of reportable elements repeats "aggregate gross amount paid or received". The OECD's 2023 commentary (Section II, paragraphs 12 and 14) describes the fiat amounts net of transaction fees, and section 296(2) says Part XXI is to be read consistently with that commentary unless the context requires otherwise. The CRA has not yet said how ATM fees should be treated. We found no minimum amount for exchange transactions in Part XXI, so a $40 cash purchase counts in the totals in the same way as a $4,000 one.</p>
+          <p>Our guide to <a href="carf-reporting-requirements.html">CARF reporting requirements</a> covers every field and valuation rule, and <a href="carf-part-xxi-information-return.html">how to file a Part XXI return</a> covers the filing itself. Returns are due before May 2 each year for the previous calendar year (s. 300(1)), so the first one covers 2027.</p>"""),
+        ("self-certification", "Why is CARF self-certification hard for crypto ATM operators?", f"""          <p>Every crypto-asset user needs a valid self-certification of tax residence, with a TIN, when the relationship is established, and many ATM customers are walk-up users who are identified lightly or not at all. Section 299(2) requires the RCASP to obtain a valid self-certification for each individual user and to confirm that it is reasonable against the information it holds, including documentation collected under its AML/KYC procedures.</p>
+          <p>A valid self-certification from an individual is signed or positively affirmed by the time you receive it and gives first and last name, address of residence, jurisdiction of residence for tax purposes, a TIN for each reportable jurisdiction, and date of birth (s. 299(8)). The OECD commentary on Section III (paragraph 3) says the relationship that triggers this "may include a one-off transaction". Canada is itself a reportable jurisdiction (s. 296(1)), so a Canadian customer who buys a small amount of bitcoin once can still be a reportable user.</p>
+          <p>Three features of the ATM business make this harder than it is for an online exchange:</p>
+          <ul>
+            <li>Users can transact without opening an account, and under FINTRAC's rules a virtual currency exchange below $1,000 does not require identity verification.</li>
+            <li>Users are often known only by a phone number. FINTRAC's <a href="{CARF12_F_ATM}" rel="noopener">May 2024 advisory on virtual currency ATMs</a> says the same individual can create several ATM account profiles under different phone numbers and identifiers, which also breaks per-user totals.</li>
+            <li>The machine is the whole customer journey, so any self-certification has to be collected on a screen or a phone, without staff in the room.</li>
+          </ul>
+          <p>A user who does not give a TIN on request may be assessed a $500 penalty for each failure, the CRA says. Whether an operator may complete a transaction for a user who refuses to self-certify is a question the CRA has not answered yet. The OECD commentary on Section V (paragraph 20) asks countries to have "strong measures" to make sure valid self-certifications are always collected, and names making transactions conditional on a valid self-certification as an effective option. Our guide to <a href="carf-self-certification.html">CARF self-certification</a> covers the required contents and the reasonableness test in full, and <a href="carf-penalties-canada.html">CARF penalties</a> covers what happens when returns are late or wrong.</p>"""),
+        ("fintrac", "How do FINTRAC's crypto ATM rules interact with CARF?", f"""          <p>FINTRAC's rules decide how much identity data an ATM operator holds, and CARF uses that data as the yardstick for each self-certification. Part XXI defines AML/KYC procedures as the record keeping, identity verification, suspicious transaction reporting and registration requirements that apply to the RCASP under the Proceeds of Crime (Money Laundering) and Terrorist Financing Act (s. 296(1)). FINTRAC's advisory says operators of virtual currency ATMs are money services businesses and must register, report, keep records, verify identity and run a compliance program.</p>
+          <p>The table sets out the FINTRAC duties for common ATM transactions next to the CARF treatment. The FINTRAC column comes from its guidance on <a href="{CARF12_F_ID}" rel="noopener">when MSBs verify identity</a>, <a href="{CARF12_F_REC}" rel="noopener">MSB record keeping</a> and <a href="{CARF12_F_LVCTR}" rel="noopener">large virtual currency transaction reports</a>.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">ATM transaction</th><th scope="col">FINTRAC</th><th scope="col">CARF</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Cash purchase below $1,000</th><td>A virtual currency exchange transaction ticket with the date, amounts, exchange rate, transaction identifier and addresses. No name, address or date of birth is required</td><td>The buyer is a crypto-asset user who needs a self-certification, and the purchase counts in the yearly fiat acquisition total</td></tr>
+              <tr><th scope="row">Cash purchase of $1,000 or more</th><td>Verify identity when the transaction takes place; the ticket records name, address, date of birth and occupation</td><td>Same CARF treatment, with KYC data to test the self-certification against</td></tr>
+              <tr><th scope="row">Cash received of $10,000 or more</th><td>Verify the identity of the person giving the cash, subject to the 24-hour rule, and report it in a <a href="large-cash-transaction-report-canada.html">large cash transaction report</a></td><td>Counts in the fiat acquisition total</td></tr>
+              <tr><th scope="row">User sends the operator virtual currency worth $10,000 or more, alone or in 24 hours</th><td>Verify identity and file a large virtual currency transaction report within 5 working days after receipt</td><td>Counts in the fiat disposition total</td></tr>
+              <tr><th scope="row">Suspicious transaction of any amount</th><td>Take reasonable measures to verify identity and file a suspicious transaction report</td><td>No separate CARF trigger</td></tr>
+              <tr><th scope="row">Record retention</th><td>At least 5 years from the date the exchange record was created</td><td>At least 6 years after the end of the last calendar year the record relates to (s. 301(3))</td></tr>
+            </tbody>
+          </table></div>
+          <p>FINTRAC's advisory describes structured deposits just under $1,000 at several machines, often with a different phone number each time, and lists deposits under $999 to a single address as a red flag. In our view, the CARF self-certification adds a second data point to that monitoring, because a user who certifies a different address or date of birth from one profile to the next is worth a closer look. Section 303(2) bars an RCASP from knowingly using or communicating a TIN without the person's written consent, other than as the ITA requires or authorizes. Our reading is that the TIN itself should stay out of AML matching unless the user consents.</p>
+          <p>See our guides to the <a href="large-virtual-currency-transaction-report.html">LVCTR</a> and the <a href="fintrac-24-hour-rule.html">24-hour rule</a>, and <a href="carf-vs-fintrac-crypto-reporting.html">CARF vs FINTRAC</a> for the comparison across all crypto platforms.</p>"""),
+        ("data-gaps", "Which user identity data do crypto ATM operators lack today?", """          <p>A crypto ATM operator's FINTRAC records won't give it two CARF items for any user, tax residence and TIN, because no FINTRAC record asks for them. For users who only made exchanges below $1,000, the FINTRAC rules require no name, address or date of birth either.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">CARF item</th><th scope="col">User with exchanges below $1,000 only</th><th scope="col">User verified at $1,000 or more</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">First and last name</th><td>Not required by FINTRAC's exchange ticket rule</td><td>Recorded on the exchange ticket</td></tr>
+              <tr><th scope="row">Address of residence</th><td>Not required</td><td>Recorded</td></tr>
+              <tr><th scope="row">Date of birth</th><td>Not required</td><td>Recorded</td></tr>
+              <tr><th scope="row">Jurisdiction of residence for tax purposes</th><td>Not held</td><td>Not held. An address shows where someone lives, which may differ from tax residence</td></tr>
+              <tr><th scope="row">TIN</th><td>Not held</td><td>Not held</td></tr>
+              <tr><th scope="row">Signed or affirmed self-certification</th><td>Not held</td><td>Not held</td></tr>
+              <tr><th scope="row">One record per person, for per-user totals</th><td>Often a phone-number profile, which FINTRAC has seen one person duplicate</td><td>In our view, verified ID details can link duplicate profiles</td></tr>
+            </tbody>
+          </table></div>
+          <p>Entity customers are less common at machines, but a business user needs an entity self-certification and, unless it is an active entity or an excluded person, details of its controlling persons (s. 299(3), (4)). The <a href="carf-self-certification.html">self-certification guide</a> covers the entity fields.</p>"""),
+        ("bill-s-8", "Would Bill S-8 change crypto ATM identity checks?", f"""          <p>Bill S-8 would require identity verification for every crypto ATM transaction, except in circumstances set by regulation, but it is not law. <a href="{CARF12_S8_LEGIS}" rel="noopener">LEGISinfo</a> shows the bill at committee stage in the Senate as of 25 December 2026, with report stage, third reading and every House of Commons stage still ahead.</p>
+          <p>As introduced, the <a href="{CARF12_S8}" rel="noopener">bill's text</a> would add these duties to the PCMLTFA for anyone operating a virtual currency ATM:</p>
+          <ul>
+            <li>keep a record of every transaction and verify the identity of each person or entity that conducts one, except in prescribed circumstances (new ss. 6.01 and 6.11);</li>
+            <li>report each transaction to FINTRAC within 15 days, including the wallet addresses and the user's name, address and, for a person, date of birth (new s. 9(1.1));</li>
+            <li>keep the value of each person's or entity's transactions at a machine to $1,000 or less in 24 consecutive hours (new s. 9.12).</li>
+          </ul>
+          <p>If those clauses pass as written, ATM users would have a verified name, address and date of birth on file, apart from any exceptions the regulations set, which would give the CARF reasonableness test something to work with. Tax residence and the TIN would still have to come from the self-certification. Our <a href="bill-s-8-msb-registration-changes-canada.html">Bill S-8 update</a> covers the rest of the bill, including its provincial licensing offence and start dates.</p>"""),
+        ("readiness", "How should a crypto ATM operator prepare for CARF?", """          <p>A crypto ATM operator should start with the machine flow, because new users need a self-certification when the relationship is established from 1 January 2027. The table below is our suggested order of work for an ATM business. Part XXI does not prescribe these steps, and the CRA's guidance, due in early 2027, may change them.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Area</th><th scope="col">Our suggested step</th><th scope="col">Rule it serves</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Scope</th><td>Confirm each machine model and app feature you offer, including any buy-back or swap function, and record why the business is an RCASP with a Canadian nexus</td><td>ITA ss. 296(1), 297(1)</td></tr>
+              <tr><th scope="row">Machine and app flow</th><td>Add a self-certification step (tax residence, TIN, date of birth, affirmation) that is completed before a new user's first transaction finishes</td><td>s. 299(2), (6), (8)</td></tr>
+              <tr><th scope="row">Customer key</th><td>Decide how one person maps to one CARF record across phone numbers and machines, so totals add up per user</td><td>s. 298(1)(d)</td></tr>
+              <tr><th scope="row">Reasonableness check</th><td>Compare each self-certification with the KYC you hold, and write down what you do when there is little or nothing to compare</td><td>s. 299(2)(b)</td></tr>
+              <tr><th scope="row">Pre-existing users</th><td>List users with a relationship as of 31 December 2026 and collect self-certifications when they return, with a plan for those who don't, before 2028</td><td>s. 299(6)</td></tr>
+              <tr><th scope="row">Transaction data</th><td>Map machine records to the fiat acquisition and disposition lines, and get tax advice on how fees are treated</td><td>s. 298(1)(d)(ii), (iii)</td></tr>
+              <tr><th scope="row">TIN handling</th><td>Store TINs separately with access limits, and keep them out of other uses without written consent</td><td>s. 303(2)</td></tr>
+              <tr><th scope="row">Records</th><td>Extend your retention policy to self-certifications and the 6-year CARF period</td><td>s. 301(3)</td></tr>
+              <tr><th scope="row">FINTRAC program</th><td>Update your risk assessment, KYC procedure and training for the new onboarding step, and keep LVCTR, STR and record keeping running as before</td><td>PCMLTFA</td></tr>
+            </tbody>
+          </table></div>
+          <p>Our <a href="carf-readiness-checklist.html">CARF readiness checklist</a> covers the steps all crypto platforms share, such as the CRA accounts needed before the first filing.</p>
+          <p>AML Canada doesn't file CARF returns or give tax advice. We handle <a href="msb-registration.html">FINTRAC MSB registration</a>, including for virtual currency dealers, and prepare <a href="compliance-programs.html">compliance programs</a> with the KYC procedure, risk assessment and records retention policy that CARF due diligence draws on. Our <a href="crypto-registration-canada.html">crypto registration guide</a> explains the FINTRAC side for operators that are not yet registered.</p>
+          <p>This page is general information about a new law. Check the CRA's guidance when it is published in early 2027, and get tax advice for your business.</p>"""),
+    ],
+    faqs=[("Do Bitcoin ATM operators have to report to the CRA?", "Yes, from the 2027 calendar year. The CRA lists operators of crypto-asset automated teller machines as reporting crypto-asset service providers, and Part XXI of the Income Tax Act requires a yearly information return filed before May 2 for the previous year (s. 300(1))."),
+          ("Is there a minimum amount before a crypto ATM transaction counts for CARF?", "We found none for exchange transactions in Part XXI. The only dollar threshold in the definitions is the USD 50,000 figure for reportable retail payment transactions, which are payments for goods or services. A small cash purchase still makes the buyer a crypto-asset user and counts in their yearly totals."),
+          ("Can a crypto ATM operator use its FINTRAC ID check as the CARF self-certification?", "No. The ID check gives you name, address and date of birth for users verified at $1,000 or more, but CARF needs a signed or affirmed statement of tax residence with a TIN (s. 299(8)). The KYC record is what you test the self-certification against."),
+          ("Are Canadian ATM users reported under CARF?", "Yes, if they are reportable persons. Section 296(1) defines a reportable jurisdiction as any jurisdiction, including Canada, so Canadian-resident users are reported to the CRA."),
+          ("Does CARF change LVCTR reporting for crypto ATMs?", "No. CARF is a tax duty under the Income Tax Act. The large virtual currency transaction report is a FINTRAC duty under the PCMLTFA, due within 5 working days after you receive virtual currency worth $10,000 or more. One transaction can need an LVCTR and also count in the user's CARF totals.")],
+    sources=[("CRA, Crypto-Asset Reporting Framework (landing page)", "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework.html"),
+             ("CRA, What is the Crypto-Asset Reporting Framework", CARF12_CRA_WHAT),
+             ("CRA, CARF: What information is shared", CARF12_CRA_INFO),
+             ("Bill C-31 (45th Parliament, 1st session), Royal Assent text (ITA Part XXI, ss. 296 to 303)", CARF12_C31),
+             ("OECD (2023), Crypto-Asset Reporting Framework and commentary", CARF12_OECD),
+             ("FINTRAC, When to verify the identity of persons and entities: MSBs", CARF12_F_ID),
+             ("FINTRAC, Record keeping requirements for MSBs", CARF12_F_REC),
+             ("FINTRAC, Reporting large virtual currency transactions", CARF12_F_LVCTR),
+             ("FINTRAC, The role of virtual currency automated teller machines in laundering the proceeds of crime (May 2024)", CARF12_F_ATM),
+             ("Bill S-8 (45th Parliament, 1st session), first reading text", CARF12_S8),
+             ("LEGISinfo, Bill S-8", CARF12_S8_LEGIS)],
+    related=["carf-canada-crypto-asset-reporting-framework.html", "crypto-registration-canada.html", "large-virtual-currency-transaction-report.html"],
+)
+
+
+# carf-crypto-payments-retail-rule: exec() after guides_v3.py definitions (GUIDES exists).
+# Page #13 of the CARF set (BRIEF-6), batch 3. Sources opened 19 December 2026; publish 24 December 2026.
+# ITA ss. 270(1) and (5), 296(1) and (2), 298(1)(d), (4), 299, 302, 303 read in the Royal Assent text of Bill C-31 (S.C. 2026, c. 33, clauses 91 and 99) on parl.ca.
+# OECD 2023 PDF checked: Introduction para. 22; model rules II.A(3)(f)-(h), IV.C(3), IV.D(2); Commentary on Section II paras 21-23, 38-41;
+# Commentary on Section IV paras 13-19, 31, 34, 39; Commentary on Section V para. 16.
+CARF13_CRA_WHAT = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html"
+CARF13_CRA_WHO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/who-is-affected.html"
+CARF13_CRA_INFO = "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/information-shared.html"
+CARF13_C31 = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/royal-assent"
+CARF13_OECD = "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html"
+CARF13_FIN_ID = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/client/msb-eng"
+
+GUIDES["carf-crypto-payments-retail-rule.html"] = dict(
+    checked="25 December 2026",
+    title="CARF Crypto Payments and the USD 50,000 Rule | AML Canada",
+    desc="How Canada's CARF rules treat crypto payments over USD 50,000: reportable retail payment transactions, merchants, payment processors and shopper data.",
+    crumb="CARF retail payment rule",
+    h1="CARF and crypto payments: the USD 50,000 reportable retail payment transaction rule",
+    lede="A reportable retail payment transaction is a crypto-asset payment for goods or services worth more than USD 50,000, and under Canada's CARF rules a payment processor that handles one for a merchant may have to report the merchant's customer to the CRA. The definition is in section 296(1) of the Income Tax Act, added by Bill C-31 (S.C. 2026, c. 33). It applies from the 2027 calendar year.",
+    label="Guide · Crypto-asset reporting",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    date="2026-12-25",
+    takeaways=["A reportable retail payment transaction is a transfer of a relevant crypto-asset for goods or services for a value exceeding USD 50,000 (ITA s. 296(1)).",
+               "Under paragraph (c) of the definition in s. 296(1), the merchant's customer is a crypto-asset user for the payment if an RCASP effectuates it for the merchant and must verify the customer's identity under the PCMLTFA.",
+               "These payments go on their own line, s. 298(1)(d)(vi), as aggregate fair market value in Canadian dollars, units and number of transactions.",
+               "Part XXI gives no rule for converting a payment into US dollars to test the threshold; the OECD examples test each transaction, and splitting a payment to stay under it risks the anti-avoidance rule in s. 302."],
+    sections=[
+        ("definition", "What is a reportable retail payment transaction under CARF?", f"""          <p>A reportable retail payment transaction is "a transfer of a relevant crypto-asset in consideration for goods or services for a value exceeding 50,000 USD", in the words of section 296(1) of the Income Tax Act. Clause 99 of <a href="{CARF13_C31}" rel="noopener">Bill C-31</a> added it to the new Part XXI, and the bill received Royal Assent on 16 December 2026.</p>
+          <p>The definition starts from a transfer, so the payment is a relevant transaction and can be reported. The CRA's <a href="{CARF13_CRA_WHAT}" rel="noopener">what is the CARF page</a> puts it this way: a reportable retail payment transaction for a value exceeding USD 50,000 "is also a transfer of a relevant crypto-asset." Section 296(1) defines USD as dollars of the United States of America.</p>
+          <p>The OECD introduction to its 2023 CARF package (para. 22) says the rule targets high-value payments, so tax authorities learn when crypto-assets spent on goods or services may produce a capital gain. Section 296(2) says Part XXI is read consistently with the OECD framework and its commentary. The wider rules are in our <a href="carf-canada-crypto-asset-reporting-framework.html">CARF Canada guide</a>.</p>"""),
+        ("who-is-rcasp", "Who is the RCASP when a payment processor is involved?", f"""          <p>The RCASP is the business that effectuates the payment for or on behalf of the merchant, which in a typical set-up is the crypto payment processor the merchant signs with. The retail rule reaches that business only if it is already a reporting crypto-asset service provider, meaning it provides, as a business, "a service effectuating exchange transactions for or on behalf of customers" (s. 296(1)).</p>
+          <p>The OECD commentary on Section II (para. 22, Example 1) describes the model case. A merchant agrees with an RCASP that the RCASP will process crypto-asset payments from the merchant's customers, and the RCASP has no separate relationship with those customers. The merchant is the processor's customer and the shopper is not.</p>
+          <p>Two variations matter, both on our reading:</p>
+          <ul>
+            <li>A processor that converts shoppers' crypto-assets into Canadian dollars for merchants effectuates exchange transactions for the merchant, so it is an RCASP. Our <a href="rcasp-reporting-crypto-asset-service-provider.html">guide to who is an RCASP</a> treats this model the same way.</li>
+            <li>A service that only relays crypto-assets from shopper to merchant, and offers no exchange anywhere in its business, does not seem to meet the RCASP definition, so the retail rule would not reach it.</li>
+          </ul>
+          <p>An exchange whose own account holders pay merchants already reports those holders as crypto-asset users under paragraph (a) of the definition.</p>"""),
+        ("customer-as-user", "When is the merchant's customer treated as a crypto-asset user?", f"""          <p>The merchant's customer is a crypto-asset user for a reportable retail payment transaction if two conditions are both met (s. 296(1), definition of crypto-asset user, paragraph (c)):</p>
+          <ol>
+            <li>an RCASP "provides a service effectuating reportable retail payment transactions for or on behalf of the merchant"; and</li>
+            <li>the RCASP "is required to verify the identity of the customer under the Proceeds of Crime (Money Laundering) and Terrorist Financing Act".</li>
+          </ol>
+          <p>The CRA repeats both conditions on its <a href="{CARF13_CRA_WHO}" rel="noopener">who is affected page</a>. Where the OECD model rule says "domestic anti-money laundering rules", Canada names the PCMLTFA. The OECD commentary on Section IV (para. 39) says the requirement means a rule that makes the RCASP verify identity "using reliable, independent source documents, data or information."</p>
+          <p>FINTRAC's <a href="{CARF13_FIN_ID}" rel="noopener">guidance on when MSBs must verify identity</a> says you must verify the identity of every person or entity from which you receive virtual currency in an amount equivalent to $10,000 or more. On our reading, a registered money services business that receives a shopper's payment of over USD 50,000 will usually meet the second condition, subject to the exceptions in that guidance.</p>
+          <p>The merchant is a crypto-asset user too, because it is the processor's customer. The OECD commentary on Section II (para. 21) says the customer is treated as the reportable user "in addition to the merchant." Both are reported only if they are reportable persons. Canada itself is a reportable jurisdiction, so a Canadian merchant will usually be reported unless it is an excluded person, such as a listed company or a governmental entity.</p>"""),
+        ("threshold", "How does the USD 50,000 threshold work?", f"""          <p>The threshold is met when one transfer is for a value exceeding USD 50,000, so a payment of exactly USD 50,000 is not covered. Three points are open as of 25 December 2026, and the CRA plans more guidance in early 2027:</p>
+          <ul>
+            <li>Currency conversion. Part XXI gives no rule for converting a crypto-asset payment, or a price in Canadian dollars, into US dollars to test the threshold. Section 298(4) covers reporting values in Canadian dollars, a different question, and the OECD texts give no conversion rule for the test. On our reading, value the payment at the time of the transaction from one pricing source, and apply the same method to every payment.</li>
+            <li>Per transaction or per customer. The definition speaks of "a transfer", and the OECD examples test each payment on its own (commentary on Section II, paras. 22 and 23). Nothing in Part XXI adds up a customer's payments over a day or a year.</li>
+            <li>Split payments. The OECD commentary on Section V (para. 16) says that where merchants or others "fragment transaction amounts" to avoid reporting, jurisdictions should treat those transactions as reportable retail payment transactions. Canada's general anti-avoidance rule for Part XXI is section 302. On our reading, one purchase paid in several transfers to stay under USD 50,000 should be treated as one payment. How to treat genuine instalment plans is not settled.</li>
+          </ul>
+          <p>On our reading, the value tested is the value of the transfer given for the goods or services, which usually equals the price. If a fee makes them differ, document which figure you test.</p>"""),
+        ("reporting", "How is a reportable retail payment transaction reported?", f"""          <p>It is reported on its own line: section 298(1)(d)(vi) requires the aggregate fair market value, aggregate number of units and number of reportable retail payment transactions, for each crypto-asset user and each type of relevant crypto-asset. The CRA lists the same three elements on its <a href="{CARF13_CRA_INFO}" rel="noopener">what information is shared page</a>.</p>
+          <ul>
+            <li>Fair market value is reported in Canadian dollars, valued at the time of each transaction in a manner you apply consistently (s. 298(4)).</li>
+            <li>Line (viii), for other transfers by the user, excludes payments already on line (vi), so a payment is counted once.</li>
+            <li>Under the OECD commentary on Section II (para. 21), payments that fall short only because of the threshold go into the ordinary transfer lines.</li>
+            <li>Without your own trading pair for the asset, the OECD commentary on Section II (para. 39) falls back to your book value, then a reliable third-party price aggregator, then your latest valuation, then a reasonable estimate.</li>
+          </ul>
+          <p>The merchant's side is reported for the merchant. In the OECD's Example 1, where the merchant receives the crypto-assets, the payment is a transfer to the merchant (line (vii) in Canada). Where you convert to Canadian dollars before paying the merchant, the conversion looks to us like a disposition against fiat currency for the merchant. Neither Part XXI nor the OECD example settles that case. The full field list is in our guide to <a href="carf-reporting-requirements.html">CARF reporting requirements</a>.</p>"""),
+        ("collect", "What must a processor collect about the merchant's customer?", f"""          <p>A processor must collect the same identity data for a qualifying shopper as for any other reportable user, because the shopper is a crypto-asset user for that payment. Part XXI has no shorter rule for one-off shoppers. Section 299(6) requires the due diligence "when establishing a relationship" with a user. On our reading, a processor with no account relationship should get the self-certification at checkout, before the payment settles.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">What to collect</th><th scope="col">Rule</th><th scope="col">Usual source</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Name, address of residence, date of birth</th><td>s. 299(8)(b); reported under s. 298(1)(a)</td><td>Self-certification, checked against the identity you verify for FINTRAC</td></tr>
+                <tr><th scope="row">Jurisdiction of residence for tax purposes</th><td>s. 299(8)(b)(iii)</td><td>Self-certification</td></tr>
+                <tr><th scope="row">TIN for each reportable jurisdiction</th><td>s. 299(8)(b)(iv); s. 303</td><td>Self-certification; a user who refuses may face a $500 penalty per failure</td></tr>
+                <tr><th scope="row">Signature or positive affirmation</th><td>s. 299(8)(a)</td><td>Checkout step, dated on or before receipt</td></tr>
+                <tr><th scope="row">Reasonableness check</th><td>s. 299(2)(b)</td><td>Compare with your AML/KYC documentation</td></tr>
+                <tr><th scope="row">Entity shopper: legal name, address, tax residence, TIN, active entity status, controlling persons</th><td>s. 299(3), (4), (9)</td><td>Entity self-certification and beneficial ownership records</td></tr>
+                <tr><th scope="row">Payment data: asset type, units, value, date</th><td>s. 298(1)(d)(vi), (4)</td><td>Processor ledger and pricing source</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Keep these records for at least 6 years after the end of the last calendar year they relate to (s. 301(3)). Form design and the reasonableness test are covered in <a href="carf-self-certification.html">CARF self-certification</a>.</p>"""),
+        ("not-covered", "Which crypto payments are not covered by the retail rule?", f"""          <p>The retail rule does not cover a payment of USD 50,000 or less, or a payment made in something that is not a relevant crypto-asset. Section 296(1) excludes central bank digital currencies, specified electronic money products and crypto-assets that the RCASP has adequately determined can't be used for payment or investment.</p>
+          <ul>
+            <li>A specified electronic money product, defined in section 270(1), is a digital representation of a single fiat currency, issued on receipt of funds, represented by a claim on the issuer in that currency, accepted in payment by others, and redeemable at par at any time because of regulatory requirements on the issuer. Under the OECD commentary on Section IV (para. 34), a qualifying stablecoin "is treated as Fiat Currency"; one that misses any condition stays a relevant crypto-asset.</li>
+            <li>A central bank digital currency is "a digital fiat currency issued by a central bank" (s. 270(1)).</li>
+            <li>If the processor is not required to verify the shopper's identity under the PCMLTFA, and the shopper is not otherwise the processor's own customer, the shopper is not a crypto-asset user for the payment. The merchant's side is still reported.</li>
+          </ul>
+          <p>Payments that fall outside CARF can still trigger FINTRAC duties, such as a <a href="large-virtual-currency-transaction-report.html">large virtual currency transaction report</a> or the <a href="fintrac-travel-rule-ministerial-directives.html">travel rule</a>. Our <a href="carf-vs-fintrac-crypto-reporting.html">CARF vs FINTRAC comparison</a> sets the two regimes side by side.</p>"""),
+        ("example", "How does the rule work in a worked example?", f"""          <p>Here is how three payments would be handled, using illustrative figures. A processor registered with FINTRAC as a money services business takes crypto-asset payments for a Canadian car dealer, converts them and pays the dealer in Canadian dollars. A shopper who is resident in France for tax purposes, with no account at the processor, buys a car.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Payment</th><th scope="col">Reportable retail payment transaction?</th><th scope="col">Shopper reported?</th><th scope="col">Reporting outcome</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">25 units of Token X, valued at USD 62,000 (CAD 85,000 at the processor's pricing source)</th><td>Yes, over USD 50,000</td><td>Yes, if the processor must verify identity under the PCMLTFA</td><td>Line (vi) for the shopper: CAD 85,000, 25 units, 1 transaction; identity data with a French TIN. Dealer side reported for the dealer (see above).</td></tr>
+                <tr><th scope="row">USD 30,000 for accessories, a month later</th><td>No, under the threshold</td><td>No</td><td>Dealer side only, reported for the dealer as in row 1 (see above). Not a retail payment, so the shopper isn't reported for it (OECD commentary on Section II, paras. 21 and 23).</td></tr>
+                <tr><th scope="row">A USD 98,000 car paid as two USD 49,000 transfers on the same day</th><td>Our reading: yes, as one payment</td><td>Yes, on the same conditions</td><td>Treat as one reportable retail payment transaction (s. 302; OECD commentary on Section V, para. 16)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The CRA shares data on users resident in partner jurisdictions with those jurisdictions, so the shopper's data would go to France if France is a partner. Processors based outside Canada should read <a href="carf-foreign-crypto-exchanges-canada.html">foreign crypto exchanges and CARF</a>.</p>"""),
+        ("next-steps", "What should crypto payment processors do before 2027?", f"""          <p>A crypto payment processor should confirm whether it is an RCASP and then build the USD 50,000 test and the shopper self-certification into checkout before 1 January 2027. The steps below are our suggestions; the CRA has not prescribed them:</p>
+          <ol>
+            <li>Map each payment flow: who holds the crypto-assets, whether you convert them, and whom you settle with.</li>
+            <li>List the assets you accept and record why any stablecoin is, or is not, a specified electronic money product.</li>
+            <li>Write down your pricing source and timestamp for the USD threshold test, and use them for every payment.</li>
+            <li>Add a self-certification step that opens only when a payment will exceed USD 50,000, and link it to your FINTRAC identity check.</li>
+            <li>Set a rule for split payments and instalment plans, and tag qualifying payments for line (vi).</li>
+          </ol>
+          <p>The full list for all crypto platforms is in our <a href="carf-readiness-checklist.html">CARF readiness checklist</a>. AML Canada doesn't file CARF returns or give tax advice. Our <a href="compliance-programs.html">compliance programs</a> include the KYC procedures the reasonableness check relies on.</p>
+          <p>This page is general information about a new law. Check the CRA's guidance, due in early 2027, and get tax advice for your own situation.</p>"""),
+    ],
+    faqs=[("Is the USD 50,000 CARF threshold per transaction or per year?", "Per transaction: section 296(1) speaks of a transfer for a value exceeding USD 50,000, and the OECD examples test each payment on its own. Splitting a purchase to avoid the threshold risks the anti-avoidance rule in section 302."),
+          ("Does a merchant that accepts crypto have to report under CARF?", "A merchant has no CARF reporting duty as a merchant. The duty falls on the reporting crypto-asset service provider that processes the payment. The merchant is usually the processor's crypto-asset user and is reported by the processor if it is a reportable person."),
+          ("Are stablecoin payments reportable retail payment transactions?", "Only if the stablecoin is a relevant crypto-asset. A stablecoin that meets all 5 conditions of a specified electronic money product in section 270(1) is excluded and treated as fiat currency. Other stablecoins are relevant crypto-assets, so a payment in them over USD 50,000 can qualify."),
+          ("Which currency is used to report the payment?", "Canadian dollars, valued at the time of each transaction in a consistent manner (s. 298(4)). The USD 50,000 figure only decides whether a payment qualifies.")],
+    sources=[("Bill C-31 (45th Parliament, 1st session), Royal Assent text, S.C. 2026, c. 33", CARF13_C31),
+             ("CRA, What is the Crypto-Asset Reporting Framework", CARF13_CRA_WHAT),
+             ("CRA, Crypto-Asset Reporting Framework: who is affected", CARF13_CRA_WHO),
+             ("CRA, Crypto-Asset Reporting Framework: what information is shared", CARF13_CRA_INFO),
+             ("OECD (2023), International Standards for Automatic Exchange of Information in Tax Matters: CARF and commentary", CARF13_OECD),
+             ("FINTRAC, When to verify the identity of persons and entities: money services businesses", CARF13_FIN_ID)],
+    related=["large-virtual-currency-transaction-report.html", "crypto-registration-canada.html", "fintrac-travel-rule-ministerial-directives.html"],
 )
 
 
