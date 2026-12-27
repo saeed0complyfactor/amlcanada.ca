@@ -23,6 +23,109 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-27 Beneficial ownership discrepancy reporting
+# Update post on a duty in force since 1 October 2025. Facts checked 27 December 2026 against SOR/2025-68 (Canada Gazette,
+# Part II, 26 March 2025: ss. 13, 14, 23, 24 and Schedule 7), FINTRAC's beneficial ownership guidance (modified 30 July 2026),
+# MSB identification guidance, changes page and AMP policy, and Corporations Canada's discrepancy reporting and ISC pages.
+# The procedure steps and the provincial-corporation reading are ours and labelled as such.
+BOD_GAZ = "https://gazette.gc.ca/rp-pr/p2/2025/2025-03-26/html/sor-dors68-eng.html"
+BOD_BOR = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng"
+BOD_WHEN = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/client/msb-eng"
+BOD_CHG = "https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng"
+BOD_POL = "https://fintrac-canafe.canada.ca/pen/compliance-conformite/2-eng"
+BOD_CC = "https://ised-isde.canada.ca/site/corporations-canada/en/beneficial-ownership-discrepancy-reporting"
+BOD_ISC = "https://ised-isde.canada.ca/site/corporations-canada/en/individuals-significant-control"
+BOD_FILE = "https://ised-isde.canada.ca/site/corporations-canada/en/individuals-significant-control/individuals-significant-control-file-your-information"
+BOD_FIN = "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/action-minister-finance-national-revenue-combat-financial-crime.html"
+
+POSTS["beneficial-ownership-discrepancy-reporting-msb.html"] = dict(
+    checked="27 December 2026",
+    title="Beneficial Ownership Discrepancy Reports: MSB Rules | AML Canada",
+    desc="MSBs must check high-risk federal corporations against Corporations Canada's database and report material ownership discrepancies within 30 days. How it works.",
+    crumb="Ownership discrepancy reports",
+    h1="Beneficial ownership discrepancy reports: what MSBs must check and file",
+    lede="A money services business (MSB) that rates a federal corporation as high risk must compare the ownership information it collected with Corporations Canada's public database, and report a material discrepancy to Corporations Canada within 30 days. The duty has applied since 1 October 2025 to every reporting entity except title insurers. Reports are filed through a My ISED account, and you must keep the acknowledgement.",
+    label="Update · Regulation",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    kind="update",
+    date="2026-12-27",
+    takeaways=["The check is mandatory for clients incorporated under the Canada Business Corporations Act (CBCA) that you assess as high risk, at the start and during ongoing monitoring.",
+               "A material discrepancy goes to Corporations Canada within 30 days after the day you identify it, unless it is resolved in that time.",
+               "Spelling errors, minor name or address variations and a service address in place of a home address do not count.",
+               "Keep the acknowledgement for five years. Corporations Canada emails it once and it cannot be re-issued."],
+    sections=[
+        ("rule", "What is a beneficial ownership discrepancy report?", f"""          <p>It is a report telling Corporations Canada that its public record of who controls a federal corporation does not match what you found. <a href="{BOD_GAZ}" rel="noopener">SOR/2025-68</a> added the duty to the Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations (PCMLTFR) as section 138.1, and changed section 138(2) to require the database check.</p>
+          <p>Federal corporations file information on their individuals with significant control (ISCs) with Corporations Canada, and part of it is public. You compare that list with the ownership information in your client file: the directors, the people who directly or indirectly own or control at least 25% of the shares, and what you hold on the corporation's ownership, control and structure.</p>
+          <p>The rule is more than a year old, and in our view MSBs have a reason to review it now. The <a href="{BOD_FIN}" rel="noopener">Minister of Finance's instruction of 7 December 2026</a> told FINTRAC to focus its supervisory resources on risks in the MSB registry and on identifying non-compliant MSBs and revoking their registrations. Our post on the <a href="fintrac-not-accepting-new-msb-applications.html">pause on new MSB registrations</a> covers that instruction.</p>"""),
+        ("when", "When does an MSB have to check the database?", f"""          <p>You must check when both of these are true:</p>
+          <ul>
+            <li>the client is a corporation incorporated under the CBCA</li>
+            <li>your risk assessment puts it at high risk of a money laundering or terrorist financing offence</li>
+          </ul>
+          <p>FINTRAC's <a href="{BOD_BOR}" rel="noopener">beneficial ownership guidance</a> says to do this when you first identify the high-risk relationship and again during ongoing monitoring. On our reading, a client that moves from medium to high risk needs the check at that point. Corporations Canada describes the duty as covering active corporations, so confirm the client's status in the database too.</p>
+          <p>Beneficial ownership duties start when you have to verify an entity's identity. For an MSB, that includes <a href="{BOD_WHEN}" rel="noopener">ongoing service agreements</a> for international electronic funds transfers, remittance or foreign exchange, and service agreements to exchange or transfer virtual currency. Our <a href="msb-onboarding-file-review-checklist.html">MSB onboarding file checklist</a> shows what else belongs in that file.</p>
+          <p>The database requirement in section 138(2) names only CBCA corporations. On our reading, a client incorporated under provincial or foreign law is outside the database check and the report, but you still have to obtain its ownership information and take reasonable measures to confirm it.</p>"""),
+        ("material", "What counts as a material discrepancy?", f"""          <p>FINTRAC describes it as a significant inconsistency that could affect the identification of the people who own or control a corporation, or conceal them. Section 138.1(3) lists differences that do not count.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">What you find</th><th scope="col">Material discrepancy?</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">The database lists two ISCs who indirectly and jointly hold at least 25% of the shares, and one of them is missing from your ownership information</th><td>Yes, in FINTRAC's own example</td></tr>
+              <tr><th scope="row">A spelling error or minor variation in a name or address, such as "Tina Grey" and "Tina Grey Johnson" for the same person</th><td>No</td></tr>
+              <tr><th scope="row">A service address in one source and a residential address in the other</th><td>No</td></tr>
+              <tr><th scope="row">Information withheld from the public under a CBCA exception or exemption</th><td>No. FINTRAC's guidance describes a case where the database clearly indicates the exception or exemption</td></tr>
+              <tr><th scope="row">The database covers people your beneficial ownership rules do not capture, or the reverse</th><td>No</td></tr>
+            </tbody>
+          </table></div>
+          <p>The last row matters because the two definitions differ. An <a href="{BOD_ISC}" rel="noopener">ISC</a> can be someone with control in fact who owns no shares, while the PCMLTFR asks you for directors and for people at the 25% ownership or control level. We suggest writing down why whenever you treat a mismatch as a difference in definitions.</p>"""),
+        ("report", "How do you file the report with Corporations Canada?", f"""          <p>The report goes through Corporations Canada's website, and you need two accounts before you can file. Its <a href="{BOD_CC}" rel="noopener">reporting instructions</a> set out these steps:</p>
+          <ol>
+            <li>Enrol in the FINTRAC Web Reporting System if you have not already. Its organization management section shows your legal name, reporting entity number, main location number and address, which the report asks for.</li>
+            <li>Create a My ISED account.</li>
+            <li>Search for the corporation in the federal database, open its page and select "Report an issue" at the bottom.</li>
+            <li>Complete the form with your type of reporting entity, a contact person's name and telephone number, the corporation's name and number, the date you identified the discrepancy and a description of it.</li>
+            <li>Check your own details before you submit. Inaccurate or incomplete reporting entity information may make the report invalid.</li>
+          </ol>
+          <p>Corporations Canada emails an acknowledgement to your contact person within 10 business days. The corporation must have an active status in the database for you to file.</p>"""),
+        ("deadline", "How does the 30-day deadline work?", f"""          <p>The clock starts the day after you identify the discrepancy. If it is resolved within the 30 days, no report is required. You can also file straight away, and FINTRAC says you do not have to check the database again during that period to see whether the record was corrected.</p>
+          <p>After filing, you still have to take reasonable measures to confirm the ownership information in your file. FINTRAC says you may use other reasonable measures to do that. If you cannot confirm it, two things are required:</p>
+          <ul>
+            <li>reasonable measures to verify the identity of the corporation's chief executive officer, or the person performing that role</li>
+            <li>the special measures for high-risk clients, including enhanced <a href="fintrac-ongoing-monitoring-transaction-monitoring.html">ongoing monitoring</a></li>
+          </ul>
+          <p>The suspicious transaction report is a separate duty with its own test. Our guide to <a href="how-to-file-str-fintrac.html">filing an STR</a> explains when it applies.</p>"""),
+        ("penalties", "What are the penalties for missing a report?", f"""          <p>SOR/2025-68 classifies failure to file the report and failure to keep the acknowledgement as minor violations. Those two entries do not cover a failure to consult the database, which falls under section 138(2). Under FINTRAC's <a href="{BOD_POL}" rel="noopener">penalties policy</a> for violations on or after 26 March 2026, a minor violation carries a penalty of $1 to $40,000. The policy's base ranges for a minor violation run from up to $20 for a micro exposure rating to between $5,200 and $12,000 for a very high one, and FINTRAC can then adjust the amount. An earlier policy applies to violations before 26 March 2026.</p>
+          <p>FINTRAC's <a href="{BOD_CHG}" rel="noopener">changes page</a> says that in the first year after new obligations come into force it emphasizes engagement, outreach and guidance, to build understanding among new reporting entities. On our reading, an MSB should not rely on that approach for a duty that has applied since 1 October 2025.</p>"""),
+        ("procedure", "What should an MSB add to its compliance program?", """          <p>These are our suggestions for building the check into your procedures:</p>
+          <ol>
+            <li>Record each corporate client's governing law at onboarding, so you can list your CBCA clients.</li>
+            <li>Make the database check a required step whenever a CBCA client is rated high risk, and repeat it at each monitoring review.</li>
+            <li>Save a dated copy of the ISC information you viewed, with the reviewer's name and conclusion.</li>
+            <li>Log the date a discrepancy was identified and the date the 30 days end.</li>
+            <li>Set up the My ISED account now and decide who files.</li>
+            <li>Send acknowledgements to a shared mailbox and store them with the client file.</li>
+            <li>Go back through CBCA clients rated high risk since 1 October 2025 and confirm the check was done.</li>
+          </ol>
+          <p>Because the trigger is your own rating, the <a href="fintrac-risk-assessment-msb.html">risk assessment</a> should explain why a client is or is not high risk. Our <a href="compliance-programs.html">compliance program page</a> explains what written policies and procedures include.</p>"""),
+        ("own", "What if your MSB is a federal corporation?", f"""          <p>Your bank is a reporting entity too, and it runs the same comparison on you if it rates your business as high risk. Most CBCA corporations must <a href="{BOD_FILE}" rel="noopener">file ISC information</a> every year with their annual return and within 15 days of recording a change in their ISC register. Corporations Canada <a href="{BOD_ISC}" rel="noopener">excludes</a> reporting issuers, corporations listed on a designated stock exchange, Crown corporations and their wholly owned subsidiaries from the ISC register requirement. After a share sale or a new investor, we suggest checking that the filing, the register and the details you gave your bank are consistent. Our guide to <a href="fintrac-msb-change-of-ownership.html">MSB ownership changes</a> covers the FINTRAC side.</p>"""),
+    ],
+    faqs=[("Do we send the discrepancy report to FINTRAC?", "No. It goes to Corporations Canada through its online application. You will need the reporting entity number FINTRAC assigned to you, because a report without it is invalid."),
+          ("Can we report a discrepancy on a client that is not high risk?", "Yes. Corporations Canada accepts voluntary reports on CBCA corporations that do not pose a high risk. FINTRAC's guidance gives the same option for low-risk corporations."),
+          ("How long do we keep the acknowledgement?", "Five years from the day the record was created. FINTRAC notes that acknowledgements cannot be re-issued, so save the email when it arrives."),
+          ("Does the rule apply to virtual currency dealers and foreign MSBs?", "Yes. FINTRAC's beneficial ownership guidance applies to all reporting entities except title insurers. The check applies to clients that are CBCA corporations rated as high risk."),
+          ("What if the client says the Corporations Canada record is out of date?", "We suggest asking for evidence, such as the securities register, and asking the client to correct its filing. If the discrepancy is resolved within 30 days after the day you identified it, you do not have to report it. Otherwise, you must report it within those 30 days.")],
+    sources=[("Canada Gazette, Part II, SOR/2025-68, amendments to the PCMLTFR and the penalties regulations", BOD_GAZ),
+             ("FINTRAC, Beneficial ownership requirements", BOD_BOR),
+             ("FINTRAC, When to verify the identity of persons and entities: money services businesses", BOD_WHEN),
+             ("FINTRAC, Modernization and upcoming changes impacting reporting entities", BOD_CHG),
+             ("FINTRAC, Administrative Monetary Penalties Policy", BOD_POL),
+             ("Corporations Canada, Beneficial ownership discrepancy reporting", BOD_CC),
+             ("Corporations Canada, Individuals with significant control", BOD_ISC),
+             ("Corporations Canada, Individuals with significant control: file your information", BOD_FILE),
+             ("Department of Finance, Action by the Minister of Finance and National Revenue to combat financial crime", BOD_FIN)],
+    related=["msb-onboarding-file-review-checklist.html", "fintrac-risk-assessment-msb.html", "how-msbs-can-avoid-fintrac-fines.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-25 Proposed Stablecoin Regulations and the RPAA
 # Update post. Facts checked 25 December 2026 against the proposed Stablecoin Regulations and their regulatory impact
 # analysis statement (Canada Gazette, Part I, 24 October 2026), the Department of Finance stablecoin framework page,
