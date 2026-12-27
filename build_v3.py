@@ -105,7 +105,7 @@ def jsonld(path):
     if path in ("", "index.html"):
         graph = [{
             "@type": "Organization", "@id": ORG_ID, "name": "AML Canada", "legalName": OPERATOR,
-            "url": SITE, "sameAs": [LINKEDIN],
+            "url": SITE, "sameAs": [LINKEDIN, X_PROFILE],
             "logo": {"@type": "ImageObject", "@id": SITE + "#logo", "url": SITE + "icon-512.png", "contentUrl": SITE + "icon-512.png", "width": 512, "height": 512},
             "image": SITE + "og-default.png",
             "description": "AML and regulatory compliance services in Canada: FINTRAC registration, compliance programs, effectiveness reviews and training.",
@@ -367,6 +367,7 @@ FORM = f"""        <form class="form" novalidate data-consult>
 
 # ---------------------------------------------------------------- footer
 LINKEDIN = "https://www.linkedin.com/company/amlcanada/"
+X_PROFILE = "https://x.com/amlcanada_ca"
 
 
 def footer():
@@ -401,6 +402,7 @@ def footer():
         <a href="https://wa.me/18078060444" rel="noopener">WhatsApp</a>
         <a href="{TELEGRAM}" rel="noopener">Telegram</a>
         <a href="{LINKEDIN}" rel="noopener">LinkedIn</a>
+        <a href="{X_PROFILE}" rel="noopener">X (Twitter)</a>
         <address>{"<br>".join(ADDRESS_LINES[:2])}</address>
       </div>
     </div>
