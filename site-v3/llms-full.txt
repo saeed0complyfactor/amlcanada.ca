@@ -10494,23 +10494,23 @@ Sources: [FINTRAC, Compliance program requirements](https://fintrac-canafe.canad
 
 URL: https://amlcanada.ca/real-time-rail-rpaa-digital-wallets.html
 
-Real-Time Rail access is now open to payment service providers (PSPs) registered under the RPAA, through Payments Canada membership, and Payments Canada targets the system's launch for Q4 2026. Separately, Bill C-15 added a payment function for tokenized payment instruments and private keys, which came into force on 1 December 2026.
+Real-Time Rail access is now open to payment service providers (PSPs) registered under the RPAA, through Payments Canada membership, and Payments Canada launched the system on 9 November 2026. Separately, Bill C-15 added a payment function for tokenized payment instruments and private keys, which came into force on 1 December 2026.
 
 **Key points:**
 - Since September 2025, the Canadian Payments Act lets RPAA-registered PSPs apply to become members of Payments Canada.
 - RTR participation needs RPAA registration, Payments Canada membership and a settlement route, in that order.
-- Payments Canada targets an RTR launch in Q4 2026, with onboarding phases running to Q3 2027.
+- Payments Canada launched the RTR on 9 November 2026, with onboarding phases running to Q3 2027.
 - The new tokenized-instrument and private-key payment function has been in force since 1 December 2026, and the Bank's criteria now explain it.
 
 ### Which two changes affect PSPs, and where do they stand?
 
-The first change lets registered PSPs connect to Canada's national payment systems, including the Real-Time Rail (RTR). The second widens the RPAA's list of payment functions to cover wallet-style services. Both are now in force. The Real-Time Rail details are as of 3 November 2026, and the wallet rows were updated on 5 December 2026.
+The first change lets registered PSPs connect to Canada's national payment systems, including the Real-Time Rail (RTR). The second widens the RPAA's list of payment functions to cover wallet-style services. Both are now in force. The Real-Time Rail details are as of 3 November 2026, and the wallet rows were updated on 5 December 2026. The launch status was updated on 29 December 2026.
 
 | Change | Source | Status | What PSPs should do now |
 
 | RPAA-registered PSPs can become Payments Canada members | Canadian Payments Act paragraph 4(2)(i), added by S.C. 2024, c. 15, s. 220 | In force since September 25, 2025. Payments Canada reported 22 new members in the first year | Confirm your RPAA registration is current, then contact Payments Canada about membership |
 
-| PSP participation in the RTR | Payments Canada's PSP participation page and the RTR By-law and Rules | By-law and Rules in force since August 24, 2026. Launch targeted for Q4 2026 | Choose a participation model and a connection method |
+| PSP participation in the RTR | Payments Canada's PSP participation page and the RTR By-law and Rules | By-law and Rules in force since August 24, 2026. Launched November 9, 2026, with participants joining in phases | Choose a participation model and a connection method |
 
 | Bank of Canada settlement accounts for RTR participants | Bank of Canada settlement account policies, last updated July 31, 2026 | Open to members, or entities eligible for membership, that meet Payments Canada's requirements | Decide between your own settlement account and a settlement agent |
 
@@ -10546,9 +10546,9 @@ A PSP can connect directly to exchange, clear and settle payments, or offer an R
 
 For direct settlement, the Bank of Canada's [settlement account policies](https://www.bankofcanada.ca/core-functions/financial-system/bank-canadas-settlement-account-policies-for-payments-canada-payment-systems/) (last updated July 31, 2026) require an applicant to be a member of Payments Canada, or eligible to become one, and to meet Payments Canada's operational, technical and security requirements. The applicant then emails the Bank for a form.
 
-### When does the Real-Time Rail launch?
+### When did the Real-Time Rail launch?
 
-Payments Canada's [testing and launch page](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch), checked 3 November 2026, targets a Q4 2026 launch with the first participants connecting directly to the RTR Exchange. Its target timeline then runs through 2027:
+Payments Canada [launched the Real-Time Rail](https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy) on 9 November 2026, and participants are joining in phases. Its [testing and launch page](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch), checked 29 December 2026, sets these targets for 2027:
 
 - **Q1 2027:** the first participants migrating Interac e-Transfer clearing and settlement.
 
@@ -10556,7 +10556,7 @@ Payments Canada's [testing and launch page](https://www.payments.ca/systems-serv
 
 - **Q3 2027:** all participants in the initial launch phases at full transaction volumes.
 
-Canadian Payments Association By-law No. 10, the RTR By-law, was registered as [SOR/2026-133](https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors133-eng.html) on June 18, 2026, and Payments Canada [said](https://www.payments.ca/critical-milestone-achieved-law-and-rules-approved-canadas-real-time-rail) the By-law and the RTR Rules took effect on August 24, 2026. Bank staff said at the 2 November session that the RTR is "expected to launch soon with a phase rollout continuing through 2027." Payments Canada hadn't announced the launch as of 3 November 2026.
+Canadian Payments Association By-law No. 10, the RTR By-law, was registered as [SOR/2026-133](https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors133-eng.html) on June 18, 2026, and Payments Canada [said](https://www.payments.ca/critical-milestone-achieved-law-and-rules-approved-canadas-real-time-rail) the By-law and the RTR Rules took effect on August 24, 2026. Our [post on the launch](https://amlcanada.ca/real-time-rail-launch-prominent-payment-system-psp.html) covers what it means for PSPs and MSBs.
 
 In its [July 2026 quarterly update](https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q3), Payments Canada said there is no forced deadline for new participants to join. Each one goes live when it's ready, in the launch sequence.
 
@@ -10582,7 +10582,7 @@ Two limits still apply after the change. A payment function only makes an activi
 
 ### What should PSPs do now?
 
-Map your wallet features, plan any RPAA notices, choose an RTR route, confirm the RTR prerequisites and update your framework. None of these steps has to wait for the RTR launch:
+Map your wallet features, plan any RPAA notices, choose an RTR route, confirm the RTR prerequisites and update your framework. You can start all of them now:
 
 - **Map wallet features.** List each feature that transmits or maintains a token, encrypted credential or private key for an end user, and each payment function that covers it, including the new one.
 
@@ -10600,13 +10600,13 @@ If you aren't registered yet, RTR access starts with the RPAA application. Our [
 
 **Can PSPs join the Real-Time Rail?** Yes, a non-bank PSP can if it's registered with the Bank of Canada under the RPAA. It must then become a Payments Canada member, apply separately for RTR participation and arrange settlement through its own Bank of Canada account or a settlement agent.
 
-**When is the Real-Time Rail launching?** Payments Canada's testing and launch page, checked 3 November 2026, targets a Q4 2026 launch. Participants then join in phases, with all initial-phase participants at full volumes targeted for Q3 2027.
+**When did the Real-Time Rail launch?** Payments Canada launched it on 9 November 2026. Participants are joining in phases, with all initial-phase participants at full volumes targeted for Q3 2027.
 
 **Is the RPAA digital wallet amendment in force?** Yes. Order in Council P.C. 2026-1165 brought section 604 of the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3) into force on December 1, 2026.
 
 **Do digital wallet providers need to register under the RPAA?** Many already do, because storing an end user's details for future transfers counts as maintaining an account. Since December 1, 2026, the new payment function also expressly covers transmitting or maintaining tokenized payment instruments and private keys.
 
-Sources: [Canadian Payments Act](https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html); [Fall Economic Statement Implementation Act, 2023, S.C. 2024, c. 15](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2024_15/FullText.html); [LEGISinfo, Bill C-59 (44th Parliament, 1st Session)](https://www.parl.ca/legisinfo/en/bill/44-1/c-59); [Budget 2025 Implementation Act, No. 1, S.C. 2026, c. 3](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html); [LEGISinfo, Bill C-15 (45th Parliament, 1st Session)](https://www.parl.ca/legisinfo/en/bill/45-1/c-15); [Library of Parliament, Legislative Summary of Bill C-15](https://lop.parl.ca/sites/default/files/researchpublications/legislativesummaries/pdf/45-1/45-1-c15-e.pdf); [Budget 2025, Chapter 1](https://budget.canada.ca/2025/report-rapport/chap1-en.html); [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Retail Payment Activities Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html); [Payments Canada, Membership](https://www.payments.ca/connect/membership); [Payments Canada, Payment service provider participation](https://www.payments.ca/connect/membership/payment-service-provider-participation); [Payments Canada, RTR testing and launch](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch); [Payments Canada, RTR frequently asked questions](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/frequently-asked-questions); [Payments Canada, Canadian Payments Act changes implemented (September 29, 2025)](https://www.payments.ca/expanded-access-critical-payment-infrastructure-will-drive-competition-and-growth-canada); [Payments Canada, Six new members (October 1, 2026)](https://www.payments.ca/payments-canada-welcomes-six-new-members-expanded-membership-eligibility-reaches-one-year-milestone); [Payments Canada, RTR By-law and Rules approved (June 30, 2026)](https://www.payments.ca/critical-milestone-achieved-law-and-rules-approved-canadas-real-time-rail); [Canada Gazette, Part II, SOR/2026-133 (By-law No. 10, RTR)](https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors133-eng.html); [Payments Canada, RTR quarterly update 2026 Q3 (July 9, 2026)](https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q3); [Bank of Canada, Settlement account policies for Payments Canada payment systems](https://www.bankofcanada.ca/core-functions/financial-system/bank-canadas-settlement-account-policies-for-payments-canada-payment-systems/); [Bank of Canada, Criteria for registering payment service providers](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Order in Council P.C. 2026-1165](https://orders-in-council.canada.ca/attachment.php?attach=49376&lang=en&pc-number=2026-1165). Checked 3 November 2026.
+Sources: [Canadian Payments Act](https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html); [Fall Economic Statement Implementation Act, 2023, S.C. 2024, c. 15](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2024_15/FullText.html); [LEGISinfo, Bill C-59 (44th Parliament, 1st Session)](https://www.parl.ca/legisinfo/en/bill/44-1/c-59); [Budget 2025 Implementation Act, No. 1, S.C. 2026, c. 3](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html); [LEGISinfo, Bill C-15 (45th Parliament, 1st Session)](https://www.parl.ca/legisinfo/en/bill/45-1/c-15); [Library of Parliament, Legislative Summary of Bill C-15](https://lop.parl.ca/sites/default/files/researchpublications/legislativesummaries/pdf/45-1/45-1-c15-e.pdf); [Budget 2025, Chapter 1](https://budget.canada.ca/2025/report-rapport/chap1-en.html); [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Retail Payment Activities Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html); [Payments Canada, Membership](https://www.payments.ca/connect/membership); [Payments Canada, Payment service provider participation](https://www.payments.ca/connect/membership/payment-service-provider-participation); [Payments Canada: Canada launches the Real-Time Rail (9 November 2026)](https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy); [Payments Canada, RTR testing and launch](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/testing-and-launch); [Payments Canada, RTR frequently asked questions](https://www.payments.ca/systems-services/payment-systems/real-time-rail-payment-system/frequently-asked-questions); [Payments Canada, Canadian Payments Act changes implemented (September 29, 2025)](https://www.payments.ca/expanded-access-critical-payment-infrastructure-will-drive-competition-and-growth-canada); [Payments Canada, Six new members (October 1, 2026)](https://www.payments.ca/payments-canada-welcomes-six-new-members-expanded-membership-eligibility-reaches-one-year-milestone); [Payments Canada, RTR By-law and Rules approved (June 30, 2026)](https://www.payments.ca/critical-milestone-achieved-law-and-rules-approved-canadas-real-time-rail); [Canada Gazette, Part II, SOR/2026-133 (By-law No. 10, RTR)](https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors133-eng.html); [Payments Canada, RTR quarterly update 2026 Q3 (July 9, 2026)](https://www.payments.ca/canadas-real-time-rail-quarterly-update-jude-pinto-2026-q3); [Bank of Canada, Settlement account policies for Payments Canada payment systems](https://www.bankofcanada.ca/core-functions/financial-system/bank-canadas-settlement-account-policies-for-payments-canada-payment-systems/); [Bank of Canada, Criteria for registering payment service providers](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Order in Council P.C. 2026-1165](https://orders-in-council.canada.ca/attachment.php?attach=49376&lang=en&pc-number=2026-1165). Checked 3 November 2026.
 
 ---
 
