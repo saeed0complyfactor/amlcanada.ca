@@ -4,7 +4,7 @@
 
 ## Services
 
-- [Outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html): Outsourced AML compliance in Canada: a compliance officer (MLRO) for onboarding reviews, FINTRAC reports and AML policies. US$1,500 a month for 10 hours.
+- [Outsourced compliance officer](https://amlcanada.ca/outsourced-compliance-officer.html): Outsourced AML compliance in Canada: a compliance officer (CAMLO/MLRO) for onboarding reviews, FINTRAC reports and AML policies. US$1,500 a month for 10 hours.
 - [MSB registration](https://amlcanada.ca/msb-registration.html): FINTRAC registration for money services businesses, foreign MSBs and virtual currency (crypto) dealers. Fixed fee US$3,500, prepared and submitted with you.
 - [Compliance programs](https://amlcanada.ca/compliance-programs.html): FINTRAC compliance program documents under the PCMLTFA: policies and procedures, risk assessment, training and review plans. Fixed fee US$3,500.
 - [Canadian business address](https://amlcanada.ca/canadian-address.html): A Canadian business address for foreign MSBs and companies entering Canada, for your setup, banking and partners. US$200 per month, terms agreed in writing.

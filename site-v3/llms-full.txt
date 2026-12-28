@@ -100,9 +100,9 @@ Your business remains the reporting entity even when we do the work, and your se
 
 - We agree in writing who signs off on what, including reports and policy changes.
 
-### A fractional compliance officer
+### Fractional CAMLO vs outsourced AML compliance
 
-"Fractional" usually means a part-time compliance officer from outside your business who is paid for the hours used. That's how our service works: US$1,500 per month for 10 hours, with further 10-hour blocks added as your customers, products and markets grow. You get an experienced officer without the cost of a full-time senior hire, and the arrangement can later be handed to an in-house officer we help you hire and train.
+A fractional CAMLO and an outsourced AML compliance officer are usually the same service. "Fractional" usually means a part-time compliance officer from outside your business who is paid for the hours used. That's how our service works: US$1,500 per month for 10 hours, with further 10-hour blocks added as your customers, products and markets grow. You get an experienced officer without the cost of a full-time senior hire, and the arrangement can later be handed to an in-house officer we help you hire and train.
 
 ### What FINTRAC checks about your compliance officer
 
@@ -118,7 +118,7 @@ The titles differ by country and by firm. In the UK and Europe the role is usual
 
 **Can a business outsource its compliance officer in Canada?** Many businesses use an outside compliance officer, or outside support for the person they appoint. FINTRAC's guidance doesn't specifically address external appointments. Your business stays responsible for its obligations, and the compliance officer needs the authority and access to senior management to do the job, so we set out authority, access and sign-off in writing.
 
-**What does an outsourced compliance officer cost?** US$1,500 per month for 10 hours. You can add further 10-hour blocks each month as your business grows.
+**How much does an outsourced AML compliance officer (CAMLO) cost?** US$1,500 per month for 10 hours. You can add further 10-hour blocks each month as your business grows.
 
 **What is an MLRO in Canada?** MLRO means money laundering reporting officer, a title used mainly in the UK and Europe. The Canadian equivalent under the PCMLTFA is the compliance officer, which some Canadian firms call the CAMLO (chief anti-money laundering officer).
 

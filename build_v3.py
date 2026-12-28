@@ -736,7 +736,7 @@ PAGES["pricing.html"] = (
     + faq_block([
         ("How much does FINTRAC MSB registration cost?", "FINTRAC charges no registration fee. Our fee to prepare and support your registration is a fixed US$3,500."),
         ("How much does an AML compliance program cost?", "A fixed US$3,500 for 14 PCMLTFA compliance program documents."),
-        ("How much does an outsourced compliance officer cost?", "US$1,500 per month for 10 hours, with hours that scale as your business grows."),
+        ("How much does outsourced AML compliance cost?", "US$1,500 per month for 10 hours, with hours that scale as your business grows."),
         ("How much does RPAA registration cost?", "Our fee is a fixed US$3,500, plus the Bank of Canada's one-time application fee (CA$2,500 when introduced, indexed to inflation each year), paid to the Bank. The RPAA compliance program is a further US$3,500."),
         ("How much does a registered MSB cost to buy?", "Acquisitions start from €28,000, depending on the company."),
         ("How much does it cost to incorporate a company in Canada?", "Our fee is a fixed US$1,500, usually done within a few hours to 24 hours. Government filing fees are separate."),
@@ -1335,8 +1335,8 @@ for _f in JOBS:
 
 _roles = ("\n".join(f'          <p><a href="{f}"><strong>{escape(JOBS[f]["title"])}</strong></a><br>{job_facts(JOBS[f])}</p>' for f in OPEN_JOBS)
           or f'          <p>We have no open roles right now. You\'re welcome to send your CV to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
-PAGES["careers.html"] = legal_page("careers.html", "Careers", "Careers at AML Canada",
-    "Jobs at AML Canada: compliance officer and MLRO roles in Mississauga, and fractional director roles for MSB and payment clients across Canada.", [
+PAGES["careers.html"] = legal_page("careers.html", "Careers", "AML jobs and careers at AML Canada",
+    "AML jobs in Canada: compliance officer and MLRO roles in Mississauga, and fractional director roles for MSB and payment clients across Canada.", [
         ("open", "Open roles", _roles),
         ("work", "What we do", P(
             f"AML Canada is an AML and FINTRAC compliance consultancy operated by {OPERATOR}. We help money services businesses, virtual currency dealers, payment service providers and fintechs register, build and run their compliance programs, prepare for FINTRAC examinations and train their staff.",
@@ -1344,7 +1344,7 @@ PAGES["careers.html"] = legal_page("careers.html", "Careers", "Careers at AML Ca
         ("apply", "How to apply", P(
             "Choose a role above and apply on its page with your CV. We read every application and contact the people we'd like to interview.",
             f"Questions about a role? Write to <a href=\"mailto:{EMAIL}\">{EMAIL}</a>.")),
-    ]).replace(f"Last updated {UPDATED}. AML Canada is operated by {OPERATOR}.", "Compliance officer and MLRO roles in Mississauga, and fractional director roles across Canada.")
+    ]).replace("Careers | AML Canada", "AML Jobs and Careers in Canada | AML Canada").replace(f"Last updated {UPDATED}. AML Canada is operated by {OPERATOR}.", "Compliance officer and MLRO roles in Mississauga, and fractional director roles across Canada.")
 
 PAGES["careers-thanks.html"] = (head("Application received | AML Canada", "Thank you for applying to AML Canada.", "careers-thanks.html",
                                      robots='\n  <meta name="robots" content="noindex">') + nav("careers.html") + f"""  <main id="main">
