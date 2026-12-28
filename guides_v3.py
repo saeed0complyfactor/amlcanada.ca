@@ -2766,12 +2766,12 @@ SR1_REGREGS = "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2007-121/Full
 
 GUIDES["msb-compliance-officer-requirements-canada.html"] = dict(
     checked="11 November 2026",
-    modified="2026-12-05",
-    title="FINTRAC Compliance Officer Requirements, With MSB Specifics | AML Canada",
+    modified="2026-12-29",
+    title="FINTRAC MSB Compliance Officer Requirements in Canada | AML Canada",
     desc="FINTRAC compliance officer requirements: who can be the AML compliance officer, what the law requires versus what FINTRAC expects, MSB specifics and outsourcing.",
     crumb="FINTRAC compliance officer requirements",
-    h1="FINTRAC compliance officer requirements, with MSB specifics",
-    lede="The core FINTRAC compliance officer requirement is short: every business FINTRAC regulates must appoint a person responsible for implementing its compliance program. Most of what people call requirements, such as seniority, independence and knowledge, comes from FINTRAC's guidance, and this guide marks which is which, using money services businesses (MSBs) as the example.",
+    h1="FINTRAC MSB compliance officer requirements in Canada",
+    lede="The core FINTRAC compliance officer requirement is short: every business FINTRAC regulates must appoint a person responsible for implementing its compliance program. Most of what people call requirements, such as seniority, independence and knowledge, comes from FINTRAC's guidance, and this guide marks which is which, using the MSB compliance officer, the one a money services business appoints, as the example.",
     label="Guide · Compliance officer",
     service="outsourced-compliance-officer.html",
     date="2026-11-11",

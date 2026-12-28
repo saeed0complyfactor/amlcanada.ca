@@ -100,7 +100,7 @@ Your business remains the reporting entity even when we do the work, and your se
 
 - We agree in writing who signs off on what, including reports and policy changes.
 
-### Fractional CAMLO vs outsourced AML compliance
+### Fractional compliance officer (CAMLO) vs outsourced AML compliance
 
 A fractional CAMLO and an outsourced AML compliance officer are usually the same service. "Fractional" usually means a part-time compliance officer from outside your business who is paid for the hours used. That's how our service works: US$1,500 per month for 10 hours, with further 10-hour blocks added as your customers, products and markets grow. You get an experienced officer without the cost of a full-time senior hire, and the arrangement can later be handed to an in-house officer we help you hire and train.
 
@@ -117,6 +117,8 @@ The titles differ by country and by firm. In the UK and Europe the role is usual
 ### Questions
 
 **Can a business outsource its compliance officer in Canada?** Many businesses use an outside compliance officer, or outside support for the person they appoint. FINTRAC's guidance doesn't specifically address external appointments. Your business stays responsible for its obligations, and the compliance officer needs the authority and access to senior management to do the job, so we set out authority, access and sign-off in writing.
+
+**Can you act as our MSB compliance officer?** Yes. We act as the part-time compliance officer for money services businesses (MSBs) and foreign MSBs: second-line onboarding review, advice on difficult cases, FINTRAC reporting, and keeping policies and risk assessments current. Your business stays responsible for its obligations. Our guide to <a href="msb-compliance-officer-requirements-canada.html">MSB compliance officer requirements</a> explains what FINTRAC expects of the role.
 
 **How much does an outsourced AML compliance officer (CAMLO) cost?** US$1,500 per month for 10 hours. You can add further 10-hour blocks each month as your business grows.
 
@@ -10352,11 +10354,11 @@ Sources: [FINTRAC, Answer clarification requests, update, renew or cancel your r
 
 ---
 
-## Guide: FINTRAC compliance officer requirements, with MSB specifics
+## Guide: FINTRAC MSB compliance officer requirements in Canada
 
 URL: https://amlcanada.ca/msb-compliance-officer-requirements-canada.html
 
-The core FINTRAC compliance officer requirement is short: every business FINTRAC regulates must appoint a person responsible for implementing its compliance program. Most of what people call requirements, such as seniority, independence and knowledge, comes from FINTRAC's guidance, and this guide marks which is which, using money services businesses (MSBs) as the example.
+The core FINTRAC compliance officer requirement is short: every business FINTRAC regulates must appoint a person responsible for implementing its compliance program. Most of what people call requirements, such as seniority, independence and knowledge, comes from FINTRAC's guidance, and this guide marks which is which, using the MSB compliance officer, the one a money services business appoints, as the example.
 
 **Key points:**
 - The law requires you to appoint a person responsible for implementing your compliance program. FINTRAC's guidance sets out the authority and knowledge that person needs.
