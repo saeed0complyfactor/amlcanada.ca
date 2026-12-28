@@ -7430,7 +7430,7 @@ Each province sets its own rules, so the Ontario answer doesn't carry over. In [
 
 Where you go depends on what the document is for. Ontario says court affidavits can be sworn before a court official at the courthouse where you file, and ServiceOntario centres that offer commissioner services can commission affidavits needed for Ontario government services. ServiceOntario doesn't commission oaths for certain legal, financial or federal purposes. Municipal licence and zoning affidavits can be sworn before a clerk at city hall.
 
-For private and commercial documents, you need a notary or commissioner of your own choosing. Official Documents Services says it has no in-house notary. For corporate documents going abroad, our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process, with notarization by a licensed Ontario partner notary. AML Canada isn't a notary or commissioner itself.
+For private and commercial documents, you need a notary or commissioner of your own choosing. Official Documents Services says it has no in-house notary. For corporate documents going abroad, our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process, with notarization by a licensed Ontario partner notary. AML Canada isn't a notary or commissioner itself.
 
 ### Questions
 
@@ -7548,7 +7548,7 @@ The official pages we checked don't set fees for notaries or lawyers, so ask for
 
 For corporate records going abroad, such as articles or resolutions, the receiving bank or regulator decides whether a Corporations Canada certified copy will do or a notarized and apostilled copy is needed. Our guide to [apostilling corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) lists which records need notarizing, and our comparison of a [commissioner of oaths vs a notary public](https://amlcanada.ca/commissioner-of-oaths-vs-notary-public.html) explains what each may sign.
 
-Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates this for corporate documents only, with notarization by a licensed Ontario partner notary or lawyer. AML Canada isn't a notary and doesn't handle personal documents such as birth certificates, degrees or police checks.
+Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates this for corporate documents only, with notarization by a licensed Ontario partner notary or lawyer. AML Canada isn't a notary and doesn't handle personal documents such as birth certificates, degrees or police checks.
 
 ### Questions
 
@@ -7688,7 +7688,7 @@ Since June 20, 2025, a [Global Affairs Canada tool](https://international.canada
 
 - a document issued outside B.C.
 
-For company records going to a foreign bank or regulator, see our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html). Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary.
+For company records going to a foreign bank or regulator, see our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html). Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary.
 
 ### Questions
 
@@ -7800,7 +7800,7 @@ If Alberta can't apostille a document, it returns the document and explains why 
 
 Alberta issues an apostille for all documents, even when the destination country hasn't signed the Apostille Convention. A document going to a non-member country may still need legalization by that country's foreign representative office, and Alberta tells applicants to contact the country's [representative in Canada](https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng). Alberta's page doesn't set translation rules, so ask the receiving party whether it needs a translation and whether that translation needs an apostille too.
 
-Our national guide to [getting an apostille in Canada](https://amlcanada.ca/apostille-canada-guide.html) compares every competent authority. For corporate documents, our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process, with notarization by a licensed Ontario partner notary. Because that notary is in Ontario, Global Affairs Canada's rule sends those documents to Ontario's competent authority. Personal documents such as birth certificates and degrees are outside that service.
+Our national guide to [getting an apostille in Canada](https://amlcanada.ca/apostille-canada-guide.html) compares every competent authority. For corporate documents, our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process, with notarization by a licensed Ontario partner notary. Because that notary is in Ontario, Global Affairs Canada's rule sends those documents to Ontario's competent authority. Personal documents such as birth certificates and degrees are outside that service.
 
 ### Questions
 
@@ -7924,7 +7924,7 @@ Quebec lists these [reasons for refusing a request](https://www.quebec.ca/en/jus
 
 Certificates from the Registraire des entreprises du Québec, such as a certificate of regularity, appear on Quebec's list of documents it can apostille. Company records you prepare yourself, like resolutions or a power of attorney, are private documents and need a lawyer's or notary's official certificate first.
 
-If a Quebec document is notarized in Ontario, [Global Affairs Canada](https://international.canada.ca/en/global-affairs/services/document-authentication/requirements) says it goes to Ontario's competent authority, wherever it was issued. Our guide to [apostilling corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers what foreign banks and regulators ask for. Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary. A [certified true copy](https://amlcanada.ca/certified-true-copy-canada.html) is a separate step that our guide explains.
+If a Quebec document is notarized in Ontario, [Global Affairs Canada](https://international.canada.ca/en/global-affairs/services/document-authentication/requirements) says it goes to Ontario's competent authority, wherever it was issued. Our guide to [apostilling corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers what foreign banks and regulators ask for. Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary. A [certified true copy](https://amlcanada.ca/certified-true-copy-canada.html) is a separate step that our guide explains.
 
 ### Questions
 
@@ -8066,7 +8066,7 @@ ODS says it will only authenticate a document if the request meets its condition
 
 A recipient can check an Ontario apostille on the [ODS verification page](https://www.officialdocuments.mgcs.gov.on.ca/en-US/validity-check/) with the apostille number and issue date. The tool covers apostilles issued after January 11, 2024; certificates of authentication are verified by contacting ODS.
 
-Our general guide covers [apostilles across Canada](https://amlcanada.ca/apostille-canada-guide.html), and our guide to [apostilling corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers records for foreign banks and regulators. Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary or lawyer. We aren't a notary, and we don't handle personal documents.
+Our general guide covers [apostilles across Canada](https://amlcanada.ca/apostille-canada-guide.html), and our guide to [apostilling corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers records for foreign banks and regulators. Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates corporate documents only, with notarization by a licensed Ontario partner notary or lawyer. We aren't a notary, and we don't handle personal documents.
 
 ### Questions
 
@@ -8172,7 +8172,7 @@ The fastest route is a complete, eligible document sent to the right competent a
 
 Global Affairs Canada offers no expedited service and considers priority processing only for urgent, exceptional circumstances outside your control. It says processing times are the same whether you apply directly or through a third-party service provider.
 
-For corporate records going to a foreign bank or regulator, see our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html). Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the chain for corporate documents only. AML Canada is not a notary; a licensed Ontario partner notary or lawyer does the notarization, and the fee is quoted per document set, with government fees separate.
+For corporate records going to a foreign bank or regulator, see our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html). Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the chain for corporate documents only. AML Canada is not a notary; a licensed Ontario partner notary or lawyer does the notarization, and the fee is quoted per document set, with government fees separate.
 
 ### Questions
 
@@ -12546,7 +12546,7 @@ Each bank, payment partner and regulator sets its own requirements, and the dest
 
 Our general guide to [getting an apostille in Canada](https://amlcanada.ca/apostille-canada-guide.html) covers the steps, authorities and fees for any document.
 
-### Federal corporations: Corporations Canada documents
+### Certificate of incorporation and other Corporations Canada documents
 
 Documents issued by the Government of Canada go to Global Affairs Canada. Its [document eligibility tool](https://apostille-gac.powerappsportals.com/en/search-document/) treats corporate documents differently by type:
 
@@ -12620,7 +12620,7 @@ The authorities list these reasons on their official pages:
 
 - a missing fee or incomplete request form.
 
-Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) checks each corporate document against these rules before it is notarized by our licensed Ontario partner notary and submitted. If you're still setting up, start with [company incorporation](https://amlcanada.ca/incorporation-canada.html).
+Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) checks each corporate document against these rules before it is notarized by our licensed Ontario partner notary and submitted. If you're still setting up, start with [company incorporation](https://amlcanada.ca/incorporation-canada.html).
 
 ### Questions
 
@@ -12730,7 +12730,7 @@ Apostilles from Global Affairs Canada don't expire. Before January 11, 2024, Glo
 
 For a country that hasn't joined the Convention, the document may need legalization at that country's embassy, high commission or consulate after it's authenticated in Canada. Ontario issues a certificate of authentication for those countries. Alberta and Quebec issue an apostille either way, and both say legalization may still be needed. Global Affairs Canada can forward authenticated documents to an embassy or high commission in Ottawa on request.
 
-If your documents are corporate records for a foreign bank or regulator, our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers which ones need notarizing. Our [apostille and notarization service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process for corporate documents, with notarization by a licensed Ontario partner notary.
+If your documents are corporate records for a foreign bank or regulator, our guide to [apostilling Canadian corporate documents](https://amlcanada.ca/apostille-corporate-documents-canada.html) covers which ones need notarizing. Our [corporate apostille service](https://amlcanada.ca/apostille-notarization-canada.html) coordinates the process for corporate documents, with notarization by a licensed Ontario partner notary.
 
 ### Questions
 
