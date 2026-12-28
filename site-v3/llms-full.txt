@@ -802,7 +802,7 @@ URL: https://amlcanada.ca/rpaa-registration.html
 
 Retail Payment Activities Act (RPAA) registration for payment service providers. Fixed fee US$3,500, plus the Bank's application fee.
 
-**Fee:** US$3,500 (fixed fee · plus the Bank of Canada application fee). The Bank's application fee is non-refundable and paid to the Bank. It was CA$2,500 when introduced in November 2024 and is indexed to inflation each January under the Retail Payment Activities Regulations; we confirm the current amount before you apply. RPAA compliance program documents are a separate fixed fee of US$3,500.
+**Fee:** US$3,500 (fixed fee · plus the Bank of Canada application fee). The Bank's application fee is non-refundable and paid to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. RPAA compliance program documents are a separate fixed fee of US$3,500.
 
 **Included:**
 - Assessment of whether the RPAA applies to your activities
@@ -819,9 +819,9 @@ Banks and some other institutions are excluded, and some activities fall outside
 
 ### What it costs
 
-Our fee is a fixed US$3,500. The Bank's one-time, non-refundable application fee was CA$2,500 when it was introduced in November 2024 and is indexed to inflation each January, so we confirm the current amount before you apply.
+Our fee is a fixed US$3,500. The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year.
 
-The Bank also plans to charge registered PSPs annual assessment fees to recover its supervision costs. It isn't charging them yet and will start once the cost-recovery regulations are finalized.
+From 2027, registered PSPs also pay the Bank an [annual assessment fee](https://amlcanada.ca/rpaa-assessment-fees-2027-psp.html) set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.
 
 ### How we handle your RPAA application
 
@@ -847,7 +847,7 @@ Often, yes. A payment business that remits or transmits funds usually needs FINT
 
 ### Questions
 
-**How much does RPAA registration cost?** Our fee is a fixed US$3,500. The Bank of Canada also charges a one-time, non-refundable application fee, which was CA$2,500 when introduced in November 2024 and is indexed to inflation each January. We confirm the current amount before you apply.
+**How much does RPAA registration cost?** Our fee is a fixed US$3,500. The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year.
 
 **Is the Bank of Canada fee included in your price?** No. The application fee is paid directly to the Bank and isn't part of our US$3,500.
 
@@ -865,7 +865,7 @@ Often, yes. A payment business that remits or transmits funds usually needs FINT
 
 **Can I operate while my RPAA application is under review?** Not if you applied on or after 8 September 2025: the Bank says those applicants may not start retail payment activities until they're registered. PSPs that applied during the transition period, before that date, can keep operating until the Bank decides.
 
-Sources: [Bank of Canada, Retail payments](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/); [Supervisory framework](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/); [Frequently asked questions about retail payments supervision](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Criteria for registering PSPs](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Registry of payment service providers](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/). Checked 1 December 2026.
+Sources: [Bank of Canada, Retail payments](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/); [Supervisory framework](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/); [Frequently asked questions about retail payments supervision](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Bank of Canada, Fee bulletin: Regulatory oversight (16 December 2026)](https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/); [Criteria for registering PSPs](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Registry of payment service providers](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/). Checked 1 December 2026.
 
 ---
 
@@ -9930,7 +9930,7 @@ The two registrations are linked. Section 29(1)(l) of the RPAA asks applicants t
 
 You apply online through PSP Connect, the Bank's web application for PSPs, and pay a one-time, non-refundable fee. Section 29(1) of the RPAA lists what the application must contain, including your names, address, structure, owners and directors, agents, a description of your retail payment activities, your risk management and incident response framework, how you safeguard end-user funds, and your material third-party service providers.
 
-- **Fee.** The Bank's [registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/) page set the fee at $2,500 as of 1 November 2024, indexed to the September CPI each year, with the new amount announced every 1 December. Its FAQ (17 November 2026) still describes a flat $2,500 fee. As of 11 November 2026, confirm the current amount on the Bank's site before you pay. The Bank evaluates an application only after the fee is paid in full.
+- **Fee.** The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. The Bank evaluates an application only after the fee is paid in full.
 
 - **Questions from the Bank.** Section 29(3) gives you 30 days to answer the Bank's requests for additional information.
 
@@ -9954,7 +9954,7 @@ Say that the business is registered with the Bank of Canada as a payment service
 
 **Do I need a licence to process payments in Canada?** No licence exists for this. If your business performs payment functions that bring it within the Retail Payment Activities Act, you must register with the Bank of Canada before you perform any retail payment activities. The Bank says it does not provide PSPs with a licence.
 
-**How much does Bank of Canada PSP registration cost?** The Bank charges a one-time, non-refundable application fee. Its FAQ dated 17 November 2026 gives a flat $2,500 for all applicants, and its fee page says the amount is indexed to inflation each January. Confirm the current figure on the Bank's site before you apply.
+**How much does Bank of Canada PSP registration cost?** The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. From 2027, registered PSPs also pay the Bank an annual assessment fee set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.
 
 **Does a Bank of Canada PSP registration expire?** No. The Bank's FAQ says registration does not expire, but the Bank can revoke it. A registered PSP must also submit a new application before a planned acquisition of control or a prescribed change.
 
@@ -9962,7 +9962,7 @@ Say that the business is registered with the Bank of Canada as a payment service
 
 **Can a foreign PSP register without an office in Canada?** Yes. The RPAA covers foreign PSPs that direct retail payment activities at people in Canada and perform them for end users here. An applicant without a place of business in Canada must name an agent or mandatary in Canada to accept notices and orders.
 
-Sources: [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Bank of Canada, Frequently asked questions about retail payments supervision](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Bank of Canada, Criteria for registering payment service providers](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Bank of Canada, Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Bank of Canada, Registry of payment service providers](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/); [FINTRAC, Money services businesses](https://fintrac-canafe.canada.ca/msb-esm/msb-eng); [Revenu Québec, Money-services business licence application](https://www.revenuquebec.ca/en/businesses/sector-specific-measures/money-services-businesses-msbs/money-services-business-licence-application/); [Canadian Payments Act](https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html); [Payments Canada, Payment service providers and the Real-Time Rail](https://www.payments.ca/connect/membership/payment-service-provider-participation). Checked 5 December 2026.
+Sources: [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Bank of Canada, Frequently asked questions about retail payments supervision](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Bank of Canada, Criteria for registering payment service providers](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [Bank of Canada, Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Bank of Canada, Fee bulletin: Regulatory oversight (16 December 2026)](https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/); [Bank of Canada, Registry of payment service providers](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/psp-registry/); [FINTRAC, Money services businesses](https://fintrac-canafe.canada.ca/msb-esm/msb-eng); [Revenu Québec, Money-services business licence application](https://www.revenuquebec.ca/en/businesses/sector-specific-measures/money-services-businesses-msbs/money-services-business-licence-application/); [Canadian Payments Act](https://laws-lois.justice.gc.ca/eng/acts/C-21/FullText.html); [Payments Canada, Payment service providers and the Real-Time Rail](https://www.payments.ca/connect/membership/payment-service-provider-participation). Checked 5 December 2026.
 
 ---
 
@@ -11002,6 +11002,8 @@ Validation can flag a Canadian figure above an all-end-user figure, but it can't
 
 Staff said annual reports help the Bank understand the sector and target follow-ups, and "the information supports decisions about where we focus our supervisory attention." They also said the report will be used to set annual assessment fees, expected from 2027, with interim bills in spring 2027 based on 2026 metrics. The fee regulations still await Finance and Treasury Board, staff couldn't name the billing metrics, and they said timelines may change. As of 3 November 2026, treat Section 4 as data that may drive a bill.
 
+**Update, 29 December 2026.** The fee regulations are now final. From 2027, registered PSPs also pay the Bank an [annual assessment fee](https://amlcanada.ca/rpaa-assessment-fees-2027-psp.html) set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.
+
 ### How do you reconcile Section 4 before you submit?
 
 Reconcile Section 4 by tying each figure to a source system, testing how the figures relate and recording every method and estimate. This checklist follows the Bank's metrics policy and step-by-step guide:
@@ -11262,7 +11264,7 @@ In PSP Connect you file the registration application, registration information c
 
 | Prescribed review request | Review forms in PSP Connect (reviews and appeals policy) | Within 30 days after you are notified or served (RPAR s. 31(1) for a refusal, s. 33(1) for an intent to revoke) | Registration for refusal or revocation; Enforcement for a notice of violation or default |
 
-| Billing and invoices | A billing section is being added (session remark) | None yet. Justice Laws shows Part 6 of the RPAA, on assessment fees, as not in force | Not yet published |
+| Billing and invoices | A billing section is being added (session remark) | Payment within 30 days of the invoice date; first interim invoices in spring 2027 | Not yet published |
 
 For billing, Bank staff said at the session that PSP Connect will show each PSP its invoice and payment status, that invoices will be due within 30 days, and that overdue notices will be sent through the portal every two weeks. None of that has been published by the Bank as of 3 November 2026. The details of each filing are in our guides to the [RPAA annual report](https://amlcanada.ca/rpaa-annual-report.html) and [RPAA incident reporting](https://amlcanada.ca/rpaa-incident-reporting.html).
 
@@ -12222,7 +12224,7 @@ The tests are different. You're a PSP because of the payment functions you perfo
 
 | Timing | Registered before performing any retail payment activities (s.23) | Registration required (s.11.1), renewed every two years (s.11.19) |
 
-| Fees | One-time, non-refundable application fee, $2,500 from November 1, 2024, indexed each January | See our MSB registration cost guide |
+| Fees | The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. From 2027, registered PSPs also pay the Bank an annual assessment fee set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value. | See our MSB registration cost guide |
 
 | Main ongoing obligations | Risk management and incident response framework, incident notices, safeguarding if you hold funds, annual report, change notices | Compliance program (s.9.6), suspicious transaction reports (s.7) and the other FINTRAC reports, record keeping (s.6) and identity verification (s.6.1) |
 
@@ -14222,13 +14224,13 @@ Payment service providers covered by the Retail Payment Activities Act (RPAA) ap
 
 - **Prepare the application.** Section 29 of the RPAA sets out what the application must contain. The Bank's form asks about your contact details, business structure and ownership, payment functions, transfers and currencies, where you operate, transaction values and volumes, end users, your risk management and incident response framework, personal and financial information, third-party service providers, agents and mandataries, affiliated entities, FINTRAC registration and any provincial registration. You can save the form and finish it later.
 
-- **Pay the fee and submit.** The Bank charges a one-time, non-refundable application fee and evaluates an application only once the fee is paid in full. It was $2,500 when registration opened in November 2024 and is indexed to inflation, so confirm the current amount on the Bank's [fee page](https://www.bankofcanada.ca/2024/10/registration-application-fee/) before you pay. The step-by-step guide lists Visa, Mastercard, Discover, UnionPay, Visa Debit and Mastercard Debit as accepted cards. After you submit, PSP Connect confirms receipt and shows the application under "Registration Details".
+- **Pay the fee and submit.** The Bank charges a one-time, non-refundable application fee and evaluates an application only once the fee is paid in full. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. The step-by-step guide lists Visa, Mastercard, Discover, UnionPay, Visa Debit and Mastercard Debit as accepted cards. After you submit, PSP Connect confirms receipt and shows the application under "Registration Details".
 
 - **Answer the Bank's questions.** Section 29(3) of the RPAA gives you 30 days to answer each request for additional information. Application information is shared with the Department of Finance and FINTRAC. The Minister of Finance can order a national security review, which the Bank's [FAQ](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/) says has a prescribed 180 days that the Minister can extend, and the Bank can't register you while it's open (section 37).
 
 - **Receive the decision.** Section 25 requires the Bank to register an applicant unless a refusal ground or a ministerial review applies, and to notify it in writing. Registered PSPs are listed on the Bank's public registry. If you're refused, a request for review is due within 30 days after you're notified (RPAR s. 31(1)); the Bank's [reviews and appeals policy](https://www.bankofcanada.ca/2025/01/reviews-and-appeals/) explains the process.
 
-The Bank also plans to charge registered PSPs annual assessment fees to recover the cost of supervision, but it hasn't started yet. Its FAQ says it will begin charging them in due course, once the cost recovery formula and regulations are finalized. Our [RPAA registration service](https://amlcanada.ca/rpaa-registration.html) prepares and submits the application with you.
+From 2027, registered PSPs also pay the Bank an [annual assessment fee](https://amlcanada.ca/rpaa-assessment-fees-2027-psp.html) set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value. Our [RPAA registration service](https://amlcanada.ca/rpaa-registration.html) prepares and submits the application with you.
 
 ### Can you operate while your application is under review?
 
@@ -14300,7 +14302,7 @@ The two regimes sit side by side. The RPAA deals with operational risk and safeg
 
 **What does RPAA stand for?** The Retail Payment Activities Act, the law under which the Bank of Canada supervises payment service providers.
 
-**How much is the Bank of Canada's RPAA fee?** A one-time, non-refundable application fee. It was CA$2,500 when introduced in November 2024 and is adjusted for inflation each January, so we confirm the current amount before you apply. Annual assessment fees aren't charged yet.
+**How much is the Bank of Canada's RPAA fee?** The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. From 2027, registered PSPs also pay the Bank an annual assessment fee set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.
 
 **Do foreign PSPs have to register under the RPAA?** Yes, if they direct retail payment activities at individuals or entities in Canada and perform them for end users in Canada.
 
@@ -14308,7 +14310,7 @@ The two regimes sit side by side. The RPAA deals with operational risk and safeg
 
 **How long does RPAA registration take?** In our experience, generally about 2 to 8 months, including the national security review.
 
-Sources: [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Retail Payment Activities Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html); [Bank of Canada, Retail payments supervision](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/); [Supervisory framework](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/); [Retail payments supervision FAQ](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Criteria for registering PSPs](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [PSP reporting obligations](https://www.bankofcanada.ca/2026/06/reminder-psp-reporting-obligations-under-rpaa/); [How to complete a registration application: a step-by-step guide](https://www.bankofcanada.ca/wp-content/uploads/2024/01/How-to-complete-a-registration-application-a-step-by-step-guide.pdf); [PSP Connect](https://rps.bankofcanada.ca/); [Reviews and appeals](https://www.bankofcanada.ca/2025/01/reviews-and-appeals/). Checked 5 December 2026.
+Sources: [Retail Payment Activities Act](https://laws-lois.justice.gc.ca/eng/acts/R-7.36/FullText.html); [Retail Payment Activities Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2023-229/FullText.html); [Bank of Canada, Retail payments supervision](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/); [Supervisory framework](https://www.bankofcanada.ca/regulatory-oversight/retail-payments/supervisory-framework/); [Retail payments supervision FAQ](https://www.bankofcanada.ca/2026/11/frequently-asked-questions-about-retail-payments-supervision/); [Registration application fee](https://www.bankofcanada.ca/2024/10/registration-application-fee/); [Bank of Canada, Fee bulletin: Regulatory oversight (16 December 2026)](https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/); [Criteria for registering PSPs](https://www.bankofcanada.ca/2026/12/criteria-for-registering-payment-service-providers/); [PSP reporting obligations](https://www.bankofcanada.ca/2026/06/reminder-psp-reporting-obligations-under-rpaa/); [How to complete a registration application: a step-by-step guide](https://www.bankofcanada.ca/wp-content/uploads/2024/01/How-to-complete-a-registration-application-a-step-by-step-guide.pdf); [PSP Connect](https://rps.bankofcanada.ca/); [Reviews and appeals](https://www.bankofcanada.ca/2025/01/reviews-and-appeals/). Checked 5 December 2026.
 
 ---
 

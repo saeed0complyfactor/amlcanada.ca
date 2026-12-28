@@ -697,11 +697,11 @@ DEEP["rpaa-registration.html"] = dict(
             "We confirm whether the RPAA applies to you, prepare the application with you, and help you answer the Bank's questions during its review.",
             "Our fee is a fixed US$3,500. The Bank of Canada charges its own one-time application fee, which you pay directly to the Bank."]),
     facts=[("Our fee", "US$3,500", "fixed, one time"),
-           ("Bank of Canada fee", "CA$2,500", "when introduced; indexed each January"),
+           ("Bank of Canada fee", "CA$2,600", "from 1 January 2027; CA$2,500 before that"),
            ("Typical timing", "2 to 8 months", "often, not guaranteed"),
            ("Before launch", "Registration", "new PSPs wait for the Bank")],
     fee=dict(amount="US$3,500", unit="fixed fee · plus the Bank of Canada application fee",
-             note="The Bank's application fee is non-refundable and paid to the Bank. It was CA$2,500 when introduced in November 2024 and is indexed to inflation each January under the Retail Payment Activities Regulations; we confirm the current amount before you apply. RPAA compliance program documents are a separate fixed fee of US$3,500.",
+             note="The Bank's application fee is non-refundable and paid to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. RPAA compliance program documents are a separate fixed fee of US$3,500.",
              items=["Assessment of whether the RPAA applies to your activities",
                     "Registration application prepared with you",
                     "Your payment activities, agents, mandataries and third parties described",
@@ -710,8 +710,8 @@ DEEP["rpaa-registration.html"] = dict(
     guide=[
         ("who", "Does the RPAA apply to you?", """          <p>The Act covers businesses that perform payment functions for end users as a service or business activity, such as holding accounts or funds for end users, initiating, authorizing or transmitting electronic funds transfers, and providing clearing or settlement services. A PSP with a place of business in Canada is covered. A PSP outside Canada is covered when it directs retail payment activities at people or entities in Canada and performs them for end users in Canada (RPAA s.5). Foreign firms often need FINTRAC registration as well; see our <a href="foreign-msb-registration-canada.html">foreign MSB registration guide</a>.</p>
           <p>Banks and some other institutions are excluded, and some activities fall outside the Act, so we confirm where you stand before preparing anything. Our guide on <a href="who-must-register-psp-rpaa.html">who must register as a PSP</a> works through the test, and our <a href="rpaa-registration-guide.html">step-by-step guide to applying for RPAA registration</a> covers the application itself.</p>"""),
-        ("fees", "What it costs", """          <p>Our fee is a fixed US$3,500. The Bank's one-time, non-refundable application fee was CA$2,500 when it was introduced in November 2024 and is indexed to inflation each January, so we confirm the current amount before you apply.</p>
-          <p>The Bank also plans to charge registered PSPs annual assessment fees to recover its supervision costs. It isn't charging them yet and will start once the cost-recovery regulations are finalized.</p>"""),
+        ("fees", "What it costs", """          <p>Our fee is a fixed US$3,500. The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year.</p>
+          <p>From 2027, registered PSPs also pay the Bank an <a href="rpaa-assessment-fees-2027-psp.html">annual assessment fee</a> set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.</p>"""),
         ("process", "How we handle your RPAA application", """          <ol>
             <li><strong>Assessment.</strong> Which of your activities are retail payment activities, and whether you need FINTRAC registration as well.</li>
             <li><strong>Preparation.</strong> Your business, ownership, payment activities, agents, mandataries and third-party providers, gathered and checked.</li>
@@ -724,13 +724,13 @@ DEEP["rpaa-registration.html"] = dict(
         ("fintrac", "RPAA and FINTRAC: do you need both?", """          <p>Often, yes. A payment business that remits or transmits funds usually needs FINTRAC registration as an MSB as well. The Bank's regime deals with operational risk and the safety of users' funds, and FINTRAC's with money laundering, terrorist financing and sanctions evasion. We can prepare both registrations together.</p>"""),
     ],
     sources=[("Bank of Canada, Retail payments", B_RPS), ("Supervisory framework", B_FW), ("Frequently asked questions about retail payments supervision", B_REG),
-             ("Registration application fee", B_FEE), ("Criteria for registering PSPs", B_CRIT), ("Registry of payment service providers", B_REGISTRY)],
+             ("Registration application fee", B_FEE), ("Bank of Canada, Fee bulletin: Regulatory oversight (16 December 2026)", "https://www.bankofcanada.ca/2026/12/fee-bulletin-regulatory-oversight/"), ("Criteria for registering PSPs", B_CRIT), ("Registry of payment service providers", B_REGISTRY)],
     for_title="Who it's for",
     for_items=[("Payment processors and wallets", "Businesses that hold, move or process funds for end users."),
                ("Foreign PSPs serving Canada", "Providers abroad with end users in Canada."),
                ("MSBs that also process payments", "Businesses that need both FINTRAC and Bank of Canada registration.")],
     arts=["register", "many", "address"],
-    faqs=[("How much does RPAA registration cost?", "Our fee is a fixed US$3,500. The Bank of Canada also charges a one-time, non-refundable application fee, which was CA$2,500 when introduced in November 2024 and is indexed to inflation each January. We confirm the current amount before you apply."),
+    faqs=[("How much does RPAA registration cost?", "Our fee is a fixed US$3,500. The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year."),
           ("Is the Bank of Canada fee included in your price?", "No. The application fee is paid directly to the Bank and isn't part of our US$3,500."),
           ("Do foreign payment service providers have to register?", "Yes, if they direct retail payment activities at people or entities in Canada and perform them for end users in Canada."),
           ("Do I also need to register with FINTRAC?", "Often. If you also provide money services, such as remitting or transmitting funds, you need FINTRAC registration as an MSB too."),

@@ -132,7 +132,7 @@
 ## About
 
 - [All services](https://amlcanada.ca/services.html)
-- [Pricing](https://amlcanada.ca/pricing.html): Canadian company incorporation US$1,500 (usually a few hours to 24 hours); FINTRAC MSB registration US$3,500 (approval typically 1 week to 7 months); PCMLTFA compliance program (14 documents) US$3,500; outsourced compliance officer US$1,500 per month for 10 hours; RPAA registration US$3,500 plus the Bank of Canada's CA$2,500 application fee (typically 2 to 8 months); RPAA compliance program US$3,500; Canadian address US$200 per month; registered MSBs for sale from EUR 28,000.
+- [Pricing](https://amlcanada.ca/pricing.html): Canadian company incorporation US$1,500 (usually a few hours to 24 hours); FINTRAC MSB registration US$3,500 (approval typically 1 week to 7 months); PCMLTFA compliance program (14 documents) US$3,500; outsourced compliance officer US$1,500 per month for 10 hours; RPAA registration US$3,500 plus the Bank of Canada's CA$2,600 application fee from 1 January 2027 (CA$2,500 before that) (typically 2 to 8 months); RPAA compliance program US$3,500; Canadian address US$200 per month; registered MSBs for sale from EUR 28,000.
 - [Who we help](https://amlcanada.ca/who-we-help.html): money services businesses, virtual currency dealers, foreign MSBs, fintechs and compliance officers.
 - [How we work](https://amlcanada.ca/how-we-work.html)
 - [About AML Canada](https://amlcanada.ca/about.html)

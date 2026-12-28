@@ -727,7 +727,7 @@ PAGES["pricing.html"] = (
         <ul class="price-notes">
           <li><strong>FINTRAC</strong> doesn't charge a fee to register a money services business.</li>
           <li><strong>Incorporation</strong> government fees are separate: currently CA$200 federally online, or CA$300 in Ontario online.</li>
-          <li><strong>The Bank of Canada</strong> charges RPAA applicants a one-time, non-refundable application fee, paid directly to the Bank. It was CA$2,500 when introduced in November 2024 and is indexed to inflation each January, so we confirm the current amount before you apply. The Bank will also charge registered PSPs annual assessment fees once its cost-recovery regulations are final.</li>
+          <li><strong>The Bank of Canada</strong> charges RPAA applicants a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. From 2027, registered PSPs also pay the Bank an <a href="rpaa-assessment-fees-2027-psp.html">annual assessment fee</a> set by the number and value of the transfers they handle, starting at CA$2,500 for volume plus CA$2,500 for value.</li>
           <li><strong>Every engagement</strong> starts with a consultation and a written scope, so you know the fee before any work begins.</li>
         </ul>
       </div>
@@ -737,7 +737,7 @@ PAGES["pricing.html"] = (
         ("How much does FINTRAC MSB registration cost?", "FINTRAC charges no registration fee. Our fee to prepare and support your registration is a fixed US$3,500."),
         ("How much does an AML compliance program cost?", "A fixed US$3,500 for 14 PCMLTFA compliance program documents."),
         ("How much does outsourced AML compliance cost?", "US$1,500 per month for 10 hours, with hours that scale as your business grows."),
-        ("How much does RPAA registration cost?", "Our fee is a fixed US$3,500, plus the Bank of Canada's one-time application fee (CA$2,500 when introduced, indexed to inflation each year), paid to the Bank. The RPAA compliance program is a further US$3,500."),
+        ("How much does RPAA registration cost?", "Our fee is a fixed US$3,500. The Bank of Canada charges a one-time, non-refundable application fee, paid directly to the Bank. It is CA$2,600 from 1 January 2027 (CA$2,500 before that) and is adjusted for inflation each year. The RPAA compliance program is a further US$3,500."),
         ("How much does a registered MSB cost to buy?", "Acquisitions start from €28,000, depending on the company."),
         ("How much does it cost to incorporate a company in Canada?", "Our fee is a fixed US$1,500, usually done within a few hours to 24 hours. Government filing fees are separate."),
         ("How long do registrations take?", "FINTRAC says most complete MSB applications are processed within three months. In our experience, it has taken about 1 week to 7 months, and Bank of Canada RPAA registration about 2 to 8 months. Incorporation usually takes a few hours to 24 hours."),
@@ -1483,7 +1483,7 @@ def llms():
 ## About
 
 - [All services]({SITE}services.html)
-- [Pricing]({SITE}pricing.html): Canadian company incorporation US$1,500 (usually a few hours to 24 hours); FINTRAC MSB registration US$3,500 (approval typically 1 week to 7 months); PCMLTFA compliance program (14 documents) US$3,500; outsourced compliance officer US$1,500 per month for 10 hours; RPAA registration US$3,500 plus the Bank of Canada's CA$2,500 application fee (typically 2 to 8 months); RPAA compliance program US$3,500; Canadian address US$200 per month; registered MSBs for sale from EUR 28,000.
+- [Pricing]({SITE}pricing.html): Canadian company incorporation US$1,500 (usually a few hours to 24 hours); FINTRAC MSB registration US$3,500 (approval typically 1 week to 7 months); PCMLTFA compliance program (14 documents) US$3,500; outsourced compliance officer US$1,500 per month for 10 hours; RPAA registration US$3,500 plus the Bank of Canada's CA$2,600 application fee from 1 January 2027 (CA$2,500 before that) (typically 2 to 8 months); RPAA compliance program US$3,500; Canadian address US$200 per month; registered MSBs for sale from EUR 28,000.
 - [Who we help]({SITE}who-we-help.html): money services businesses, virtual currency dealers, foreign MSBs, fintechs and compliance officers.
 - [How we work]({SITE}how-we-work.html)
 - [About AML Canada]({SITE}about.html)
