@@ -23,6 +23,120 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-29 FINTRAC PEP and HIO requirements for MSBs
+# Update post on existing rules (tracked keyword "fintrac pep requirements" had no page). Facts checked 29 December 2026 against
+# FINTRAC's PEP/HIO guidance (general and non-account-based), business relationship guidance, glossary, and the 12 public notices
+# naming an MSB or foreign MSB published 6 February 2025 to 14 May 2026. Section numbers are those FINTRAC's guidance cites;
+# Justice Laws was not readable this run. Procedure steps are ours and labelled as such.
+PEP_GEN = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/pep/pep-eng"
+PEP_NA = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/pep/pep-non-acct-eng"
+PEP_BRR = "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/brr-eng"
+PEP_GLO = "https://fintrac-canafe.canada.ca/guidance-directives/glossary-glossaire/1-eng"
+PEP_LIST = "https://fintrac-canafe.canada.ca/pen/4-eng"
+PEP_MP = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-18-eng"
+PEP_JUBA = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-12-11-eng"
+PEP_IC = "https://fintrac-canafe.canada.ca/pen/amps/pen-2026-02-05-eng"
+PEP_XEL = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-10-22-eng"
+PEP_CRY = "https://fintrac-canafe.canada.ca/pen/amps/pen-2025-05-29-eng"
+
+POSTS["fintrac-pep-requirements-msb.html"] = dict(
+    checked="29 December 2026",
+    title="FINTRAC PEP Requirements for MSBs: Checks and Records | AML Canada",
+    desc="FINTRAC PEP requirements for MSBs: when to check for politically exposed persons, what to do at $100,000, the 30-day limits and the records to keep.",
+    crumb="PEP requirements for MSBs",
+    h1="FINTRAC PEP requirements for MSBs: when to check, what to do and what to record",
+    lede="A money services business (MSB) must take reasonable measures to find out whether a client is a politically exposed person (PEP) or the head of an international organization (HIO) when a business relationship starts, during periodic monitoring, when it detects a relevant fact, and for certain transactions of $100,000 or more. A foreign PEP is always high risk. A domestic PEP or HIO is high risk if your risk assessment says so.",
+    label="Update · FINTRAC",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    kind="update",
+    date="2026-12-29",
+    takeaways=["Five of the 12 penalty notices FINTRAC published about MSBs and foreign MSBs between February 2025 and May 2026 cite gaps in PEP and HIO policies.",
+               "Foreign PEP status never expires. Domestic PEP and HIO status ends five years after the person leaves office or dies.",
+               "For a listed transaction of $100,000 or more, you have 30 days to take reasonable measures to make the determination and, for a foreign PEP or a high-risk domestic PEP or HIO, to complete the required measures, including senior management review.",
+               "Family members count too, and so do close associates in the situations FINTRAC lists."],
+    sections=[
+        ("who", "Who counts as a PEP or HIO?", f"""          <p>FINTRAC's <a href="{PEP_GEN}" rel="noopener">PEP and HIO guidance</a> lists every office covered. The main differences are:</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Group</th><th scope="col">Examples of offices</th><th scope="col">How long the status lasts</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Foreign PEP</th><td>Head of state or government, member of a legislature, ambassador, president of a state-owned company or bank, in or on behalf of a foreign state</td><td>Forever, including after death</td></tr>
+              <tr><th scope="row">Domestic PEP</th><td>Member of Parliament or of a provincial legislature, deputy minister, head of a government agency, mayor of a municipality of any size</td><td>Until five years after leaving office or five years after death</td></tr>
+              <tr><th scope="row">HIO</th><td>The primary person leading an international organization set up by governments, an institution of one, or an international sports organization</td><td>Until five years after leaving the position or five years after death</td></tr>
+            </tbody>
+          </table></div>
+          <p>Certain family members are covered: a spouse or common-law partner, including a former one, children, parents, parents-in-law and siblings. Stepchildren who are not legally adopted, nieces and nephews are outside the definition, although FINTRAC says you may want to consider them as close associates. A close associate is someone connected for personal or business reasons, such as a business partner.</p>"""),
+        ("when", "When does an MSB have to make a PEP determination?", f"""          <p>FINTRAC's <a href="{PEP_NA}" rel="noopener">guidance for non-account-based sectors</a> covers MSBs and foreign MSBs and sets two kinds of trigger.</p>
+          <h3>Business relationship triggers</h3>
+          <ul>
+            <li>You enter into a business relationship with a person. For an individual client, that is generally <a href="{PEP_BRR}" rel="noopener">the second time within five years</a> that you have to verify their identity.</li>
+            <li>You carry out periodic monitoring of that relationship.</li>
+            <li>You or your staff detect a fact that gives reasonable grounds to suspect an existing client is a PEP, an HIO, a family member or a close associate.</li>
+          </ul>
+          <p>FINTRAC does not require a proactive process for detecting facts, but you must act on what you find. A name match alone may not reach reasonable grounds to suspect. FINTRAC suggests comparing other details, such as date of birth and address.</p>
+          <p>At the first two triggers, the close associates you look for are those of foreign PEPs. When you detect a fact, and for the transactions below, close associates of domestic PEPs and HIOs count as well.</p>
+          <h3>Transaction triggers at $100,000 or more</h3>
+          <ul>
+            <li>Initiating an international electronic funds transfer (EFT), where you check the person requesting it</li>
+            <li>Transferring virtual currency, where you check the requester</li>
+            <li>Transporting cash, money orders, traveller's cheques, similar negotiable instruments (except cheques payable to a named person or entity) or virtual currency, where you check the requester</li>
+            <li>Final receipt of an international EFT, or receipt of virtual currency, for a beneficiary, where you check the beneficiary</li>
+          </ul>
+          <p>These triggers can apply to a client's first transaction with you, before any business relationship exists. FINTRAC describes the measures for these transactions as applying when an MSB or foreign MSB provides services to people located in Canada. You do not have to repeat the determination for someone you already identified as a foreign PEP or a family member of one.</p>"""),
+        ("measures", "What must you do after a positive determination?", f"""          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Trigger</th><th scope="col">Foreign PEP, family member or close associate</th><th scope="col">Domestic PEP, HIO, family member or close associate</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Business relationship</th><td>Take reasonable measures to establish source of wealth, and apply enhanced measures</td><td>The same, if you consider the risk high. Close associates are covered here only when you detect a fact</td></tr>
+              <tr><th scope="row">Sending an international EFT or virtual currency, $100,000 or more</th><td>Take reasonable measures to establish source of the funds or virtual currency and source of wealth, plus senior management review</td><td>The same, if you consider the risk high</td></tr>
+              <tr><th scope="row">Receiving an international EFT or virtual currency for a beneficiary, $100,000 or more</th><td>Senior management review</td><td>The same, if you consider the risk high</td></tr>
+              <tr><th scope="row">Transporting cash or the other listed items, $100,000 or more</th><td>Take reasonable measures to establish source of the funds or virtual currency and source of wealth, plus senior management review</td><td>No measures listed in section 4 of the guidance, but the determination is still required</td></tr>
+            </tbody>
+          </table></div>
+          <p>The table follows section 4 of the <a href="{PEP_NA}" rel="noopener">guidance</a>. Annex 2 of the same page differs on two rows: it also marks source of funds and wealth as required when you receive a transfer for a beneficiary, and its transport row refers to foreign PEPs or HIOs. We suggest taking the fuller measures in both cases or asking FINTRAC in writing.</p>
+          <p>Enhanced measures include additional steps to verify identity, enhanced <a href="fintrac-ongoing-monitoring-transaction-monitoring.html">ongoing monitoring</a> and anything else needed to mitigate the risk. Your <a href="fintrac-risk-assessment-msb.html">risk assessment</a> decides the rating of a domestic PEP or HIO.</p>
+          <p>Source of funds and source of wealth are different questions. FINTRAC's <a href="{PEP_GLO}" rel="noopener">glossary</a> defines source of funds as how the money for a specific transaction was acquired, and says it is not where the money was transferred from. Source of wealth is the origin of a person's total assets. Asking the client and checking open sources are both acceptable measures. If the answers do not fit and you reach reasonable grounds to suspect money laundering or terrorist financing, you must <a href="how-to-file-str-fintrac.html">file a suspicious transaction report</a>.</p>"""),
+        ("deadlines", "How long do you have, and who can review?", """          <p>For a business relationship, you have 30 days after the day it starts, or after the day you detect the fact, to take reasonable measures to establish source of wealth. For a listed transaction, the 30 days run from the day after the transaction. They cover the determination and, after a positive one that calls for further measures, the source of funds and wealth and the review.</p>
+          <p>The reviewer must be a member of senior management. FINTRAC describes that as someone who has authority over transaction decisions and is accountable for them, knows the money laundering and terrorist financing risks the business is exposed to, and understands the PEP and HIO obligations.</p>"""),
+        ("records", "What PEP records does FINTRAC expect?", f"""          <p>After a positive determination in a business relationship, keep a record of the office or position and the organization, the date of the determination, and the source of wealth if known. Keep it for at least five years after the day it was created.</p>
+          <p>For a reviewed transaction of $100,000 or more, add the source of the funds or virtual currency if known, the name of the senior management member who reviewed it and the date of the review. The <a href="{PEP_NA}" rel="noopener">guidance</a> sets retention for these at five years or more from the day of the last business transaction.</p>
+          <p>The guidance lists these records for positive determinations. We suggest recording negative ones too, with the date and what you checked.</p>"""),
+        ("penalties", "What have FINTRAC penalty notices said about PEP gaps?", f"""          <p>We read the 12 notices on FINTRAC's <a href="{PEP_LIST}" rel="noopener">public list</a> that name an MSB or foreign MSB and were published from 6 February 2025 to 14 May 2026. Five mention PEP and HIO requirements, each time as part of a policies and procedures violation:</p>
+          <ul>
+            <li><a href="{PEP_IC}" rel="noopener">Commerciale I.C. - Pacific Inc.</a> (published February 2026) had incomplete and missing PEP and HIO requirements in its written policies.</li>
+            <li><a href="{PEP_MP}" rel="noopener">MP Technology Services Ltd.</a> (published December 2025), a MoonPay subsidiary, was missing procedures for monitoring and identifying domestic PEPs or HIOs.</li>
+            <li><a href="{PEP_JUBA}" rel="noopener">Juba Express Inc.</a> (published December 2025) did not outline the full PEP and HIO requirements in its policies and procedures.</li>
+            <li><a href="{PEP_XEL}" rel="noopener">Xeltox Enterprises Ltd.</a> (published October 2025), operating as Cryptomus, had deficiencies in its policies and procedures on PEP, HIO and third party determinations.</li>
+            <li><a href="{PEP_CRY}" rel="noopener">Crystal Currency Exchange Inc.</a> (published May 2025) did not adequately address PEPs and HIOs in its policies and procedures.</li>
+          </ul>
+          <p>Each penalty covered several violations, so no amount can be tied to the PEP gap alone. FINTRAC's list shows that all five businesses have appealed to the Federal Court, as of 29 December 2026.</p>"""),
+        ("procedure", "What should your written PEP procedure cover?", """          <p>These are our suggestions, based on the guidance and the notices above:</p>
+          <ol>
+            <li>Name every group covered and each trigger that applies to your services.</li>
+            <li>Say how staff check, such as a client question, a database search or both, and how they clear a name match.</li>
+            <li>Set out how you rate a domestic PEP or HIO, and what makes one high risk.</li>
+            <li>Name the senior management reviewer and a backup, and track the 30 days from the transaction date.</li>
+            <li>Repeat the check at each periodic review and record the date.</li>
+            <li>Test a sample of files in your <a href="fintrac-effectiveness-review-checklist.html">two-year effectiveness review</a>.</li>
+          </ol>
+          <p>Our <a href="msb-onboarding-file-review-checklist.html">KYC checklist for MSBs</a> covers the rest of the client file, and our <a href="compliance-programs.html">compliance program page</a> explains what written policies include.</p>"""),
+    ],
+    faqs=[("Is a mayor a politically exposed person in Canada?", "Yes. FINTRAC's guidance treats the mayor of a city, town, village or rural or metropolitan municipality as a domestic PEP, regardless of population. The status lasts until five years after the mayor leaves office."),
+          ("Does an MSB have to use PEP screening software?", "FINTRAC's PEP guidance does not name any tool as required. It requires reasonable measures, which its glossary says can include asking the client, searching open sources, using information you already hold or consulting commercially available information."),
+          ("Can an MSB serve a client who is a PEP?", "The guidance does not prohibit it. It requires you to make the determination, apply the measures that match the person's status and risk, and keep the records."),
+          ("Does the $100,000 PEP trigger apply to a one-time client?", "Yes. The transaction triggers do not depend on a business relationship, so a first international transfer of $100,000 or more requires you to take reasonable measures to make a determination within 30 days after the day of the transaction.")],
+    sources=[("FINTRAC, Politically exposed persons and heads of international organizations guidance", PEP_GEN),
+             ("FINTRAC, PEP and HIO guidance for non-account-based reporting entity sectors", PEP_NA),
+             ("FINTRAC, Business relationship requirements", PEP_BRR),
+             ("FINTRAC, Guidance glossary", PEP_GLO),
+             ("FINTRAC, Public notice of administrative monetary penalties", PEP_LIST),
+             ("FINTRAC, Administrative monetary penalty on Commerciale I.C. - Pacific Inc.", PEP_IC),
+             ("FINTRAC, Administrative monetary penalty on MP Technology Services Ltd.", PEP_MP),
+             ("FINTRAC, Administrative monetary penalty on Juba Express Inc.", PEP_JUBA),
+             ("FINTRAC, Administrative monetary penalty on Xeltox Enterprises Ltd.", PEP_XEL),
+             ("FINTRAC, Administrative monetary penalty on Crystal Currency Exchange Inc.", PEP_CRY)],
+    related=["msb-onboarding-file-review-checklist.html", "fintrac-risk-assessment-msb.html", "fintrac-ongoing-monitoring-transaction-monitoring.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-27 Beneficial ownership discrepancy reporting
 # Update post on a duty in force since 1 October 2025. Facts checked 27 December 2026 against SOR/2025-68 (Canada Gazette,
 # Part II, 26 March 2025: ss. 13, 14, 23, 24 and Schedule 7), FINTRAC's beneficial ownership guidance (modified 30 July 2026),
