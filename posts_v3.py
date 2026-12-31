@@ -23,6 +23,111 @@ F_VC_IND = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-ope
 
 POSTS = {}
 
+# ------------------------------------------------------------------ 2026-12-31 Bill C-219 sanctions changes
+# Facts checked 31 December 2026 against the Royal Assent text of Bill C-219 (S.C. 2026, c. 28), Global Affairs Canada's
+# sanctions pages (FAQ, legislation, deemed ownership, dealings prohibition, financial sector), SOR/2026-269 (Canada Gazette,
+# Part II, 30 December 2026) and FINTRAC's listed property and sanctions evasion guidance. The procedure steps are ours.
+C219_RA = "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-219/royal-assent"
+C219_GAC = "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/"
+C219_FAQ = C219_GAC + "faq.aspx?lang=eng"
+C219_LEG = C219_GAC + "legislation-lois.aspx?lang=eng"
+C219_OWN = C219_GAC + "deemed-ownership-propriete-presumee.aspx?lang=eng"
+C219_DEAL = C219_GAC + "dealings-prohibition-interdiction-operations.aspx?lang=eng"
+C219_FIN = C219_GAC + "financial-sector-secteur-financier.aspx?lang=eng"
+C219_LIST = C219_GAC + "consolidated-consolide.aspx?lang=eng"
+C219_IRAN = "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/sor-dors269-eng.html"
+C219_LPEPR = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/Guide5/5-eng"
+C219_EVA = "https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/sanctions/sanctions-eng"
+
+POSTS["bill-c-219-canada-sanctions-changes-msb.html"] = dict(
+    checked="31 December 2026",
+    title="Bill C-219 Sanctions Changes: What MSBs Should Check | AML Canada",
+    desc="Bill C-219 raised the top summary fine under Canada's autonomous sanctions laws to $100,000 on 16 December 2026. What MSBs should check and update.",
+    crumb="Bill C-219 sanctions changes",
+    h1="Bill C-219 changed Canada's sanctions law: what MSBs should check",
+    lede="Bill C-219 received Royal Assent on 16 December 2026. It raised the maximum summary conviction penalty under Canada's two autonomous sanctions laws to a $100,000 fine, three years in prison or both, gave the government wider grounds to list people and entities, and renamed the Special Economic Measures Act. The reports a money services business (MSB) sends to FINTRAC stay the same.",
+    label="Update · Regulation",
+    service="compliance-programs.html",
+    also=["outsourced-compliance-officer.html"],
+    kind="update",
+    date="2026-12-31",
+    takeaways=["The maximum summary conviction fine for breaching these sanctions went from $25,000 to $100,000, and the maximum prison term from one year to three.",
+               "Transnational repression is now a ground for sanctions, and SEMA's peace and security test is wider.",
+               "New listings can apply before they appear in the Canada Gazette. The Iran listings of 8 December 2026 were published on 30 December.",
+               "If you have reason to believe property in your possession or control belongs to a listed person, you disclose it to the RCMP (or CSIS, depending on the regulation) and send FINTRAC a Listed Person or Entity Property Report immediately."],
+    sections=[
+        ("what-changed", "What did Bill C-219 change?", f"""          <p><a href="{C219_RA}" rel="noopener">Bill C-219</a> is chapter 28 of the Statutes of Canada 2026. It amends the Special Economic Measures Act (SEMA) and the Justice for Victims of Corrupt Foreign Officials Act (JVCFOA), the two laws Canada uses to impose sanctions without a United Nations decision. The Act sets no later start date for these changes, and <a href="{C219_LEG}" rel="noopener">Global Affairs Canada</a> says Royal Assent brought them into effect.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">Point</th><th scope="col">Before</th><th scope="col">Since 16 December 2026</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Name of SEMA</th><td>Special Economic Measures Act</td><td>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</td></tr>
+              <tr><th scope="row">Maximum penalty on summary conviction, SEMA and JVCFOA</th><td>$25,000 fine, one year in prison, or both</td><td>$100,000 fine, three years in prison, or both</td></tr>
+              <tr><th scope="row">Maximum penalty on indictment, SEMA and JVCFOA</th><td>Five years in prison</td><td>Not amended by the bill</td></tr>
+              <tr><th scope="row">Peace and security ground in SEMA</th><td>A grave breach that has resulted, or is likely to result, in a serious international crisis</td><td>International peace, security or stability has been undermined or is likely to be undermined</td></tr>
+              <tr><th scope="row">Peace and security ground in the JVCFOA</th><td>None</td><td>A foreign national has engaged in activities that undermine, or are likely to undermine, international peace, security or stability</td></tr>
+              <tr><th scope="row">Human rights ground in the JVCFOA</th><td>Gross violations against people exposing illegal activity by foreign officials, or seeking to exercise or defend rights and freedoms</td><td>Gross violations of internationally recognized human rights, with no victim category</td></tr>
+              <tr><th scope="row">Transnational repression</th><td>Not a named ground</td><td>A ground under both laws</td></tr>
+            </tbody>
+          </table></div>
+          <p>The earlier penalties come from Global Affairs Canada's <a href="{C219_FAQ}" rel="noopener">sanctions FAQ</a>, which still showed the old figures when we checked on 31 December 2026. The department says it will update its pages over the coming weeks and months, so use the text of the Act for the new amounts.</p>
+          <p>The bill defines transnational repression as tactics a foreign state uses to intimidate, harass, surveil, threaten or physically harm people outside its borders in order to silence dissent.</p>"""),
+        ("msb-effect", "What does Bill C-219 mean for an MSB?", f"""          <p>Bill C-219 does not add any name to a sanctions list. That still takes a separate order or regulation. The wider grounds give the government more ways to list people and entities, so your screening has to keep up with new names.</p>
+          <p>For your FINTRAC obligations, the bill only updates the name of SEMA in the Proceeds of Crime (Money Laundering) and Terrorist Financing Act (PCMLTFA) and its suspicious transaction regulations. The provisions it touches include the definition of a sanctions evasion offence and the duty to report listed property. On our reading, the triggers and deadlines are the same.</p>
+          <p>Sanctions law applies to every person in Canada and every Canadian abroad, whether or not they are a FINTRAC reporting entity. <a href="{C219_FIN}" rel="noopener">Global Affairs Canada's financial sector guidance</a> gives two examples that match everyday remittance work:</p>
+          <ul>
+            <li>When the sender is listed, the funds are treated at some point as the sender's property, and dealing in them is prohibited. This applies even if neither financial institution is listed.</li>
+            <li>When the recipient is listed, the transfer counts as a financial service for the benefit of a listed person.</li>
+          </ul>
+          <p>In practice, these examples mean screening both ends of a transfer. Some regulations contain exceptions, including for remittances between family members, so check the one that applies. For crypto businesses, the same guidance suggests screening wallets or clients before a transaction, and screening afterwards to find where the funds ended up.</p>"""),
+        ("iran", "Why the December Iran listings matter for screening", f"""          <p>On 8 December 2026, Canada added five individuals and two entities to its Iran sanctions, including Shiraz Central Prison and the First Branch of the Revolutionary Court of Shiraz. The <a href="{C219_IRAN}" rel="noopener">amending regulations</a> took effect that day. The Canada Gazette published them on 30 December, 22 days later, and they state that they apply before publication. They were made before Bill C-219 became law, under the earlier grounds.</p>
+          <p>An MSB that waits for the Gazette would have been out of date for three weeks. Global Affairs Canada offers email alerts and keeps the <a href="{C219_LIST}" rel="noopener">Consolidated Canadian Autonomous Sanctions List</a>. The list does not cover everyone: you also need the United Nations Security Council list, the schedule to Canada's United Nations terrorism regulations and the terrorist entities listed under the Criminal Code.</p>
+          <p>Transactions connected to Iran also fall under a separate ministerial directive, which our guide to <a href="fintrac-travel-rule-ministerial-directives.html">the travel rule and ministerial directives</a> explains. Our post on the <a href="ofac-sanctions-canadian-msbs-iran-fintrac.html">US sanctions against eight Canadian MSBs</a> covers the American side.</p>"""),
+        ("ownership", "When is an unlisted company treated as sanctioned?", f"""          <p>A company can be off every list and still be covered. Under the <a href="{C219_OWN}" rel="noopener">deemed ownership rules</a> in SEMA and the JVCFOA, a listed person controls an entity if any one of these is true:</p>
+          <ul>
+            <li>The person holds, directly or indirectly, 50% or more of its shares, ownership interests or voting rights.</li>
+            <li>The person can change the composition or powers of its board.</li>
+            <li>It is reasonable to conclude, in all the circumstances, that the person can direct its activities.</li>
+          </ul>
+          <p>Global Affairs Canada adds together the holdings of all listed persons, so two listed shareholders with 25% each reach the threshold. This is a different test from the 25% beneficial ownership threshold in anti-money laundering rules. Records kept at 25% can miss smaller listed holders who together reach 50%. Our post on <a href="beneficial-ownership-discrepancy-reporting-msb.html">beneficial ownership discrepancy reports</a> explains how to confirm the owners you record.</p>"""),
+        ("reports", "Which report do you file?", f"""          <p>The answer depends on how sure you are. This table follows FINTRAC's <a href="{C219_LPEPR}" rel="noopener">listed property guidance</a> and <a href="{C219_EVA}" rel="noopener">sanctions evasion guidance</a>.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th scope="col">What you have</th><th scope="col">What to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Reason to believe that property in your possession or control is owned, held or controlled by or for a person listed under SEMA, the JVCFOA or United Nations regulations</th><td>Disclose it without delay to the RCMP (or CSIS, depending on the regulation) and send FINTRAC a Listed Person or Entity Property Report immediately. No transaction is needed to trigger this</td></tr>
+              <tr><th scope="row">The same, with a completed or attempted transaction</th><td>Do both of the above, include the transaction in your disclosure, and assess whether a suspicious transaction report is also due</td></tr>
+              <tr><th scope="row">Only a suspicion about who owns the property, with a completed or attempted transaction</th><td>Assess whether to file a suspicious transaction report. A property report is not required at this level</td></tr>
+              <tr><th scope="row">Reasonable grounds to suspect a completed or attempted transaction is related to a sanctions evasion offence</th><td>File a <a href="how-to-file-str-fintrac.html">suspicious transaction report</a></td></tr>
+            </tbody>
+          </table></div>
+          <p>Thresholds can vary between regulations, so read the one that applies. For terrorist property under the Criminal Code, the disclosure test is knowledge. If you know a transaction involves a listed person's property, FINTRAC says you should not complete it, and sanctions law prohibits dealing in that property.</p>
+          <p>The property report goes by fax, or by mail if you cannot fax. FINTRAC does not acknowledge receipt, so we suggest keeping the fax confirmation. You must keep a copy of the report for at least five years from the day you send it.</p>"""),
+        ("checklist", "What should an MSB update now?", """          <p>These steps are our suggestions, based on the changes and the guidance above:</p>
+          <ol>
+            <li>Replace the old name of SEMA and the old penalty figures in your policies and training.</li>
+            <li>Subscribe to Global Affairs Canada's sanctions alerts and name the person who acts on them.</li>
+            <li>Rescreen existing clients when a list changes, and record the date, the list used and the result.</li>
+            <li>Screen senders, recipients and the owners of business clients, and write down how staff clear a possible match.</li>
+            <li>Confirm that your listings provider had the 8 December Iran names, and note when they were added.</li>
+            <li>Write the steps for a true match: stop, escalate, disclose, report to FINTRAC and keep the record.</li>
+          </ol>
+          <p>FINTRAC requires your policies to explain how you identify sanctioned property and submit the report, and your training and two-year effectiveness review to cover it too. A client who holds or controls a listed person's property is automatically high risk in your <a href="fintrac-risk-assessment-msb.html">risk assessment</a>. Our <a href="compliance-programs.html">compliance program page</a> sets out what the written documents include.</p>"""),
+    ],
+    faqs=[("When did Bill C-219 come into force?", "It received Royal Assent on 16 December 2026. The Act sets no later date for its sanctions amendments, and Global Affairs Canada says Royal Assent brought them into effect."),
+          ("What is the penalty for breaching Canadian sanctions?", "Under SEMA and the JVCFOA, the maximum on summary conviction is now a $100,000 fine, three years in prison or both. Conviction on indictment can bring up to five years in prison. The United Nations Act and the Criminal Code have their own penalties."),
+          ("Did Bill C-219 change the Listed Person or Entity Property Report?", "No, on our reading. It updated the name of the Special Economic Measures Act in the PCMLTFA. You still send the report to FINTRAC immediately when you are required to make a disclosure under the sanctions laws or section 83.1 of the Criminal Code."),
+          ("Is checking the Canadian sanctions list enough?", "No. The Consolidated Canadian Autonomous Sanctions List covers SEMA and JVCFOA listings. FINTRAC also points to the United Nations Security Council list, the schedule to the Regulations Implementing the United Nations Resolutions on the Suppression of Terrorism, and the list of terrorist entities under the Criminal Code. An unlisted company can also be covered if listed persons own or control it.")],
+    sources=[("Parliament of Canada, Bill C-219, Royal Assent text (S.C. 2026, c. 28)", C219_RA),
+             ("Global Affairs Canada, Canadian sanctions legislation", C219_LEG),
+             ("Global Affairs Canada, Sanctions frequently asked questions", C219_FAQ),
+             ("Global Affairs Canada, Sanctions guidance for the financial sector", C219_FIN),
+             ("Global Affairs Canada, Deemed ownership", C219_OWN),
+             ("Global Affairs Canada, Dealings prohibition and asset freeze", C219_DEAL),
+             ("Canada Gazette, Part II, SOR/2026-269, Regulations Amending the Special Economic Measures (Iran) Regulations", C219_IRAN),
+             ("FINTRAC, Reporting listed person or entity property", C219_LPEPR),
+             ("FINTRAC, Report suspected sanctions evasion", C219_EVA)],
+    related=["fintrac-reporting-requirements.html", "ofac-sanctions-canadian-msbs-iran-fintrac.html", "beneficial-ownership-discrepancy-reporting-msb.html"],
+)
+
 # ------------------------------------------------------------------ 2026-12-29 FINTRAC PEP and HIO requirements for MSBs
 # Update post on existing rules (tracked keyword "fintrac pep requirements" had no page). Facts checked 29 December 2026 against
 # FINTRAC's PEP/HIO guidance (general and non-account-based), business relationship guidance, glossary, and the 12 public notices
